@@ -1,0 +1,8 @@
+{
+  "ok": true,
+  "entrypoint": "docs/ACCEPTANCE.md",
+  "receipt": "/mnt/d/大三上/课程/操作系统os/操作系统实训/code/evidence/boot-time-fix-20261208/artifacts/final-audit.json",
+  "production_files": 16,
+  "evidence_hashes": 541,
+  "scope": "saved repair-version evidence; does not rerun experiments"
+}

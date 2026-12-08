@@ -6,6 +6,7 @@ __pycache__/
 *.pyc
 *.o
 *.img
+!/tests/fixtures/full-v2.img
 *.img.gz
 *.bak
 *.tar
@@ -17,7 +18,7 @@ __pycache__/
 *.restore
 /evidence/**/snapshot/
 /evidence/**/vm-runtime-images/
-/evidence/**/artifacts/
+/evidence/**/artifacts/*
 !/evidence/boot-time-fix-20261208/artifacts/final-audit.json
 !/evidence/boot-time-fix-20261208/artifacts/final-audit.log
 !/evidence/boot-time-fix-20261208/artifacts/receipt-verification.json
