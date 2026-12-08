@@ -1,0 +1,77 @@
+{
+  "width": 3840,
+  "height": 2160,
+  "operation": "gray",
+  "workers": 4,
+  "cache_blocks": 16,
+  "demo_delay_ms": 0,
+  "input_generated_before_timer": true,
+  "samples": [
+    {
+      "ipc": "socket",
+      "repeat": 0,
+      "submit_to_completion_ms": 1141.5820300001087,
+      "server_job_ms": 1034,
+      "transactions": 514,
+      "journal_records": 2544,
+      "sync_calls": 2570,
+      "mean_journal_records": 4.9494163424124515,
+      "sha256": "1c75d4013b5f54ce51f24b395543ce867a43b272bca7feeb29263646f7038eca"
+    },
+    {
+      "ipc": "socket",
+      "repeat": 1,
+      "submit_to_completion_ms": 1154.987680999966,
+      "server_job_ms": 1038,
+      "transactions": 514,
+      "journal_records": 2544,
+      "sync_calls": 2570,
+      "mean_journal_records": 4.9494163424124515,
+      "sha256": "1c75d4013b5f54ce51f24b395543ce867a43b272bca7feeb29263646f7038eca"
+    },
+    {
+      "ipc": "socket",
+      "repeat": 2,
+      "submit_to_completion_ms": 1135.6668030000492,
+      "server_job_ms": 1031,
+      "transactions": 514,
+      "journal_records": 2544,
+      "sync_calls": 2570,
+      "mean_journal_records": 4.9494163424124515,
+      "sha256": "1c75d4013b5f54ce51f24b395543ce867a43b272bca7feeb29263646f7038eca"
+    },
+    {
+      "ipc": "shm",
+      "repeat": 0,
+      "submit_to_completion_ms": 1119.214743999919,
+      "server_job_ms": 1013,
+      "transactions": 514,
+      "journal_records": 2544,
+      "sync_calls": 2570,
+      "mean_journal_records": 4.9494163424124515,
+      "sha256": "1c75d4013b5f54ce51f24b395543ce867a43b272bca7feeb29263646f7038eca"
+    },
+    {
+      "ipc": "shm",
+      "repeat": 1,
+      "submit_to_completion_ms": 1130.4346869999335,
+      "server_job_ms": 1017,
+      "transactions": 514,
+      "journal_records": 2544,
+      "sync_calls": 2570,
+      "mean_journal_records": 4.9494163424124515,
+      "sha256": "1c75d4013b5f54ce51f24b395543ce867a43b272bca7feeb29263646f7038eca"
+    },
+    {
+      "ipc": "shm",
+      "repeat": 2,
+      "submit_to_completion_ms": 1124.4837919998645,
+      "server_job_ms": 1020,
+      "transactions": 514,
+      "journal_records": 2544,
+      "sync_calls": 2570,
+      "mean_journal_records": 4.9494163424124515,
+      "sha256": "1c75d4013b5f54ce51f24b395543ce867a43b272bca7feeb29263646f7038eca"
+    }
+  ]
+}

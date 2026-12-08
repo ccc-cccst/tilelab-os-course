@@ -1,0 +1,27 @@
+{
+  "node": "CCC",
+  "kernel": "6.6.87.2-microsoft-standard-WSL2",
+  "seed": 20261207,
+  "stage": "fs-boundaries",
+  "started": "2026-12-08T11:45:46+0800",
+  "owned_temp": "/tmp/oslab-stagefs-boundaries-vgkmuwn4",
+  "purpose": "rebuildable disk images, backup copies, unit fixtures",
+  "shm": "anonymous memfd only; no named /dev/shm paths",
+  "shared_storage": [],
+  "formal_assets": "source, configs, inputs, outputs and logs retained in workspace evidence",
+  "commands": [
+    [
+      "build/unit-asan",
+      "/tmp/oslab-stagefs-boundaries-vgkmuwn4/unit"
+    ]
+  ],
+  "status": "PASS",
+  "binary": "build/oslab-asan",
+  "binary_sha256": "b87bf3a20bfaabf7d624e102e21395aae077f90085e5e14debbdaa8eafc0be07",
+  "unit_binary_sha256": "db0ce87322ed5212960f72ef9a91267b9ea87175f216ebb4a79c083fc9c05b83",
+  "shutdown_errors": [],
+  "checks": [
+    "full disk, reserve, cache rollback, atomic batches and crash-window matrix"
+  ],
+  "finished": "2026-12-08T11:45:49+0800"
+}

@@ -1,0 +1,10 @@
+{
+  "updated_at": "2026-12-08T13:12:05.106236+08:00",
+  "reason": "user requested power-loss/reboot/soak addendum",
+  "original_report_sha256": "147849d0883ff2963643d8bc250fd64008111dbbc6e09ca2daa8ab5ec3406f01",
+  "updated_report_sha256": "1791efa40c31c2447e575c0a6faa589abdccdac3f5818d197c556716200844f7",
+  "original_copy_inventory": "COPY_VERIFICATION.json",
+  "supplement": "/mnt/d/大三上/课程/操作系统os/操作系统实训/code/evidence/strict_acceptance_independent_20261208/supplement_20261208",
+  "verdict": "未全部通过：跨启动时间字段存在缺陷",
+  "status": "已完成"
+}

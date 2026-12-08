@@ -1,0 +1,10 @@
+{
+  "node": "CCC",
+  "time": "2026-12-07T22:42:15+0800",
+  "path": "/mnt/d/\u5927\u4e09\u4e0a/\u8bfe\u7a0b/\u64cd\u4f5c\u7cfb\u7edfos/\u64cd\u4f5c\u7cfb\u7edf\u5b9e\u8bad/code/tmp/unit-stage1",
+  "logical_bytes_removed": 39845936,
+  "disk_bytes_released": 39854080,
+  "tmpfs_memory_bytes_released": 0,
+  "dependencies_remaining": [],
+  "retained": "persistent evidence, source and configurations"
+}

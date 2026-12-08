@@ -1,0 +1,13 @@
+{
+  "node": "CCC",
+  "time": "2026-12-08T11:36:46+0800",
+  "path": "/tmp/oslab-stageall-2oi7amte",
+  "filesystem": "tmpfs",
+  "logical_bytes_removed": 750780488,
+  "disk_bytes_released": 0,
+  "tmpfs_memory_bytes_released": 341946368,
+  "anonymous_shm": "all worker processes reaped; mappings and memfd descriptors released",
+  "anonymous_shm_worker_slots_peak": 4,
+  "retained": "evidence inputs/outputs/logs/manifests required for reproduction",
+  "dependencies_remaining": []
+}

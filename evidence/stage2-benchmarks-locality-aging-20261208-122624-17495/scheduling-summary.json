@@ -1,0 +1,38 @@
+[
+  {
+    "policy": "priority",
+    "high_wait_mean_ms": 94.33333333333333,
+    "high_wait_sd_ms": 51.82773664471839,
+    "normal_turnaround_mean_ms": 418.6666666666667,
+    "normal_turnaround_sd_ms": 195.47139603191732,
+    "normal_turnaround_max_ms": 506,
+    "aging_dispatches": 0
+  },
+  {
+    "policy": "fcfs",
+    "high_wait_mean_ms": 361.6388888888889,
+    "high_wait_sd_ms": 53.72903060877546,
+    "normal_turnaround_mean_ms": 281.5,
+    "normal_turnaround_sd_ms": 12.144957801491119,
+    "normal_turnaround_max_ms": 299,
+    "aging_dispatches": 0
+  },
+  {
+    "policy": "aging",
+    "high_wait_mean_ms": 263.3611111111111,
+    "high_wait_sd_ms": 186.37874691495085,
+    "normal_turnaround_mean_ms": 379.3333333333333,
+    "normal_turnaround_sd_ms": 1.632993161855452,
+    "normal_turnaround_max_ms": 381,
+    "aging_dispatches": 432
+  },
+  {
+    "policy": "fair",
+    "high_wait_mean_ms": 147.97222222222223,
+    "high_wait_sd_ms": 84.91558366522807,
+    "normal_turnaround_mean_ms": 540.5,
+    "normal_turnaround_sd_ms": 8.191458966508957,
+    "normal_turnaround_max_ms": 551,
+    "aging_dispatches": 0
+  }
+]

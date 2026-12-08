@@ -1,0 +1,10 @@
+{
+  "node": "CCC",
+  "time": "2026-12-08T12:31:27+0800",
+  "path": "/tmp/oslab-stagestrict-storage-5etn5jsl",
+  "logical_bytes_removed": 4194304,
+  "disk_bytes_released": 0,
+  "tmpfs_memory_bytes_released": 204800,
+  "dependencies_remaining": [],
+  "retained": "persistent evidence, source and configurations"
+}

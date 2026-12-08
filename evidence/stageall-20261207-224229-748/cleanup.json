@@ -1,0 +1,12 @@
+{
+  "node": "CCC",
+  "time": "2026-12-07T22:42:43+0800",
+  "path": "/tmp/oslab-stageall-vwsczzss",
+  "filesystem": "tmpfs",
+  "logical_bytes_removed": 710934600,
+  "disk_bytes_released": 0,
+  "tmpfs_memory_bytes_released": 320184320,
+  "anonymous_shm": "all worker processes reaped; mappings and memfd descriptors released",
+  "retained": "evidence inputs/outputs/logs/manifests required for reproduction",
+  "dependencies_remaining": []
+}

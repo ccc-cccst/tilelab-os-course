@@ -1,0 +1,36 @@
+[
+  {
+    "server_pid": 2003,
+    "kernel_children": [
+      2004,
+      2005,
+      2006,
+      2007
+    ],
+    "api_workers": [
+      2004,
+      2005,
+      2006,
+      2007
+    ],
+    "kernel_states": {
+      "2004": {
+        "state": "S",
+        "parent": 2003
+      },
+      "2005": {
+        "state": "S",
+        "parent": 2003
+      },
+      "2006": {
+        "state": "S",
+        "parent": 2003
+      },
+      "2007": {
+        "state": "S",
+        "parent": 2003
+      }
+    },
+    "settle_timeout_seconds": 5
+  }
+]

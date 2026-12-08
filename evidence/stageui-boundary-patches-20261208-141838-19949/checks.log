@@ -1,0 +1,2 @@
+PASS browser fixture: 4K hash, fsck, kernel pool; UI assertions in output/playwright/patch-gate.json
+CLEANUP /tmp/oslab-stageui-boundary-patches-4qhhbm30: 134217728 logical bytes; 82919424 allocated bytes (tmpfs)

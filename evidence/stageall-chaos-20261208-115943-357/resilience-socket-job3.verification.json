@@ -1,0 +1,13 @@
+{
+  "id": 3,
+  "width": 513,
+  "height": 259,
+  "operation": "invert",
+  "user": "bob",
+  "priority": "high",
+  "seed": 20261209,
+  "max_pixel_diff": 0,
+  "sha256": "78b00c2cc07dd16670f55122890d990382a143d2b2971407456f0552abab69d3",
+  "reference_sha256": "78b00c2cc07dd16670f55122890d990382a143d2b2971407456f0552abab69d3",
+  "match": true
+}

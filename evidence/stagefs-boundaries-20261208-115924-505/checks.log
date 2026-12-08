@@ -1,0 +1,2 @@
+PASS full disk, reserve, cache rollback, atomic batches and crash-window matrix
+CLEANUP /tmp/oslab-stagefs-boundaries-3312u716: 88080432 logical bytes; 66347008 allocated bytes (tmpfs)

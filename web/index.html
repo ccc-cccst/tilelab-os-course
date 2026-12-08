@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TileLab · 并行图像处理</title><link rel="icon" href="data:,"><link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script></head>
+<body>
+<header><div><strong>TileLab</strong><span>并行图像处理与故障恢复</span></div><div><span id="connection">等待登录</span><button id="account" type="button">切换账号</button></div></header>
+<main>
+<div id="notice" role="status" aria-live="polite"></div>
+<section class="workspace">
+<aside>
+<form id="upload"><h1>提交图像作业</h1><label class="file">选择图片<input id="file" type="file" accept="image/*,.ppm"></label><p id="file-name">也可以先生成一张示例图。</p><button type="button" id="sample" class="secondary">生成示例图</button><label>处理操作<select id="operation"><option value="gray">灰度化 Grayscale</option><option value="invert">反色 Invert</option><option value="blur">高斯模糊 Gaussian 5×5</option></select></label><label>作业优先级<select id="priority"><option value="normal">普通 Normal</option><option value="high">高 High</option></select></label><button id="submit">提交作业</button></form>
+<div class="job-list"><h2>作业记录</h2><div id="jobs"><p>登录后查看作业。</p></div></div>
+</aside>
+<div class="image-workspace">
+<section class="surface image-panel"><div class="section-title"><div><h2 id="image-title">图像处理画布</h2><p id="image-detail">上传图像后，可观察每个图块的实际处理进度。</p></div><button id="download" disabled>下载结果</button></div><div class="canvas-wrap"><canvas id="image" width="768" height="480" aria-label="图像图块状态，选择下方图块编号查看执行历史"></canvas><p id="canvas-empty">选择或提交一个作业</p></div><div class="legend"><span class="waiting">等待</span><span class="running">计算中</span><span class="completed">已提交</span><span class="retry">重试</span></div></section>
+<section class="surface inspector"><div class="section-title"><h2>单块执行历史</h2><label class="inline">图块<select id="tile-select" aria-label="选择图块"></select></label></div><div id="history"><p>点击画布中的图块，查看 PID、时间和执行结果。</p></div></section>
+</div>
+</section>
+<section class="surface scheduling"><div class="section-title"><div><h2>就绪队列与进程时间线</h2><p id="schedule-detail">每条泳道对应真实 Linux 工作进程。</p></div><span id="policy-name"></span></div><div id="workers" class="workers"></div><div class="schedule-grid"><div><h3>高优先级就绪队列</h3><div id="high-queue" class="queue"></div><h3>普通就绪队列</h3><div id="normal-queue" class="queue"></div></div><div class="timeline-wrap"><canvas id="timeline" width="1000" height="230" aria-label="工作进程图块执行甘特图"></canvas></div></div></section>
+<details id="admin" class="surface" hidden><summary>管理员工具 · 调度、磁盘与恢复</summary><div class="admin-tools"><label>调度策略<select id="policy"><option value="priority">静态优先级</option><option value="fcfs">FCFS</option><option value="aging">优先级老化</option><option value="fair">3:1 加权公平</option></select></label><label>老化阈值（ms）<input id="aging" type="number" min="1" max="600000" value="1000"></label><label>每块演示延时 <output id="delay-value">0 ms</output><input id="delay" type="range" min="0" max="1000" step="50" value="0"></label><label>缓存容量（块）<input id="cache" type="number" min="0" max="4096" value="0"></label><button id="apply-config">应用设置</button><button id="fsck" class="secondary">运行 fsck</button><button id="backup" class="secondary">创建备份</button><button id="restore" class="secondary">恢复备份</button><button id="xray" class="secondary">刷新磁盘透视</button></div><pre id="fs-report">尚未运行检查。</pre><div class="disk-layout"><div><p id="disk-info">点击“刷新磁盘透视”读取实际块归属。</p><canvas id="disk" width="1024" height="256" aria-label="磁盘物理块归属与缓存热点"></canvas><p class="small">白：空闲　深蓝：元数据　淡蓝：日志　绿：文件数据　橙框：缓存热点　金色：选中文件</p></div><div><label>文件 inode 与索引<select id="disk-file"></select></label><pre id="inode-detail"></pre></div></div></details>
+<section class="surface event-panel"><h2>调度与恢复事件</h2><div id="events"><p>等待服务器事件。</p></div></section>
+<footer><span id="storage">真实状态由服务端提供</span><span>性能测试请将演示延时设为 0 ms。</span></footer>
+</main>
+<dialog id="login"><form id="login-form"><h2>登录 TileLab</h2><p>每个标签页可使用独立账号，演示并发提交。</p><label>账号<select id="username"><option value="alice">alice · 普通用户</option><option value="bob">bob · 普通用户</option><option value="admin">admin · 管理员</option></select></label><label>密码<input id="password" type="password" value="alice123" required autocomplete="current-password"></label><p class="small">演示密码为账号名加 123。</p><button>登录</button><p id="login-error" role="alert"></p></form></dialog>
+</body></html>

@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-08",
+  "strict_acceptance_complete": false,
+  "prior_and_new_chaos_outputs_reverified": [
+    {
+      "file": "evidence\\stageall-chaos-20261207-224244-893\\resilience-shm-job1.bmp",
+      "byte_equal": true,
+      "recorded_digests_match": true
+    },
+    {
+      "file": "evidence\\stageall-chaos-20261207-224244-893\\resilience-shm-job2.bmp",
+      "byte_equal": true,
+      "recorded_digests_match": true
+    },
+    {
+      "file": "evidence\\stageall-chaos-20261207-224244-893\\resilience-shm-job3.bmp",
+      "byte_equal": true,
+      "recorded_digests_match": true
+    },
+    {
+      "file": "evidence\\stageall-chaos-20261207-224244-893\\resilience-shm-job4.bmp",
+      "byte_equal": true,
+      "recorded_digests_match": true
+    },
+    {
+      "file": "evidence\\stageall-chaos-20261207-224244-893\\resilience-shm-job5.bmp",
+      "byte_equal": true,
+      "recorded_digests_match": true
+    },
+    {
+      "file": "evidence\\stageall-chaos-20261207-224244-893\\resilience-shm-job6.bmp",
+      "byte_equal": true,
+      "recorded_digests_match": true
+    },
+    {
+      "file": "evidence\\stageall-chaos-20261207-224244-893\\resilience-shm-job7.bmp",
+      "byte_equal": true,
+      "recorded_digests_match": true
+    },
+    {
+      "file": "evidence\\stageall-chaos-20261207-224244-893\\resilience-shm-job8.bmp",
+      "byte_equal": true,
+      "recorded_digests_match": true
+    },
+    {
+      "file": "evidence\\stageall-chaos-20261207-224244-893\\resilience-socket-job1.bmp",
+      "byte_equal": true,
+      "recorded_digests_match": true
+    },
+    {
+      "file": "evidence\\stageall-chaos-20261207-224244-893\\resilience-socket-job2.bmp",
+      "byte_equal": true,
+      "recorded_digests_match": true
+    },
+    {
+      "file": "evidence\\stageall-chaos-20261207-224244-893\\resilience-socket-job3.bmp",
+      "byte_equal": true,
+      "recorded_digests_match": true
+    },
+    {
+      "file": "evidence\\stageall-chaos-20261207-224244-893\\resilience-socket-job4.bmp",
+      "byte_equal": true,
+      "recorded_digests_match": true
+    },
+    {
+      "file": "evidence\\stageall-chaos-20261207-224244-893\\resilience-socket-job5.bmp",
+      "byte_equal": true,
+      "recorded_digests_match": true
+    },
+    {
+      "file": "evidence\\stageall-chaos-20261207-224244-893\\resilience-socket-job6.bmp",
+      "byte_equal": true,
+      "recorded_digests_match": true
+    },
+    {
+      "file": "evidence\\stageall-chaos-20261207-224244-893\\resilience-socket-job7.bmp",
+      "byte_equal": true,
+      "recorded_digests_match": true
+    },
+    {
+      "file": "evidence\\stageall-chaos-20261207-224244-893\\resilience-socket-job8.bmp",
+      "byte_equal": true,
+      "recorded_digests_match": true
+    },
+    {
+      "file": "evidence\\stageall-chaos-20261208-110309-375\\resilience-shm-job1.bmp",
+      "byte_equal": true,
+      "recorded_digests_match": true
+    },
+    {
+      "file": "evidence\\stageall-chaos-20261208-110309-375\\resilience-shm-job2.bmp",
+      "byte_equal": true,
+      "recorded_digests_match": true
+    },
+    {
+      "file": "evidence\\stageall-chaos-20261208-110309-375\\resilience-shm-job3.bmp",
+      "byte_equal": true,
+      "recorded_digests_match": true
+    },
+    {
+      "file": "evidence\\stageall-chaos-20261208-110309-375\\resilience-shm-job4.bmp",
+      "byte_equal": true,
+      "recorded_digests_match": true
+    },
+    {
+      "file": "evidence\\stageall-chaos-20261208-110309-375\\resilience-shm-job5.bmp",
+      "byte_equal": true,
+      "recorded_digests_match": true
+    },
+    {
+      "file": "evidence\\stageall-chaos-20261208-110309-375\\resilience-shm-job6.bmp",
+      "byte_equal": true,
+      "recorded_digests_match": true
+    },
+    {
+      "file": "evidence\\stageall-chaos-20261208-110309-375\\resilience-shm-job7.bmp",
+      "byte_equal": true,
+      "recorded_digests_match": true
+    },
+    {
+      "file": "evidence\\stageall-chaos-20261208-110309-375\\resilience-shm-job8.bmp",
+      "byte_equal": true,
+      "recorded_digests_match": true
+    },
+    {
+      "file": "evidence\\stageall-chaos-20261208-110309-375\\resilience-socket-job1.bmp",
+      "byte_equal": true,
+      "recorded_digests_match": true
+    },
+    {
+      "file": "evidence\\stageall-chaos-20261208-110309-375\\resilience-socket-job2.bmp",
+      "byte_equal": true,
+      "recorded_digests_match": true
+    },
+    {
+      "file": "evidence\\stageall-chaos-20261208-110309-375\\resilience-socket-job3.bmp",
+      "byte_equal": true,
+      "recorded_digests_match": true
+    },
+    {
+      "file": "evidence\\stageall-chaos-20261208-110309-375\\resilience-socket-job4.bmp",
+      "byte_equal": true,
+      "recorded_digests_match": true
+    },
+    {
+      "file": "evidence\\stageall-chaos-20261208-110309-375\\resilience-socket-job5.bmp",
+      "byte_equal": true,
+      "recorded_digests_match": true
+    },
+    {
+      "file": "evidence\\stageall-chaos-20261208-110309-375\\resilience-socket-job6.bmp",
+      "byte_equal": true,
+      "recorded_digests_match": true
+    },
+    {
+      "file": "evidence\\stageall-chaos-20261208-110309-375\\resilience-socket-job7.bmp",
+      "byte_equal": true,
+      "recorded_digests_match": true
+    },
+    {
+      "file": "evidence\\stageall-chaos-20261208-110309-375\\resilience-socket-job8.bmp",
+      "byte_equal": true,
+      "recorded_digests_match": true
+    }
+  ],
+  "runtime_source_matches_previous": true,
+  "corrected_test_gaps": [
+    "ENOSPC case now reaches real allocation exhaustion",
+    "kernel process-tree check replaces API-only zombie assertion"
+  ],
+  "new_runs": [
+    "stageall-20261208-110015-361",
+    "stageall-chaos-20261208-110309-375"
+  ],
+  "outstanding_coverage": [
+    "crash-window matrix",
+    "multiple seeds and sustained load",
+    "per-injection exit/requeue/redispatch confirmation",
+    "server-side invalid/late result injection",
+    "HTTP-layer ENOSPC at each persistence stage"
+  ]
+}

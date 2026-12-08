@@ -1,0 +1,9 @@
+{
+  "issue": "test-only clock preload recursively called dlsym during ASan loader initialization",
+  "fix": "direct clock_gettime syscall avoids dynamic-loader recursion; production code unchanged",
+  "verified_by": [
+    "evidence/stagetiming-domains-20261208-134133-5551"
+  ],
+  "retained_archive": "evidence/boot-time-fix-20261208/artifacts/resolved-timing-preload-cache.tar.gz",
+  "archive_sha256": "754ca6df656b994763a99bc471c3694fb65b2b34044624f2c47da7abf9ce94dc"
+}

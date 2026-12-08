@@ -1,0 +1,628 @@
+{
+  "node": "CCC",
+  "time": "2026-12-08T12:31:28+0800",
+  "kernel": "6.6.87.2-microsoft-standard-WSL2",
+  "runs": [
+    {
+      "evidence": "evidence/stage1-20261207-222846-377",
+      "status": "PASS",
+      "checks": 1,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": null,
+      "closed": true
+    },
+    {
+      "evidence": "evidence/stage1-20261207-225358-373",
+      "status": "PASS",
+      "checks": 3,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": null,
+      "closed": true
+    },
+    {
+      "evidence": "evidence/stage1-20261207-225645-374",
+      "status": "PASS",
+      "checks": 1,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": null,
+      "closed": true
+    },
+    {
+      "evidence": "evidence/stage1-ui-20261207-223154-374",
+      "status": "PASS",
+      "checks": 1,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": null,
+      "closed": true
+    },
+    {
+      "evidence": "evidence/stage2-20261207-223636-366",
+      "status": "PASS",
+      "checks": 1,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": null,
+      "closed": true
+    },
+    {
+      "evidence": "evidence/stage2-benchmarks-20261207-223839-357",
+      "status": "PASS",
+      "checks": 2,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": null,
+      "closed": true
+    },
+    {
+      "evidence": "evidence/stage2-benchmarks-20261207-225644-508",
+      "status": "PASS",
+      "checks": 1,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": null,
+      "closed": true
+    },
+    {
+      "evidence": "evidence/stage2-benchmarks-locality-aging-20261208-112925-350",
+      "status": "PASS",
+      "checks": 2,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": null,
+      "closed": true
+    },
+    {
+      "evidence": "evidence/stage2-benchmarks-locality-aging-20261208-113521-375",
+      "status": "PASS",
+      "checks": 2,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": null,
+      "closed": true
+    },
+    {
+      "evidence": "evidence/stage2-benchmarks-locality-aging-20261208-122624-17495",
+      "status": "PASS",
+      "checks": 2,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": null,
+      "closed": true
+    },
+    {
+      "evidence": "evidence/stage3-20261207-223913-365",
+      "status": "PASS",
+      "checks": 2,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": null,
+      "closed": true
+    },
+    {
+      "evidence": "evidence/stage3-20261207-230004-374",
+      "status": "PASS",
+      "checks": 2,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": null,
+      "closed": true
+    },
+    {
+      "evidence": "evidence/stage3-ipc-metrics-20261207-224115-374",
+      "status": "PASS",
+      "checks": 1,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": null,
+      "closed": true
+    },
+    {
+      "evidence": "evidence/stageall-20261207-224229-748",
+      "status": "PASS",
+      "checks": 5,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": null,
+      "closed": true
+    },
+    {
+      "evidence": "evidence/stageall-20261207-225139-536",
+      "status": "PASS",
+      "checks": 6,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": null,
+      "closed": true
+    },
+    {
+      "evidence": "evidence/stageall-20261208-110015-361",
+      "status": "PASS",
+      "checks": 6,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": null,
+      "closed": true
+    },
+    {
+      "evidence": "evidence/stageall-20261208-113629-486",
+      "status": "PASS",
+      "checks": 6,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": null,
+      "closed": true
+    },
+    {
+      "evidence": "evidence/stageall-20261208-115926-528",
+      "status": "PASS",
+      "checks": 6,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": null,
+      "closed": true
+    },
+    {
+      "evidence": "evidence/stageall-20261208-121910-12539",
+      "status": "PASS",
+      "checks": 6,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": null,
+      "closed": true
+    },
+    {
+      "evidence": "evidence/stageall-chaos-20261207-224244-893",
+      "status": "PASS",
+      "checks": 2,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": null,
+      "closed": true
+    },
+    {
+      "evidence": "evidence/stageall-chaos-20261208-110309-375",
+      "status": "PASS",
+      "checks": 2,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": null,
+      "closed": true
+    },
+    {
+      "evidence": "evidence/stageall-chaos-20261208-113657-781",
+      "status": "PASS",
+      "checks": 2,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": null,
+      "closed": true
+    },
+    {
+      "evidence": "evidence/stageall-chaos-20261208-113713-1414",
+      "status": "PASS",
+      "checks": 2,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": null,
+      "closed": true
+    },
+    {
+      "evidence": "evidence/stageall-chaos-20261208-113730-362",
+      "status": "PASS",
+      "checks": 2,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": null,
+      "closed": true
+    },
+    {
+      "evidence": "evidence/stageall-chaos-20261208-115943-357",
+      "status": "PASS",
+      "checks": 2,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": null,
+      "closed": true
+    },
+    {
+      "evidence": "evidence/stageall-chaos-20261208-121939-8416",
+      "status": "PASS",
+      "checks": 2,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": null,
+      "closed": true
+    },
+    {
+      "evidence": "evidence/stageboundary-patches-20261208-113211-1735",
+      "status": "PASS",
+      "checks": 13,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": null,
+      "closed": true
+    },
+    {
+      "evidence": "evidence/stageboundary-patches-20261208-113646-630",
+      "status": "PASS",
+      "checks": 12,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": null,
+      "closed": true
+    },
+    {
+      "evidence": "evidence/stageboundary-patches-20261208-115826-514",
+      "status": "PASS",
+      "checks": 13,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": null,
+      "closed": true
+    },
+    {
+      "evidence": "evidence/stageboundary-patches-20261208-121930-12824",
+      "status": "PASS",
+      "checks": 12,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": null,
+      "closed": true
+    },
+    {
+      "evidence": "evidence/stagefs-20261208-111857-363",
+      "status": "ABORTED",
+      "checks": 0,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": {
+        "verified_by": [
+          "evidence/stagefs-boundaries-20261208-111924-364"
+        ],
+        "recorded_at": "2026-12-08",
+        "reason": "Inline setup raised TypeError before launching a unit process. Replaced with tests/fs_gate.py; no filesystem validation was executed by this abandoned setup.",
+        "preserved_status": true
+      },
+      "closed": true
+    },
+    {
+      "evidence": "evidence/stagefs-boundaries-20261208-111924-364",
+      "status": "PASS",
+      "checks": 1,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": null,
+      "closed": true
+    },
+    {
+      "evidence": "evidence/stagefs-boundaries-20261208-114544-4506",
+      "status": "PASS",
+      "checks": 1,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": null,
+      "closed": true
+    },
+    {
+      "evidence": "evidence/stagefs-boundaries-20261208-114546-4461",
+      "status": "PASS",
+      "checks": 1,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": null,
+      "closed": true
+    },
+    {
+      "evidence": "evidence/stagefs-boundaries-20261208-115603-365",
+      "status": "FAIL",
+      "checks": 0,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": {
+        "verified_by": [
+          "evidence/stagefs-boundaries-20261208-115924-505",
+          "evidence/stageall-20261208-115926-528"
+        ],
+        "recorded_at": "2026-12-08T12:00:34.5129702+08:00",
+        "reason": "Expected regression failure: tail unlink staged unchanged directory/index pages. Fixed by change-time dirty registration and changed-page directory logging.",
+        "preserved_status": true
+      },
+      "closed": true
+    },
+    {
+      "evidence": "evidence/stagefs-boundaries-20261208-115720-364",
+      "status": "PASS",
+      "checks": 1,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": null,
+      "closed": true
+    },
+    {
+      "evidence": "evidence/stagefs-boundaries-20261208-115924-505",
+      "status": "PASS",
+      "checks": 1,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": null,
+      "closed": true
+    },
+    {
+      "evidence": "evidence/stagefs-boundaries-20261208-122617-17386",
+      "status": "PASS",
+      "checks": 1,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": null,
+      "closed": true
+    },
+    {
+      "evidence": "evidence/stagepatch-baseline-20261208-111237-374",
+      "status": "FAIL",
+      "checks": 0,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": {
+        "verified_by": [
+          "evidence/stagepatch-baseline-20261208-111315-344"
+        ],
+        "recorded_at": "2026-12-08",
+        "reason": "Baseline runner stopped with NameError: Path was not imported. Import corrected; the replacement run preserved the actual reproduction and timing.",
+        "preserved_status": true
+      },
+      "closed": true
+    },
+    {
+      "evidence": "evidence/stagepatch-baseline-20261208-111315-344",
+      "status": "PASS",
+      "checks": 1,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": null,
+      "closed": true
+    },
+    {
+      "evidence": "evidence/stagestrict-storage-20261208-121222-2583",
+      "status": "FAIL",
+      "checks": 0,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": {
+        "reason": "Actual defect reproduced: commit EIO left reads/fsck/sync usable and rejected later writes only after mutation. Fixed by entry guards and skipping poisoned destructor flush.",
+        "verified_by": [
+          "evidence/stagestrict-storage-20261208-121825-8671",
+          "evidence/stagestrict-storage-20261208-122147-13980"
+        ],
+        "recorded_at": "2026-12-08T12:31:21.5946312+08:00",
+        "preserved_status": true
+      },
+      "closed": true
+    },
+    {
+      "evidence": "evidence/stagestrict-storage-20261208-121420-3488",
+      "status": "PASS",
+      "checks": 2,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": null,
+      "closed": true
+    },
+    {
+      "evidence": "evidence/stagestrict-storage-20261208-121825-8671",
+      "status": "PASS",
+      "checks": 2,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": null,
+      "closed": true
+    },
+    {
+      "evidence": "evidence/stagestrict-storage-20261208-122147-13980",
+      "status": "PASS",
+      "checks": 1,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": null,
+      "closed": true
+    },
+    {
+      "evidence": "evidence/stagestrict-storage-20261208-122307-15348",
+      "status": "PASS",
+      "checks": 1,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": null,
+      "closed": true
+    },
+    {
+      "evidence": "evidence/stageui-boundary-patches-20261208-113909-4024",
+      "status": "PASS",
+      "checks": 1,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": null,
+      "closed": true
+    },
+    {
+      "evidence": "evidence/stageui-boundary-patches-20261208-122308-15325",
+      "status": "PASS",
+      "checks": 1,
+      "cache_exists": false,
+      "cleanup_record": true,
+      "shutdown_errors": [],
+      "resolution": null,
+      "closed": true
+    }
+  ],
+  "leftover_temp": [],
+  "unattributed_temp_retained": [
+    {
+      "path": "/tmp/oslab-stagesupplement-soak-shm-fyq2l6nn",
+      "uid": 1001,
+      "entries": [
+        "shm.img",
+        "shm.img.bak"
+      ],
+      "retention_reason": "No manifest in this project proves ownership or dependent-task closure; left untouched."
+    },
+    {
+      "path": "/tmp/oslab-stagesupplement-soak-socket-mgwdil_s",
+      "uid": 1001,
+      "entries": [
+        "socket.img",
+        "socket.img.bak"
+      ],
+      "retention_reason": "No manifest in this project proves ownership or dependent-task closure; left untouched."
+    }
+  ],
+  "active_project_processes": [],
+  "named_shm": [],
+  "source_sha256": {
+    "include/common.h": "399244b3b5d6482e0748fa437ce9eeba2b6a10e8286114193a9bf16b9df9737f",
+    "include/fs.h": "b802b908219438dfb23f6af61e97aa720b6e830fa9981ad044e94613a13ea3ce",
+    "include/image.h": "3ad24ae2caedece8d85ad2ee7cf8e4bbb7ddcd928248cfefb85bfef4e6d0902f",
+    "include/protocol.h": "8ff33bc70cf3d456b943f4c49f0787eb669ff8ed7c1573f898609ddb5dae025c",
+    "include/scheduler.h": "4ad45513020d95353a1ba25f8a0a63c4d6200c62c182735f82ee75a34a2ce800",
+    "include/server.h": "27292b94b610470ba3ef871b69f4cb288026c99b8b5ea35098f6c2be4b1952de",
+    "src/common.cpp": "a20517c9d4667746da5bb6c42b25024b75564f08c42f46be47fd050544b72d90",
+    "src/main.cpp": "e4ac18ae56690487186039d866ba393f6d5fe44b39f71eee57002902a7a0f364",
+    "src/scheduler.cpp": "5feb33a52cf1666b73dd4308dee5c4038d98578de8c9356755f738722db2f98c",
+    "src/fs/fs.cpp": "766f6cdb2bb1fe5480ff6c8e1ee81b0a4cb4191325d7b8cf9efe9ce161883463",
+    "src/image/image.cpp": "7249482cefca7fefa93084098ce68e4f55fdff2292753d701c80b45c2b6191ba",
+    "src/server/server.cpp": "dd8f8d01683e3e67fc1d0a622ab38effb33ca7e0aa8100ce191900b3e52dd640",
+    "src/worker/worker.cpp": "53bd206bbdcab162d925a5150180424a95a574bde297752d50ba4d145f313bdd",
+    "web/app.js": "865068ab50244f270054f4802deeed0b0544234b0a434a83818e202bef8ee9a1",
+    "web/index.html": "07169bcbf273de032d8c9a7b7c6bb1b80df46c5d145a84ba03477f1eb70e548b",
+    "web/style.css": "b11d500d00fa8acaa0a6e53d3ddd9db133368e6b46de5a330911b12bfb734155",
+    "tests/acceptance_receipt.py": "ef066a66f88fb640758bb63967f56e6459cfc7799d67f1da54bfd27034bcc0d0",
+    "tests/benchmarks.py": "35f4b2be03695f38f8bc83f86c4a2697a4a500945f19e1ad1e5348d4a8a8eb52",
+    "tests/browser_patch_gate.js": "4a3d88df30dc6865262807e0c41a28b1ddb8ffb71089d0a4925b20f0c372de1c",
+    "tests/cache_bench.cpp": "280d833fba2cc5210d34980a52d6378439633cafb6f007fa1d4cc2f55d401d80",
+    "tests/cleanup_owned.py": "fa07faa9ccbe931c73a3096b642efa517b10ad89b247ec8062fdc773b1fdf559",
+    "tests/contracts.cpp": "7a6aebee7e607b789fee32c6e5ae03108f7b414da199bbdd7fbbefc5a9e79523",
+    "tests/fault_worker.py": "43aaddc88d591bf03564bea672bc15fe0db0cf643c9d21f0b3653c9963300edc",
+    "tests/final_audit.py": "a540da402b6fb9d7de2a17edc7641fc1b9038252356bd8fdfcac5b6d4ee42c12",
+    "tests/fs_audit.cpp": "2e49e501338ebd1401c5b4059682c2ba65cc354358b13cf41ec5d5839b690922",
+    "tests/fs_faults.c": "fef06c449caa0148ac05fbc28b56df9b0945cb97d9cd31664f4b21c387721844",
+    "tests/fs_gate.py": "f254bf952e0ab4f1310f67de528ef737371f04fa671992be1c3105abff97df98",
+    "tests/ipc_bench.cpp": "5e50430faf339a9363bb7914ba17e61293e8c3eeea8f1e43f0e6010589dfc381",
+    "tests/ipc_metrics.py": "22c6ee48ca1e032a5ed28ca0a36de867476d53353efa2f4f0e6b21fbfc10a62e",
+    "tests/launcher_probe.py": "999a8880ae7134d3fb005bb9017247f22638728a787df5c3673a2e14b79a2fbb",
+    "tests/patch_baseline.py": "b900a2f57daa3b4262700bd41c6b28f45367908c131f4566a43bc4afb408523f",
+    "tests/patch_regressions.py": "86c8d4fa21d38e906e01662fbb186aaf25ee5b910df2fcd5359feccc5807f851",
+    "tests/plot_metrics.py": "a14a40342d896932d7c80afd3a3166e17b017798fefa0a92d61cdf1abb27e699",
+    "tests/protocol_gate.py": "035a5f5b1950faa87e44ac7c4a28bc26f8677908901cad1094b710593e76523e",
+    "tests/run.py": "54cbd695d80277e57802d70c65b76bc69addffbc95c1706a59f171cbe45bff45",
+    "tests/strict_storage.py": "b66b593b2a296ed846028d8197e37909d320b6d22d175729e768cae464464445",
+    "tests/ui_fixture.py": "dc2a9825995af70ed4ea4600690ae35a0b16ff70b182cffc05fecd061b1d808e",
+    "tests/ui_patch_fixture.py": "fc04b6bd32377204a9fdd3f78f46530a162fe5855aef3dd61e276c7a739853bd",
+    "tests/unit.cpp": "9d15f9caf6f881c2330c97c2154e70d88dca3de385892a7f692e5edf0d7057fa",
+    "tests/fixtures/generate_full_v2.cpp": "ede80001bd83cd5d99ec86edd6faec04892341572aa18572e60588351eb04c9d",
+    "Makefile": "440a86c9edd5b5eddeaebe60d549b568428b465b65e8e76707ec3ad11cd655d9",
+    "start.ps1": "2f919f031ddbb2289bf23674c771f602f6a918083e8e3ea60f54fecbc2dc63de",
+    "README.md": "a1c8da6ac1764c24df6fbd48000c993a07ed2d0851f806b2682d470d5633c8ac"
+  },
+  "report": "deferred by explicit user request",
+  "audit_scope": "Registered-run closure, file fingerprints and owned-resource cleanup only. Unattributed directories remain untouched. ok does not certify exhaustive functional acceptance.",
+  "binary_sha256": {
+    "cache_bench": "861292c44e1e327485c3b38161be51f7efdd8ce13d05797ecc568787cffa0d96",
+    "fs_audit": "aecbc1f6631bc7d9c19cccc4116849682ca5137b725aa7807cb2cc281ec3f594",
+    "fs_audit-asan": "f1f606125964d56b021ce9e5102f91cb55c76eaf16d6f8ee0c05bbef345b51c0",
+    "fs_faults.so": "b5fd5525a34b984a170617c681d288083489f74d07136262028e8203d21d6e9e",
+    "ipc_bench": "509e0bd0d890910e9e5b916486dab53bcfa1a25e30e14a70b6831f80a1174583",
+    "oslab": "1c86c6a55d60be3826b2244958262cf04af6b68b79e304ef0a017834190367a5",
+    "oslab-asan": "209cd8fe81e42ea3f0684e91b7970988b87af6ad6af051e48ceeb06814a1bef2",
+    "unit": "2763036c3408ea59b26af8b2ac2dafe267430a99759e12d1b4d4786b5bc9d712",
+    "unit-asan": "ebac5e62a3858ca5233ba5c257b19d6f48278205f3b2febb2a70a5cd804e294f"
+  },
+  "formal_fixture_sha256": {
+    "tests/fixtures/full-v2.img": "d285be4f169c96185b5b65017936e159b2996918ed1c9ef6c56cb7ca6f4300e2",
+    "tests/fixtures/full-v2.json": "0904b4bf495dfa407a1e98c78b099c0802e792df8f774c84eca80ef8e472e683",
+    "tests/fixtures/generate_full_v2.cpp": "ede80001bd83cd5d99ec86edd6faec04892341572aa18572e60588351eb04c9d"
+  },
+  "earlier_unattributed_observations": {
+    "node": "CCC",
+    "first_observed": "2026-12-08T11:47:07+0800",
+    "directories": [
+      {
+        "path": "/tmp/oslab-stagestrict-real-browser-mjkewtmu",
+        "uid": 1001,
+        "entries": [
+          "browser.img"
+        ]
+      },
+      {
+        "path": "/tmp/oslab-stagestrict-business-v2-vgqlef6v",
+        "uid": 1001,
+        "entries": [
+          "socket-completed_metadata-after-header.img",
+          "socket-completed_metadata-before-header.img",
+          "socket-final-transaction-complete.img",
+          "socket-final-after-header.img",
+          "socket-final-before-header.img",
+          "socket-tile_and_metadata-transaction-complete.img",
+          "socket-tile_and_metadata-after-header.img",
+          "socket-tile_and_metadata-before-header.img",
+          "socket-baseline.img"
+        ]
+      }
+    ],
+    "decision": "No project manifest established ownership or dependency closure; no deletion performed by this repair task.",
+    "subsequent_observation": "2026-12-08T11:52:14+0800",
+    "subsequent_status": "both directories absent",
+    "release_cause": "not observed",
+    "disk_bytes_released_by_this_task": 0,
+    "memory_bytes_released_by_this_task": 0
+  },
+  "ok": true
+}

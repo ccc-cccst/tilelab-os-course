@@ -1,0 +1,18 @@
+{
+  "sources": {
+    "cache": {
+      "path": "evidence\\stage2-benchmarks-locality-aging-20261208-134406-10596\\cache.csv",
+      "sha256": "e009e91ca66d1ad9d3b6467dd17351d81ca496b6d0ead0c4895b24a3e730f66b"
+    },
+    "scheduling": {
+      "path": "evidence\\stage2-benchmarks-locality-aging-20261208-134406-10596\\scheduling.csv",
+      "sha256": "816549e6b84974e6971c80276c79346f6b6267c05bd89d04996b97307d3f7ad7"
+    },
+    "ipc": {
+      "path": "evidence\\stage3-ipc-metrics-20261208-142617-23326\\ipc.csv",
+      "sha256": "81e2240d977fa75bd068a7b5d0b4ee8d372547fa34bf85238b517b5a5597ff13"
+    }
+  },
+  "generator": "tests/plot_metrics.py",
+  "matplotlib": "3.9.2"
+}

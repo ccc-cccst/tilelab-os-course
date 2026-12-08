@@ -1,0 +1,70 @@
+[
+  {
+    "server_pid": 3999,
+    "kernel_children": [
+      4000,
+      4001,
+      4002,
+      4003
+    ],
+    "api_workers": [
+      4000,
+      4001,
+      4002,
+      4003
+    ],
+    "kernel_states": {
+      "4000": {
+        "state": "S",
+        "parent": 3999
+      },
+      "4001": {
+        "state": "S",
+        "parent": 3999
+      },
+      "4002": {
+        "state": "S",
+        "parent": 3999
+      },
+      "4003": {
+        "state": "S",
+        "parent": 3999
+      }
+    },
+    "settle_timeout_seconds": 5
+  },
+  {
+    "server_pid": 4014,
+    "kernel_children": [
+      4015,
+      4016,
+      4017,
+      4018
+    ],
+    "api_workers": [
+      4015,
+      4016,
+      4017,
+      4018
+    ],
+    "kernel_states": {
+      "4016": {
+        "state": "S",
+        "parent": 4014
+      },
+      "4017": {
+        "state": "S",
+        "parent": 4014
+      },
+      "4018": {
+        "state": "S",
+        "parent": 4014
+      },
+      "4015": {
+        "state": "S",
+        "parent": 4014
+      }
+    },
+    "settle_timeout_seconds": 5
+  }
+]

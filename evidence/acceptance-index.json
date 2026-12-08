@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "path_base": "code/",
+  "entrypoint": "docs/ACCEPTANCE.md",
+  "records": [
+    {
+      "id": "timing-fix",
+      "record": "docs/TIMING_FIX_ACCEPTANCE_2026-12-08.md",
+      "manifest": "evidence/boot-time-fix-20261208/manifest.json",
+      "summary": "evidence/boot-time-fix-20261208/artifacts/final-audit.json",
+      "verifier": "tests/acceptance_receipt.py"
+    },
+    {
+      "id": "development",
+      "record": "docs/ACCEPTANCE_AUDIT_2026-12-08.md",
+      "summary": "evidence/strict-requirements-acceptance-20261208.json",
+      "verifier": "tests/acceptance_receipt.py"
+    },
+    {
+      "id": "independent",
+      "record": "evidence/strict_acceptance_independent_20261208/STRICT_ACCEPTANCE_2026-12-08.md",
+      "manifest": "evidence/strict_acceptance_independent_20261208/manifest.json"
+    },
+    {
+      "id": "supplement",
+      "record": "evidence/strict_acceptance_independent_20261208/supplement_20261208/SUPPLEMENT_ACCEPTANCE_2026-12-08.md",
+      "status_source": "evidence/strict_acceptance_independent_20261208/SUPPLEMENT_UPDATE.json"
+    }
+  ],
+  "policy": "Each conclusion belongs to its recorded source snapshot. Live reports and raw evidence remain at their original paths.",
+  "current": {
+    "id": "timing-fix",
+    "record": "docs/TIMING_FIX_ACCEPTANCE_2026-12-08.md",
+    "summary": "evidence/boot-time-fix-20261208/artifacts/final-audit.json",
+    "status": "PASS"
+  }
+}

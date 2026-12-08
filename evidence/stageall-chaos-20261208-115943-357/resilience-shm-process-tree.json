@@ -1,0 +1,36 @@
+[
+  {
+    "server_pid": 723,
+    "kernel_children": [
+      724,
+      725,
+      726,
+      727
+    ],
+    "api_workers": [
+      724,
+      725,
+      726,
+      727
+    ],
+    "kernel_states": {
+      "724": {
+        "state": "S",
+        "parent": 723
+      },
+      "725": {
+        "state": "S",
+        "parent": 723
+      },
+      "726": {
+        "state": "S",
+        "parent": 723
+      },
+      "727": {
+        "state": "S",
+        "parent": 723
+      }
+    },
+    "settle_timeout_seconds": 5
+  }
+]

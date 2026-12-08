@@ -1,0 +1,36 @@
+[
+  {
+    "server_pid": 2181,
+    "kernel_children": [
+      2183,
+      2184,
+      2185,
+      2186
+    ],
+    "api_workers": [
+      2183,
+      2184,
+      2185,
+      2186
+    ],
+    "kernel_states": {
+      "2184": {
+        "state": "S",
+        "parent": 2181
+      },
+      "2185": {
+        "state": "S",
+        "parent": 2181
+      },
+      "2186": {
+        "state": "S",
+        "parent": 2181
+      },
+      "2183": {
+        "state": "S",
+        "parent": 2181
+      }
+    },
+    "settle_timeout_seconds": 5
+  }
+]

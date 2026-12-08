@@ -1,0 +1,90 @@
+=================================================================
+==4039==ERROR: AddressSanitizer: attempting double-free on 0x76b9ab6e0020 in thread T0:
+    #0 0x7a49ad32a3ff in free ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:51
+    #1 0x7a49ac29faa2 in dl_error_free dlerror.h:54
+    #2 0x7a49ac29faa2 in dl_action_result_errstring_free dlerror.h:72
+    #3 0x7a49ac29faa2 in dl_action_result_errstring_free dlerror.h:65
+    #4 0x7a49ac29faa2 in _dlerror_run dlfcn/dlerror.c:127
+    #5 0x7a49ac2a003d in dlsym_implementation dlfcn/dlsym.c:54
+    #6 0x7a49ac2a003d in ___dlsym dlfcn/dlsym.c:68
+    #7 0x7a49ada8224d in clock_gettime (/mnt/d/大三上/课程/操作系统os/操作系统实训/code/build/time_clock.so+0x124d) (BuildId: 22c64594dc0de3d0d6ed7f78a502479a07288e88)
+    #8 0x7a49ad34ecc9 in __sanitizer::MonotonicNanoTime() ../../../../src/libsanitizer/sanitizer_common/sanitizer_linux_libcdep.cpp:941
+    #9 0x7a49ad244a28 in __sanitizer::SizeClassAllocator64<__asan::AP64<__sanitizer::LocalAddressSpaceView> >::PopulateFreeArray(__sanitizer::AllocatorStats*, unsigned long, __sanitizer::SizeClassAllocator64<__asan::AP64<__sanitizer::LocalAddressSpaceView> >::RegionInfo*, unsigned long) ../../../../src/libsanitizer/sanitizer_common/sanitizer_allocator_primary64.h:813
+    #10 0x7a49ad244d64 in __sanitizer::SizeClassAllocator64<__asan::AP64<__sanitizer::LocalAddressSpaceView> >::GetFromAllocator(__sanitizer::AllocatorStats*, unsigned long, unsigned int*, unsigned long) ../../../../src/libsanitizer/sanitizer_common/sanitizer_allocator_primary64.h:239
+    #11 0x7a49ad244e4e in __sanitizer::SizeClassAllocator64LocalCache<__sanitizer::SizeClassAllocator64<__asan::AP64<__sanitizer::LocalAddressSpaceView> > >::Refill(__sanitizer::SizeClassAllocator64LocalCache<__sanitizer::SizeClassAllocator64<__asan::AP64<__sanitizer::LocalAddressSpaceView> > >::PerClass*, __sanitizer::SizeClassAllocator64<__asan::AP64<__sanitizer::LocalAddressSpaceView> >*, unsigned long) ../../../../src/libsanitizer/sanitizer_common/sanitizer_allocator_local_cache.h:103
+    #12 0x7a49ad24512b in __sanitizer::SizeClassAllocator64LocalCache<__sanitizer::SizeClassAllocator64<__asan::AP64<__sanitizer::LocalAddressSpaceView> > >::Allocate(__sanitizer::SizeClassAllocator64<__asan::AP64<__sanitizer::LocalAddressSpaceView> >*, unsigned long) ../../../../src/libsanitizer/sanitizer_common/sanitizer_allocator_local_cache.h:39
+    #13 0x7a49ad24512b in __sanitizer::CombinedAllocator<__sanitizer::SizeClassAllocator64<__asan::AP64<__sanitizer::LocalAddressSpaceView> >, __sanitizer::LargeMmapAllocatorPtrArrayDynamic>::Allocate(__sanitizer::SizeClassAllocator64LocalCache<__sanitizer::SizeClassAllocator64<__asan::AP64<__sanitizer::LocalAddressSpaceView> > >*, unsigned long, unsigned long) ../../../../src/libsanitizer/sanitizer_common/sanitizer_allocator_combined.h:69
+    #14 0x7a49ad2477b9 in __asan::QuarantineCallback::Allocate(unsigned long) const ../../../../src/libsanitizer/asan/asan_allocator.cpp:266
+    #15 0x7a49ad2477b9 in __sanitizer::QuarantineCache<__asan::QuarantineCallback>::Enqueue(__asan::QuarantineCallback, void*, unsigned long) ../../../../src/libsanitizer/sanitizer_common/sanitizer_quarantine.h:219
+    #16 0x7a49ad2477b9 in __sanitizer::Quarantine<__asan::QuarantineCallback, __asan::AsanChunk>::Put(__sanitizer::QuarantineCache<__asan::QuarantineCallback>*, __asan::QuarantineCallback, __asan::AsanChunk*, unsigned long) ../../../../src/libsanitizer/sanitizer_common/sanitizer_quarantine.h:100
+    #17 0x7a49ad32a3c0 in free ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:52
+    #18 0x7a49ac29faa2 in dl_error_free dlerror.h:54
+    #19 0x7a49ac29faa2 in dl_action_result_errstring_free dlerror.h:72
+    #20 0x7a49ac29faa2 in dl_action_result_errstring_free dlerror.h:65
+    #21 0x7a49ac29faa2 in _dlerror_run dlfcn/dlerror.c:127
+    #22 0x7a49ac2a003d in dlsym_implementation dlfcn/dlsym.c:54
+    #23 0x7a49ac2a003d in ___dlsym dlfcn/dlsym.c:68
+    #24 0x7a49ada8224d in clock_gettime (/mnt/d/大三上/课程/操作系统os/操作系统实训/code/build/time_clock.so+0x124d) (BuildId: 22c64594dc0de3d0d6ed7f78a502479a07288e88)
+    #25 0x7a49ad34ecc9 in __sanitizer::MonotonicNanoTime() ../../../../src/libsanitizer/sanitizer_common/sanitizer_linux_libcdep.cpp:941
+    #26 0x7a49ad244a28 in __sanitizer::SizeClassAllocator64<__asan::AP64<__sanitizer::LocalAddressSpaceView> >::PopulateFreeArray(__sanitizer::AllocatorStats*, unsigned long, __sanitizer::SizeClassAllocator64<__asan::AP64<__sanitizer::LocalAddressSpaceView> >::RegionInfo*, unsigned long) ../../../../src/libsanitizer/sanitizer_common/sanitizer_allocator_primary64.h:813
+    #27 0x7a49ad244d64 in __sanitizer::SizeClassAllocator64<__asan::AP64<__sanitizer::LocalAddressSpaceView> >::GetFromAllocator(__sanitizer::AllocatorStats*, unsigned long, unsigned int*, unsigned long) ../../../../src/libsanitizer/sanitizer_common/sanitizer_allocator_primary64.h:239
+    #28 0x7a49ad244e4e in __sanitizer::SizeClassAllocator64LocalCache<__sanitizer::SizeClassAllocator64<__asan::AP64<__sanitizer::LocalAddressSpaceView> > >::Refill(__sanitizer::SizeClassAllocator64LocalCache<__sanitizer::SizeClassAllocator64<__asan::AP64<__sanitizer::LocalAddressSpaceView> > >::PerClass*, __sanitizer::SizeClassAllocator64<__asan::AP64<__sanitizer::LocalAddressSpaceView> >*, unsigned long) ../../../../src/libsanitizer/sanitizer_common/sanitizer_allocator_local_cache.h:103
+    #29 0x7a49ad24512b in __sanitizer::SizeClassAllocator64LocalCache<__sanitizer::SizeClassAllocator64<__asan::AP64<__sanitizer::LocalAddressSpaceView> > >::Allocate(__sanitizer::SizeClassAllocator64<__asan::AP64<__sanitizer::LocalAddressSpaceView> >*, unsigned long) ../../../../src/libsanitizer/sanitizer_common/sanitizer_allocator_local_cache.h:39
+    #30 0x7a49ad24512b in __sanitizer::CombinedAllocator<__sanitizer::SizeClassAllocator64<__asan::AP64<__sanitizer::LocalAddressSpaceView> >, __sanitizer::LargeMmapAllocatorPtrArrayDynamic>::Allocate(__sanitizer::SizeClassAllocator64LocalCache<__sanitizer::SizeClassAllocator64<__asan::AP64<__sanitizer::LocalAddressSpaceView> > >*, unsigned long, unsigned long) ../../../../src/libsanitizer/sanitizer_common/sanitizer_allocator_combined.h:69
+    #31 0x7a49ad2452fa in __asan::Allocator::Allocate(unsigned long, unsigned long, __sanitizer::BufferedStackTrace*, __asan::AllocType, bool) ../../../../src/libsanitizer/asan/asan_allocator.cpp:590
+    #32 0x7a49ad241b1e in __asan::asan_malloc(unsigned long, __sanitizer::BufferedStackTrace*) ../../../../src/libsanitizer/asan/asan_allocator.cpp:1021
+    #33 0x7a49ad32b5d1 in malloc ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:68
+    #34 0x7a49acebf8f6  (/usr/lib/x86_64-linux-gnu/libstdc++.so.6+0xbf8f6) (BuildId: 3a7a8c6bd922e6314edb7a710fdc0293265c2c42)
+    #35 0x7a49ada8e7ce in call_init elf/dl-init.c:74
+    #36 0x7a49ada8e8e3 in call_init elf/dl-init.c:120
+    #37 0x7a49ada8e8e3 in _dl_init elf/dl-init.c:121
+    #38 0x7a49adaab39f  (/lib64/ld-linux-x86-64.so.2+0x2339f) (BuildId: 6b2f4bfcb50bb93f530e1992b8a9d112650bdae7)
+
+0x76b9ab6e0020 is located 0 bytes inside of 77-byte region [0x76b9ab6e0020,0x76b9ab6e006d)
+freed by thread T0 here:
+    #0 0x7a49ad32a3ff in free ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:51
+    #1 0x7a49ac29faa2 in dl_error_free dlerror.h:54
+    #2 0x7a49ac29faa2 in dl_action_result_errstring_free dlerror.h:72
+    #3 0x7a49ac29faa2 in dl_action_result_errstring_free dlerror.h:65
+    #4 0x7a49ac29faa2 in _dlerror_run dlfcn/dlerror.c:127
+    #5 0x7a49ac2a003d in dlsym_implementation dlfcn/dlsym.c:54
+    #6 0x7a49ac2a003d in ___dlsym dlfcn/dlsym.c:68
+    #7 0x7a49ada8224d in clock_gettime (/mnt/d/大三上/课程/操作系统os/操作系统实训/code/build/time_clock.so+0x124d) (BuildId: 22c64594dc0de3d0d6ed7f78a502479a07288e88)
+    #8 0x7a49ad34ecc9 in __sanitizer::MonotonicNanoTime() ../../../../src/libsanitizer/sanitizer_common/sanitizer_linux_libcdep.cpp:941
+    #9 0x7a49ad244a28 in __sanitizer::SizeClassAllocator64<__asan::AP64<__sanitizer::LocalAddressSpaceView> >::PopulateFreeArray(__sanitizer::AllocatorStats*, unsigned long, __sanitizer::SizeClassAllocator64<__asan::AP64<__sanitizer::LocalAddressSpaceView> >::RegionInfo*, unsigned long) ../../../../src/libsanitizer/sanitizer_common/sanitizer_allocator_primary64.h:813
+    #10 0x7a49ad244d64 in __sanitizer::SizeClassAllocator64<__asan::AP64<__sanitizer::LocalAddressSpaceView> >::GetFromAllocator(__sanitizer::AllocatorStats*, unsigned long, unsigned int*, unsigned long) ../../../../src/libsanitizer/sanitizer_common/sanitizer_allocator_primary64.h:239
+    #11 0x7a49ad244e4e in __sanitizer::SizeClassAllocator64LocalCache<__sanitizer::SizeClassAllocator64<__asan::AP64<__sanitizer::LocalAddressSpaceView> > >::Refill(__sanitizer::SizeClassAllocator64LocalCache<__sanitizer::SizeClassAllocator64<__asan::AP64<__sanitizer::LocalAddressSpaceView> > >::PerClass*, __sanitizer::SizeClassAllocator64<__asan::AP64<__sanitizer::LocalAddressSpaceView> >*, unsigned long) ../../../../src/libsanitizer/sanitizer_common/sanitizer_allocator_local_cache.h:103
+    #12 0x7a49ad24512b in __sanitizer::SizeClassAllocator64LocalCache<__sanitizer::SizeClassAllocator64<__asan::AP64<__sanitizer::LocalAddressSpaceView> > >::Allocate(__sanitizer::SizeClassAllocator64<__asan::AP64<__sanitizer::LocalAddressSpaceView> >*, unsigned long) ../../../../src/libsanitizer/sanitizer_common/sanitizer_allocator_local_cache.h:39
+    #13 0x7a49ad24512b in __sanitizer::CombinedAllocator<__sanitizer::SizeClassAllocator64<__asan::AP64<__sanitizer::LocalAddressSpaceView> >, __sanitizer::LargeMmapAllocatorPtrArrayDynamic>::Allocate(__sanitizer::SizeClassAllocator64LocalCache<__sanitizer::SizeClassAllocator64<__asan::AP64<__sanitizer::LocalAddressSpaceView> > >*, unsigned long, unsigned long) ../../../../src/libsanitizer/sanitizer_common/sanitizer_allocator_combined.h:69
+    #14 0x7a49ad2452fa in __asan::Allocator::Allocate(unsigned long, unsigned long, __sanitizer::BufferedStackTrace*, __asan::AllocType, bool) ../../../../src/libsanitizer/asan/asan_allocator.cpp:590
+    #15 0x7a49ad241b1e in __asan::asan_malloc(unsigned long, __sanitizer::BufferedStackTrace*) ../../../../src/libsanitizer/asan/asan_allocator.cpp:1021
+    #16 0x7a49ad32b5d1 in malloc ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:68
+    #17 0x7a49acebf8f6  (/usr/lib/x86_64-linux-gnu/libstdc++.so.6+0xbf8f6) (BuildId: 3a7a8c6bd922e6314edb7a710fdc0293265c2c42)
+    #18 0x7a49ada8e7ce in call_init elf/dl-init.c:74
+    #19 0x7a49ada8e8e3 in call_init elf/dl-init.c:120
+    #20 0x7a49ada8e8e3 in _dl_init elf/dl-init.c:121
+    #21 0x7a49adaab39f  (/lib64/ld-linux-x86-64.so.2+0x2339f) (BuildId: 6b2f4bfcb50bb93f530e1992b8a9d112650bdae7)
+
+previously allocated by thread T0 here:
+    #0 0x7a49ad32b60f in malloc ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:67
+    #1 0x7a49ada8cd71 in malloc ../include/rtld-malloc.h:56
+    #2 0x7a49ada8cd71 in __GI__dl_exception_create_format elf/dl-exception.c:157
+    #3 0x7a49ada949cf in _dl_lookup_symbol_x elf/dl-lookup.c:804
+    #4 0x7a49ac393eb1 in do_sym elf/dl-sym.c:146
+    #5 0x7a49ac393eb1 in _dl_sym elf/dl-sym.c:195
+    #6 0x7a49ac29ff9f in dlsym_doit dlfcn/dlsym.c:40
+    #7 0x7a49ada8a512 in __GI__dl_catch_exception elf/dl-catch.c:241
+    #8 0x7a49ada8a658 in _dl_catch_error elf/dl-catch.c:260
+    #9 0x7a49ac29f992 in _dlerror_run dlfcn/dlerror.c:138
+    #10 0x7a49ac2a003d in dlsym_implementation dlfcn/dlsym.c:54
+    #11 0x7a49ac2a003d in ___dlsym dlfcn/dlsym.c:68
+    #12 0x7a49ad362caa in InitializeSwiftDemangler ../../../../src/libsanitizer/sanitizer_common/sanitizer_symbolizer_posix_libcdep.cpp:75
+    #13 0x7a49ad362caa in __sanitizer::Symbolizer::LateInitialize() ../../../../src/libsanitizer/sanitizer_common/sanitizer_symbolizer_posix_libcdep.cpp:529
+    #14 0x7a49ad33b2c6 in AsanInitInternal ../../../../src/libsanitizer/asan/asan_rtl.cpp:549
+    #15 0x7a49ad33b464 in AsanInitInternal ../../../../src/libsanitizer/asan/asan_rtl.cpp:429
+    #16 0x7a49ad33b464 in __asan::AsanInitFromRtl() ../../../../src/libsanitizer/asan/asan_rtl.cpp:567
+    #17 0x7a49ada8e93e in _dl_init elf/dl-init.c:106
+    #18 0x7a49adaab39f  (/lib64/ld-linux-x86-64.so.2+0x2339f) (BuildId: 6b2f4bfcb50bb93f530e1992b8a9d112650bdae7)
+
+SUMMARY: AddressSanitizer: double-free dlerror.h:54 in dl_error_free
+==4039==ABORTING

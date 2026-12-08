@@ -1,0 +1,27 @@
+{
+  "node": "CCC",
+  "kernel": "6.6.87.2-microsoft-standard-WSL2",
+  "seed": 20261207,
+  "stage": "fs-boundaries",
+  "started": "2026-12-08T11:59:24+0800",
+  "owned_temp": "/tmp/oslab-stagefs-boundaries-3312u716",
+  "purpose": "rebuildable disk images, backup copies, unit fixtures",
+  "shm": "anonymous memfd only; no named /dev/shm paths",
+  "shared_storage": [],
+  "formal_assets": "source, configs, inputs, outputs and logs retained in workspace evidence",
+  "commands": [
+    [
+      "/mnt/d/大三上/课程/操作系统os/操作系统实训/code/build/unit",
+      "/tmp/oslab-stagefs-boundaries-3312u716/unit"
+    ]
+  ],
+  "status": "PASS",
+  "binary": "/mnt/d/大三上/课程/操作系统os/操作系统实训/code/build/oslab",
+  "binary_sha256": "e05f57f9266a2a2f1e0a42f71d79de152d5c8786a24bce95107115b16fdefe33",
+  "unit_binary_sha256": "f7e217c990c75bfb46eafcbbb9d930ead2a9ed38bf5d11c6fe2a74241c50a162",
+  "shutdown_errors": [],
+  "checks": [
+    "full disk, reserve, cache rollback, atomic batches and crash-window matrix"
+  ],
+  "finished": "2026-12-08T11:59:25+0800"
+}

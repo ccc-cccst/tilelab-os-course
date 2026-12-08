@@ -1,0 +1,20 @@
+[
+  {
+    "policy": "priority",
+    "high_wait_mean_ms": 92.70833333333333,
+    "high_wait_sd_ms": 51.84800458754555,
+    "normal_turnaround_mean_ms": 351.5,
+    "normal_turnaround_sd_ms": 213.00469478394132,
+    "normal_turnaround_max_ms": 460,
+    "aging_dispatches": 0
+  },
+  {
+    "policy": "aging",
+    "high_wait_mean_ms": 200.08333333333334,
+    "high_wait_sd_ms": 160.02823573321072,
+    "normal_turnaround_mean_ms": 341.75,
+    "normal_turnaround_sd_ms": 1.5,
+    "normal_turnaround_max_ms": 343,
+    "aging_dispatches": 288
+  }
+]

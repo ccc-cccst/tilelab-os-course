@@ -1,0 +1,36 @@
+[
+  {
+    "server_pid": 800,
+    "kernel_children": [
+      801,
+      802,
+      803,
+      804
+    ],
+    "api_workers": [
+      801,
+      802,
+      803,
+      804
+    ],
+    "kernel_states": {
+      "801": {
+        "state": "S",
+        "parent": 800
+      },
+      "802": {
+        "state": "S",
+        "parent": 800
+      },
+      "803": {
+        "state": "S",
+        "parent": 800
+      },
+      "804": {
+        "state": "S",
+        "parent": 800
+      }
+    },
+    "settle_timeout_seconds": 5
+  }
+]

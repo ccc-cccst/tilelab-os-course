@@ -1,0 +1,48 @@
+{
+  "node": "CCC",
+  "kernel": "6.6.87.2-microsoft-standard-WSL2",
+  "seed": 20261207,
+  "stage": "ui-boundary-patches",
+  "started": "2026-12-08T12:23:08+08:00",
+  "owned_temp": "/tmp/oslab-stageui-boundary-patches-k_tol5q4",
+  "purpose": "rebuildable disk images, backup copies, unit fixtures",
+  "shm": "anonymous memfd only; no named /dev/shm paths",
+  "shared_storage": [],
+  "formal_assets": "source, configs, inputs, outputs and logs retained in workspace evidence",
+  "commands": [
+    [
+      "/mnt/d/大三上/课程/操作系统os/操作系统实训/code/build/oslab",
+      "--disk",
+      "/tmp/oslab-stageui-boundary-patches-k_tol5q4/browser-patches.img",
+      "--disk-mb",
+      "128",
+      "--web",
+      "/mnt/d/大三上/课程/操作系统os/操作系统实训/code/web",
+      "--port",
+      "8080",
+      "--workers",
+      "4",
+      "--delay",
+      "0",
+      "--timeout",
+      "5000",
+      "--ipc",
+      "socket",
+      "--policy",
+      "priority",
+      "--cache",
+      "16",
+      "--aging-ms",
+      "1000"
+    ]
+  ],
+  "status": "PASS",
+  "binary": "/mnt/d/大三上/课程/操作系统os/操作系统实训/code/build/oslab",
+  "binary_sha256": "1c86c6a55d60be3826b2244958262cf04af6b68b79e304ef0a017834190367a5",
+  "shutdown_errors": [],
+  "checks": [
+    "browser fixture: 4K hash, fsck, kernel pool; UI assertions in output/playwright/patch-gate.json"
+  ],
+  "finished": "2026-12-08T12:26:07+08:00",
+  "browser_evidence": "output/playwright/strict-storage-20261208-122402"
+}

@@ -1,0 +1,19 @@
+VERIFY resilience-socket/job3: Max Pixel Diff = 0; SHA-256 Match cc71a66294cd37220f59de78bcf9beb6094c687f6e098c1d01720a62754083c3
+VERIFY resilience-socket/job2: Max Pixel Diff = 0; SHA-256 Match 231eeca7ac726242c201f3d501ea710f1ef30e50649524b6d1940b2017df79b3
+VERIFY resilience-socket/job1: Max Pixel Diff = 0; SHA-256 Match 4c5c6aca369eca7bc780ae0004b11f283526f04f9ee0c7db0ffdde1b3109581a
+VERIFY resilience-socket/job4: Max Pixel Diff = 0; SHA-256 Match 300ef85162a13f17e585db30ab19350d24afba8348988ffc59ceaffd1fbdef50
+VERIFY resilience-socket/job5: Max Pixel Diff = 0; SHA-256 Match c7787c1370131a25996870e3b1e7493729782ba4e45e47ff7d299031391e7f54
+VERIFY resilience-socket/job6: Max Pixel Diff = 0; SHA-256 Match 7539e21a717b2bd418a91a56f316111adc7b2d6567a26f9b23587dfc1c099cb6
+VERIFY resilience-socket/job8: Max Pixel Diff = 0; SHA-256 Match e547587c2c236a3ff8b9b78754e7db03d28fe982d7710c6ca0143c80833b1fd1
+VERIFY resilience-socket/job7: Max Pixel Diff = 0; SHA-256 Match 39a49ccbd94218cb0c5790c71a757b7df0df4c695b80e3ef9ac529de376c9915
+PASS Stage 3 socket: 8 jobs / 10 worker kills / server crash; independent pixel/SHA-256 verification, exactly-once contribution, fsck
+VERIFY resilience-shm/job1: Max Pixel Diff = 0; SHA-256 Match cc71a66294cd37220f59de78bcf9beb6094c687f6e098c1d01720a62754083c3
+VERIFY resilience-shm/job3: Max Pixel Diff = 0; SHA-256 Match 231eeca7ac726242c201f3d501ea710f1ef30e50649524b6d1940b2017df79b3
+VERIFY resilience-shm/job2: Max Pixel Diff = 0; SHA-256 Match 4c5c6aca369eca7bc780ae0004b11f283526f04f9ee0c7db0ffdde1b3109581a
+VERIFY resilience-shm/job4: Max Pixel Diff = 0; SHA-256 Match 300ef85162a13f17e585db30ab19350d24afba8348988ffc59ceaffd1fbdef50
+VERIFY resilience-shm/job6: Max Pixel Diff = 0; SHA-256 Match c7787c1370131a25996870e3b1e7493729782ba4e45e47ff7d299031391e7f54
+VERIFY resilience-shm/job5: Max Pixel Diff = 0; SHA-256 Match 7539e21a717b2bd418a91a56f316111adc7b2d6567a26f9b23587dfc1c099cb6
+VERIFY resilience-shm/job7: Max Pixel Diff = 0; SHA-256 Match e547587c2c236a3ff8b9b78754e7db03d28fe982d7710c6ca0143c80833b1fd1
+VERIFY resilience-shm/job8: Max Pixel Diff = 0; SHA-256 Match 39a49ccbd94218cb0c5790c71a757b7df0df4c695b80e3ef9ac529de376c9915
+PASS Stage 3 shm: 8 jobs / 10 worker kills / server crash; independent pixel/SHA-256 verification, exactly-once contribution, fsck
+CLEANUP /tmp/oslab-stageall-chaos-ag6ub2cx: 268435456 logical bytes; 18636800 allocated bytes (tmpfs)

@@ -1,0 +1,214 @@
+- generic [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - strong [ref=e4]: TileLab
+      - generic [ref=e5]: 并行图像处理与故障恢复
+    - generic [ref=e6]:
+      - generic [ref=e7]: admin · 已连接
+      - button "切换账号" [ref=e8] [cursor=pointer]
+  - main [ref=e9]:
+    - status [ref=e10]: 作业 1 已提交。
+    - generic [ref=e11]:
+      - complementary [ref=e12]:
+        - generic [ref=e13]:
+          - heading "提交图像作业" [level=1] [ref=e14]
+          - generic [ref=e15] [cursor=pointer]:
+            - text: 选择图片
+            - button "选择图片" [ref=e16]
+          - paragraph [ref=e17]: ui-input.ppm
+          - button "生成示例图" [ref=e18] [cursor=pointer]
+          - generic [ref=e19]:
+            - text: 处理操作
+            - combobox "处理操作" [ref=e20]:
+              - option "灰度化 Grayscale" [selected]
+              - option "反色 Invert"
+              - option "高斯模糊 Gaussian 5×5"
+          - generic [ref=e21]:
+            - text: 作业优先级
+            - combobox "作业优先级" [ref=e22]:
+              - option "普通 Normal" [selected]
+              - option "高 High"
+          - button "提交作业" [ref=e23] [cursor=pointer]
+        - generic [ref=e24]:
+          - heading "作业记录" [level=2] [ref=e25]
+          - button "作业 1 · 灰度化 admin · 普通 · 已完成 9/9 9" [ref=e374] [cursor=pointer]:
+            - strong [ref=e375]: 作业 1 · 灰度化
+            - generic [ref=e376]: admin · 普通 · 已完成 9/9
+            - progressbar [ref=e377]
+      - generic [ref=e28]:
+        - generic [ref=e29]:
+          - generic [ref=e30]:
+            - generic [ref=e31]:
+              - heading "作业 1 · 灰度化" [level=2] [ref=e183]
+              - paragraph [ref=e33]: 257 × 259 · 9/9 图块已提交
+            - button "下载结果" [ref=e34] [cursor=pointer]
+          - generic "图像图块状态，选择下方图块编号查看执行历史" [ref=e36]
+          - generic [ref=e37]:
+            - generic [ref=e38]: 等待
+            - generic [ref=e39]: 计算中
+            - generic [ref=e40]: 已提交
+            - generic [ref=e41]: 重试
+        - generic [ref=e42]:
+          - generic [ref=e43]:
+            - heading "单块执行历史" [level=2] [ref=e44]
+            - generic [ref=e45]:
+              - text: 图块
+              - combobox "选择图块" [ref=e46]:
+                - option "#0 (0,0)" [selected]
+                - option "#1 (128,0)"
+                - option "#2 (256,0)"
+                - option "#3 (0,128)"
+                - option "#4 (128,128)"
+                - option "#5 (256,128)"
+                - option "#6 (0,256)"
+                - option "#7 (128,256)"
+                - option "#8 (256,256)"
+          - generic [ref=e47]:
+            - paragraph [ref=e378]: "图块 #0 · 128×128 · COMPLETED · 重试 0 次"
+            - generic [ref=e379]:
+              - strong [ref=e380]: Attempt 65537 · PID 4425
+              - paragraph [ref=e381]: COMMITTED
+              - paragraph [ref=e382]: 派发 576,354 ms
+              - paragraph [ref=e383]: 结束 576,661 ms · 307 ms
+    - generic [ref=e49]:
+      - generic [ref=e50]:
+        - generic [ref=e51]:
+          - heading "就绪队列与进程时间线" [level=2] [ref=e52]
+          - paragraph [ref=e53]: 每条泳道对应真实 Linux 工作进程。老化提权派发 0 次。
+        - generic [ref=e81]: 策略 priority · IPC socket
+      - generic [ref=e82]:
+        - generic [ref=e384]:
+          - strong [ref=e385]: PID 4425
+          - generic [ref=e386]: IDLE
+          - button "终止" [disabled] [ref=e387]
+        - generic [ref=e388]:
+          - strong [ref=e389]: PID 4426
+          - generic [ref=e390]: IDLE
+          - button "终止" [disabled] [ref=e391]
+        - generic [ref=e392]:
+          - strong [ref=e393]: PID 4427
+          - generic [ref=e394]: IDLE
+          - button "终止" [disabled] [ref=e395]
+        - generic [ref=e396]:
+          - strong [ref=e397]: PID 4428
+          - generic [ref=e398]: IDLE
+          - button "终止" [disabled] [ref=e399]
+      - generic [ref=e54]:
+        - generic [ref=e55]:
+          - heading "高优先级就绪队列" [level=3] [ref=e56]
+          - paragraph [ref=e400]: 队列为空
+          - heading "普通就绪队列" [level=3] [ref=e58]
+          - paragraph [ref=e401]: 队列为空
+        - generic "工作进程图块执行甘特图" [ref=e61]
+    - group [ref=e101]:
+      - generic "管理员工具 · 调度、磁盘与恢复" [active] [ref=e102] [cursor=pointer]
+      - generic [ref=e402]:
+        - generic [ref=e403]:
+          - text: 调度策略
+          - combobox "调度策略" [ref=e404]:
+            - option "静态优先级" [selected]
+            - option "FCFS"
+            - option "优先级老化"
+            - option "3:1 加权公平"
+        - generic [ref=e405]:
+          - text: 老化阈值（ms）
+          - spinbutton "老化阈值（ms）" [ref=e406]: "1000"
+        - generic [ref=e407]:
+          - text: 每块演示延时
+          - status "每块演示延时 0" [ref=e408]: 300 ms
+          - slider [ref=e409]: "300"
+        - generic [ref=e410]:
+          - text: 缓存容量（块）
+          - spinbutton "缓存容量（块）" [ref=e411]: "16"
+        - button "应用设置" [ref=e412] [cursor=pointer]
+        - button "运行 fsck" [ref=e413] [cursor=pointer]
+        - button "创建备份" [ref=e414] [cursor=pointer]
+        - button "恢复备份" [ref=e415] [cursor=pointer]
+        - button "刷新磁盘透视" [ref=e416] [cursor=pointer]
+      - generic [ref=e417]: 尚未运行检查。
+      - generic [ref=e418]:
+        - generic [ref=e419]:
+          - paragraph [ref=e420]: 点击“刷新磁盘透视”读取实际块归属。
+          - generic "磁盘物理块归属与缓存热点" [ref=e421]
+          - paragraph [ref=e422]: 白：空闲 深蓝：元数据 淡蓝：日志 绿：文件数据 橙框：缓存热点 金色：选中文件
+        - generic [ref=e424]:
+          - text: 文件 inode 与索引
+          - combobox "文件 inode 与索引" [ref=e425]
+    - generic [ref=e62]:
+      - heading "调度与恢复事件" [level=2] [ref=e63]
+      - generic [ref=e64]:
+        - generic [ref=e427]:
+          - time [ref=e428]: 577,287 ms
+          - generic [ref=e429]: JOB_COMPLETED · J1/T0 · A0 · PID 0
+        - generic [ref=e430]:
+          - time [ref=e431]: 577,278 ms
+          - generic [ref=e432]: COMMITTED · J1/T8 · A65537 · PID 4427
+        - generic [ref=e433]:
+          - time [ref=e434]: 576,977 ms
+          - generic [ref=e435]: COMMITTED · J1/T7 · A65537 · PID 4428
+        - generic [ref=e436]:
+          - time [ref=e437]: 576,976 ms
+          - generic [ref=e438]: COMMITTED · J1/T6 · A65537 · PID 4426
+        - generic [ref=e439]:
+          - time [ref=e440]: 576,974 ms
+          - generic [ref=e441]: COMMITTED · J1/T5 · A65537 · PID 4425
+        - generic [ref=e442]:
+          - time [ref=e443]: 576,973 ms
+          - generic [ref=e444]: DISPATCH · J1/T8 · A65537 · PID 4427
+        - generic [ref=e445]:
+          - time [ref=e446]: 576,973 ms
+          - generic [ref=e447]: COMMITTED · J1/T4 · A65537 · PID 4427
+        - generic [ref=e448]:
+          - time [ref=e449]: 576,669 ms
+          - generic [ref=e450]: DISPATCH · J1/T7 · A65537 · PID 4428
+        - generic [ref=e451]:
+          - time [ref=e452]: 576,669 ms
+          - generic [ref=e453]: DISPATCH · J1/T6 · A65537 · PID 4426
+        - generic [ref=e454]:
+          - time [ref=e455]: 576,669 ms
+          - generic [ref=e456]: DISPATCH · J1/T5 · A65537 · PID 4425
+        - generic [ref=e457]:
+          - time [ref=e458]: 576,669 ms
+          - generic [ref=e459]: COMMITTED · J1/T3 · A65537 · PID 4428
+        - generic [ref=e460]:
+          - time [ref=e461]: 576,666 ms
+          - generic [ref=e462]: COMMITTED · J1/T1 · A65537 · PID 4426
+        - generic [ref=e463]:
+          - time [ref=e464]: 576,663 ms
+          - generic [ref=e465]: COMMITTED · J1/T0 · A65537 · PID 4425
+        - generic [ref=e466]:
+          - time [ref=e467]: 576,659 ms
+          - generic [ref=e468]: DISPATCH · J1/T4 · A65537 · PID 4427
+        - generic [ref=e469]:
+          - time [ref=e470]: 576,658 ms
+          - generic [ref=e471]: COMMITTED · J1/T2 · A65537 · PID 4427
+        - generic [ref=e472]:
+          - time [ref=e473]: 576,356 ms
+          - generic [ref=e474]: DISPATCH · J1/T3 · A65537 · PID 4428
+        - generic [ref=e475]:
+          - time [ref=e476]: 576,355 ms
+          - generic [ref=e477]: DISPATCH · J1/T2 · A65537 · PID 4427
+        - generic [ref=e478]:
+          - time [ref=e479]: 576,355 ms
+          - generic [ref=e480]: DISPATCH · J1/T1 · A65537 · PID 4426
+        - generic [ref=e481]:
+          - time [ref=e482]: 576,355 ms
+          - generic [ref=e483]: DISPATCH · J1/T0 · A65537 · PID 4425
+        - generic [ref=e484]:
+          - time [ref=e485]: 576,354 ms
+          - generic [ref=e486]: JOB_SUBMITTED · J1/T0 · A0 · PID 0
+        - generic [ref=e487]:
+          - time [ref=e488]: 464,554 ms
+          - generic [ref=e489]: WORKER_STARTED
+        - generic [ref=e490]:
+          - time [ref=e491]: 464,554 ms
+          - generic [ref=e492]: WORKER_STARTED
+        - generic [ref=e493]:
+          - time [ref=e494]: 464,553 ms
+          - generic [ref=e495]: WORKER_STARTED
+        - generic [ref=e496]:
+          - time [ref=e497]: 464,552 ms
+          - generic [ref=e498]: WORKER_STARTED
+    - generic [ref=e66]:
+      - generic [ref=e67]: 磁盘 1.4 / 128 MiB · 缓存命中 125 / 395
+      - generic [ref=e68]: 性能测试请将演示延时设为 0 ms。

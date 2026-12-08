@@ -1,0 +1,14 @@
+1,pwrite,827392,4096,1,after
+2,fdatasync,0,0,0,after
+3,pwrite,278528,16400,0,after
+4,fdatasync,0,0,0,after
+5,pwrite,274432,4096,1246645298,after
+6,fdatasync,0,0,0,after
+7,pwrite,0,4096,1330857555,after
+8,pwrite,4096,4096,4294967295,after
+9,pwrite,8192,4096,15,after
+10,pwrite,12288,4096,2,after
+11,fdatasync,0,0,0,after
+12,pwrite,274432,4096,0,after
+13,fdatasync,0,0,0,after
+14,fdatasync,0,0,0,after

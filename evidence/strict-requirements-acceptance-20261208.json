@@ -1,0 +1,290 @@
+{
+  "ok": true,
+  "time": "2026-12-08T12:46:35+0800",
+  "node": "CCC",
+  "scope": "current production-source fingerprints, executed tests and original saved outputs; no physical power-loss claim",
+  "sources": [
+    {
+      "path": "D:\\大三上\\课程\\操作系统os\\操作系统实训\\操作系统实训课程指引.pdf",
+      "sha256": "3cdac960c3812827e43dbbf1201825aced033d8df393f193aaee53ef2c24324c"
+    },
+    {
+      "path": "D:\\大三上\\课程\\操作系统os\\操作系统实训\\项目分阶段设计思路与开发方案.md",
+      "sha256": "952e6ce91737be545ad7097b70e387374128dfe943cb7bf7abc76619f3cf9db9"
+    }
+  ],
+  "requirement_review": {
+    "method": "visual review of all four scanned Chinese guide pages; PDF text extraction was empty",
+    "pages": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "requirements": [
+    {
+      "id": "2.1",
+      "pages": [
+        1
+      ],
+      "status": "PASS",
+      "evidence": [
+        "functional_asan",
+        "chaos_asan",
+        "browser"
+      ],
+      "checked": "Linux/C++ core, simultaneous clients, ordinary/admin authorization"
+    },
+    {
+      "id": "2.2",
+      "pages": [
+        1,
+        2
+      ],
+      "status": "PASS",
+      "evidence": [
+        "functional_asan",
+        "chaos_asan"
+      ],
+      "checked": "four real workers, FIFO priority dispatch, halo operators, exact independent outputs"
+    },
+    {
+      "id": "2.3",
+      "pages": [
+        2
+      ],
+      "status": "PASS",
+      "evidence": [
+        "storage",
+        "unit_release",
+        "functional_asan",
+        "http_boundaries_asan"
+      ],
+      "checked": "inode storage, paths, allocation/deletion, persistence, concurrent protection, ENOSPC and atomic result visibility"
+    },
+    {
+      "id": "2.4",
+      "pages": [
+        2
+      ],
+      "status": "PASS",
+      "evidence": [
+        "chaos_asan",
+        "http_boundaries_asan"
+      ],
+      "checked": "exit/reap/requeue/redispatch, preserved priority, exactly-once valid contributions"
+    },
+    {
+      "id": "2.5",
+      "pages": [
+        2
+      ],
+      "status": "PASS",
+      "evidence": [
+        "browser"
+      ],
+      "checked": "actual painted pixels, real queues/PIDs/attempts, image download, file physical-block selection"
+    },
+    {
+      "id": "2.6",
+      "pages": [
+        2,
+        3
+      ],
+      "status": "PASS",
+      "evidence": [
+        "benchmarks",
+        "functional_asan",
+        "chaos_asan"
+      ],
+      "checked": "cache replay, consistent backup/restore, server resume, four scheduling policies"
+    },
+    {
+      "id": "Stage 4 / course report and slides",
+      "status": "DEFERRED_BY_USER"
+    }
+  ],
+  "fix": {
+    "issue": "commit EIO poisoned mount still allowed uncommitted reads/fsck/sync and late mutation before rejection",
+    "reproduction": "evidence/stagestrict-storage-20261208-121222-2583",
+    "behavior": "reject all 16 operational APIs before work; stats expose needs_remount; no destructor flush after commit error"
+  },
+  "focus_counts": {
+    "commit_crash_cuts": 942,
+    "recovery_crash_cuts": 510,
+    "eio_cuts_release": 27,
+    "eio_cuts_asan": 27,
+    "malformed_journals": 8,
+    "metadata_pages": 67,
+    "inode_slots": 2048,
+    "confirmed_worker_kills": 20
+  },
+  "runs": {
+    "storage": {
+      "directory": "evidence/stagestrict-storage-20261208-121825-8671",
+      "manifest_sha256": "eb8ba0615e1a4fb3aca427e9d19fa5807854822d28c517634ad0a810a4a28cf5",
+      "binary_sha256": "1c86c6a55d60be3826b2244958262cf04af6b68b79e304ef0a017834190367a5",
+      "checks": [
+        "27 commit EIO cuts: all 16 operational APIs blocked, no later write/sync, remount recovers old/new",
+        "942 commit syscall cuts and 510 repeated-recovery cuts; exact metadata/journal dirty-page oracle"
+      ]
+    },
+    "storage_asan": {
+      "directory": "evidence/stagestrict-storage-20261208-122147-13980",
+      "manifest_sha256": "145e7c3d4b4164b917de67521c18d4095587b7cf31e02b1098fbed3818cfa1a0",
+      "binary_sha256": "209cd8fe81e42ea3f0684e91b7970988b87af6ad6af051e48ceeb06814a1bef2",
+      "checks": [
+        "27 commit EIO cuts: all 16 operational APIs blocked, no later write/sync, remount recovers old/new"
+      ]
+    },
+    "invalid_journal": {
+      "directory": "evidence/stagestrict-storage-20261208-122307-15348",
+      "manifest_sha256": "b4b1b50b04ecba732bda4236203bb327738562134f2c23ba0e78af57f44dea0c",
+      "binary_sha256": "1c86c6a55d60be3826b2244958262cf04af6b68b79e304ef0a017834190367a5",
+      "checks": [
+        "eight malformed committed journals rejected before any home write; independent CRC and unchanged-image hashes"
+      ]
+    },
+    "unit_release": {
+      "directory": "evidence/stagefs-boundaries-20261208-122617-17386",
+      "manifest_sha256": "d80b278ac008187e85bd6dd9013f2bb1b1f4a126a71ad049f820bce256e7d401",
+      "binary_sha256": "1c86c6a55d60be3826b2244958262cf04af6b68b79e304ef0a017834190367a5",
+      "checks": [
+        "full disk, reserve, cache rollback, atomic batches and crash-window matrix"
+      ]
+    },
+    "functional_asan": {
+      "directory": "evidence/stageall-20261208-121910-12539",
+      "manifest_sha256": "dd89af4e5365e5e9a41241accc1714322192c4904dca3a91dc8d64fe74a033cb",
+      "binary_sha256": "209cd8fe81e42ea3f0684e91b7970988b87af6ad6af051e48ceeb06814a1bef2",
+      "checks": [
+        "filesystem/image/scheduler unit gates",
+        "real worker framing and malformed-input gates",
+        "Stage 1: two users, four real processes, priority/FIFO, two external SIGKILL recoveries, exact independent references, authorization, HTTP framing, persistence, fsck, no zombies",
+        "Stage 2: server crash resumes missing tiles only, consistent backup/restore preserves SHA-256, restored fsck and disk mapping",
+        "Stage 3 socket: SIGSTOP + SIGKILL; independent pixel/SHA-256 verification, exactly-once contribution, fsck",
+        "Stage 3 shm: SIGSTOP + SIGKILL; independent pixel/SHA-256 verification, exactly-once contribution, fsck"
+      ]
+    },
+    "http_boundaries_asan": {
+      "directory": "evidence/stageboundary-patches-20261208-121930-12824",
+      "manifest_sha256": "bd77c5a13ea59eb4b81595ce8adfc6df094ff6dfcd08a47ad8bb6a6c39847966",
+      "binary_sha256": "209cd8fe81e42ea3f0684e91b7970988b87af6ad6af051e48ceeb06814a1bef2",
+      "checks": [
+        "five source-fit/output-unfit jobs rejected without changing allocation; existing paused job completes",
+        "HTTP source allocation failure: rollback, truthful job state, unaffected peer, fsck",
+        "HTTP tile allocation failure: rollback, truthful job state, unaffected peer, fsck",
+        "HTTP metadata allocation failure: rollback, truthful job state, unaffected peer, fsck",
+        "HTTP final allocation failure: rollback, truthful job state, unaffected peer, fsck",
+        "server rejects bad_crc result and finishes bit-exactly",
+        "server rejects wrong_attempt result and finishes bit-exactly",
+        "server rejects length result and finishes bit-exactly",
+        "server rejects partial result and finishes bit-exactly",
+        "server rejects duplicate result and finishes bit-exactly",
+        "server rejects late result and finishes bit-exactly",
+        "crash before first result resumes job with a fresh durable attempt epoch"
+      ]
+    },
+    "chaos_asan": {
+      "directory": "evidence/stageall-chaos-20261208-121939-8416",
+      "manifest_sha256": "e324341f7cd4cde5ea2a04b4a10f106e90ea37f2d93d63b6da7ec96560074a6a",
+      "binary_sha256": "209cd8fe81e42ea3f0684e91b7970988b87af6ad6af051e48ceeb06814a1bef2",
+      "checks": [
+        "Stage 3 socket: 8 jobs / 10 worker kills / server crash; independent pixel/SHA-256 verification, exactly-once contribution, fsck",
+        "Stage 3 shm: 8 jobs / 10 worker kills / server crash; independent pixel/SHA-256 verification, exactly-once contribution, fsck"
+      ]
+    },
+    "browser": {
+      "directory": "evidence/stageui-boundary-patches-20261208-122308-15325",
+      "manifest_sha256": "dbf189f112c57d17467408aa80a8eb831c7bbe2696e4af2e80a818f615a185af",
+      "binary_sha256": "1c86c6a55d60be3826b2244958262cf04af6b68b79e304ef0a017834190367a5",
+      "checks": [
+        "browser fixture: 4K hash, fsck, kernel pool; UI assertions in output/playwright/patch-gate.json"
+      ]
+    },
+    "benchmarks": {
+      "directory": "evidence/stage2-benchmarks-locality-aging-20261208-122624-17495",
+      "manifest_sha256": "d04c269ec1b8b203d1951198f1099c51138bf7be70afaf015987cce156900065",
+      "binary_sha256": "1c86c6a55d60be3826b2244958262cf04af6b68b79e304ef0a017834190367a5",
+      "checks": [
+        "fixed hotspot cache trace; 4/8/16/32 differentiated by measured hit rates",
+        "scheduling: 4 policies x 3 repeats; real aging bypasses asserted"
+      ]
+    }
+  },
+  "verified_output_records": [
+    "evidence/stageall-20261208-121910-12539/extensions-job1.verification.json",
+    "evidence/stageall-20261208-121910-12539/required-job1.verification.json",
+    "evidence/stageall-20261208-121910-12539/required-job2.verification.json",
+    "evidence/stageall-20261208-121910-12539/resilience-shm-job1.verification.json",
+    "evidence/stageall-20261208-121910-12539/resilience-shm-job2.verification.json",
+    "evidence/stageall-20261208-121910-12539/resilience-shm-job3.verification.json",
+    "evidence/stageall-20261208-121910-12539/resilience-shm-job4.verification.json",
+    "evidence/stageall-20261208-121910-12539/resilience-socket-job1.verification.json",
+    "evidence/stageall-20261208-121910-12539/resilience-socket-job2.verification.json",
+    "evidence/stageall-20261208-121910-12539/resilience-socket-job3.verification.json",
+    "evidence/stageall-20261208-121910-12539/resilience-socket-job4.verification.json",
+    "evidence/stageboundary-patches-20261208-121930-12824/admission-job1.verification.json",
+    "evidence/stageboundary-patches-20261208-121930-12824/dispatch-crash-job1.verification.json",
+    "evidence/stageboundary-patches-20261208-121930-12824/enospc-final-job1.verification.json",
+    "evidence/stageboundary-patches-20261208-121930-12824/enospc-metadata-job1.verification.json",
+    "evidence/stageboundary-patches-20261208-121930-12824/enospc-source-job1.verification.json",
+    "evidence/stageboundary-patches-20261208-121930-12824/enospc-source-job2.verification.json",
+    "evidence/stageboundary-patches-20261208-121930-12824/enospc-tile-job1.verification.json",
+    "evidence/stageboundary-patches-20261208-121930-12824/invalid-bad_crc-job1.verification.json",
+    "evidence/stageboundary-patches-20261208-121930-12824/invalid-duplicate-job1.verification.json",
+    "evidence/stageboundary-patches-20261208-121930-12824/invalid-late-job1.verification.json",
+    "evidence/stageboundary-patches-20261208-121930-12824/invalid-length-job1.verification.json",
+    "evidence/stageboundary-patches-20261208-121930-12824/invalid-partial-job1.verification.json",
+    "evidence/stageboundary-patches-20261208-121930-12824/invalid-wrong_attempt-job1.verification.json",
+    "evidence/stageall-chaos-20261208-121939-8416/resilience-shm-job1.verification.json",
+    "evidence/stageall-chaos-20261208-121939-8416/resilience-shm-job2.verification.json",
+    "evidence/stageall-chaos-20261208-121939-8416/resilience-shm-job3.verification.json",
+    "evidence/stageall-chaos-20261208-121939-8416/resilience-shm-job4.verification.json",
+    "evidence/stageall-chaos-20261208-121939-8416/resilience-shm-job5.verification.json",
+    "evidence/stageall-chaos-20261208-121939-8416/resilience-shm-job6.verification.json",
+    "evidence/stageall-chaos-20261208-121939-8416/resilience-shm-job7.verification.json",
+    "evidence/stageall-chaos-20261208-121939-8416/resilience-shm-job8.verification.json",
+    "evidence/stageall-chaos-20261208-121939-8416/resilience-socket-job1.verification.json",
+    "evidence/stageall-chaos-20261208-121939-8416/resilience-socket-job2.verification.json",
+    "evidence/stageall-chaos-20261208-121939-8416/resilience-socket-job3.verification.json",
+    "evidence/stageall-chaos-20261208-121939-8416/resilience-socket-job4.verification.json",
+    "evidence/stageall-chaos-20261208-121939-8416/resilience-socket-job5.verification.json",
+    "evidence/stageall-chaos-20261208-121939-8416/resilience-socket-job6.verification.json",
+    "evidence/stageall-chaos-20261208-121939-8416/resilience-socket-job7.verification.json",
+    "evidence/stageall-chaos-20261208-121939-8416/resilience-socket-job8.verification.json"
+  ],
+  "browser_evidence": "output/playwright/strict-storage-20261208-122402",
+  "production_sha256": {
+    "src/common.cpp": "a20517c9d4667746da5bb6c42b25024b75564f08c42f46be47fd050544b72d90",
+    "src/main.cpp": "e4ac18ae56690487186039d866ba393f6d5fe44b39f71eee57002902a7a0f364",
+    "src/scheduler.cpp": "5feb33a52cf1666b73dd4308dee5c4038d98578de8c9356755f738722db2f98c",
+    "src/fs/fs.cpp": "766f6cdb2bb1fe5480ff6c8e1ee81b0a4cb4191325d7b8cf9efe9ce161883463",
+    "src/image/image.cpp": "7249482cefca7fefa93084098ce68e4f55fdff2292753d701c80b45c2b6191ba",
+    "src/server/server.cpp": "dd8f8d01683e3e67fc1d0a622ab38effb33ca7e0aa8100ce191900b3e52dd640",
+    "src/worker/worker.cpp": "53bd206bbdcab162d925a5150180424a95a574bde297752d50ba4d145f313bdd",
+    "include/common.h": "399244b3b5d6482e0748fa437ce9eeba2b6a10e8286114193a9bf16b9df9737f",
+    "include/fs.h": "b802b908219438dfb23f6af61e97aa720b6e830fa9981ad044e94613a13ea3ce",
+    "include/image.h": "3ad24ae2caedece8d85ad2ee7cf8e4bbb7ddcd928248cfefb85bfef4e6d0902f",
+    "include/protocol.h": "8ff33bc70cf3d456b943f4c49f0787eb669ff8ed7c1573f898609ddb5dae025c",
+    "include/scheduler.h": "4ad45513020d95353a1ba25f8a0a63c4d6200c62c182735f82ee75a34a2ce800",
+    "include/server.h": "27292b94b610470ba3ef871b69f4cb288026c99b8b5ea35098f6c2be4b1952de",
+    "web/app.js": "865068ab50244f270054f4802deeed0b0544234b0a434a83818e202bef8ee9a1",
+    "web/index.html": "07169bcbf273de032d8c9a7b7c6bb1b80df46c5d145a84ba03477f1eb70e548b",
+    "web/style.css": "b11d500d00fa8acaa0a6e53d3ddd9db133368e6b46de5a330911b12bfb734155"
+  },
+  "approved_design_differences": [
+    "2048 inodes fit 64 table pages",
+    "journal/COW replaces temporary-file rename",
+    "one recursive filesystem mutex and server owner",
+    "BMP/PPM codecs and anonymous memfd",
+    "fixed cache locality trace follows subsequent user instruction"
+  ],
+  "limits": [
+    "process exits retain OS page cache; not physical power loss or torn sectors",
+    "finite workload and one chaos seed in this round",
+    "no claim of indefinite soak stability or leak checking in SIGKILLed processes"
+  ],
+  "entrypoint": "docs/ACCEPTANCE.md"
+}

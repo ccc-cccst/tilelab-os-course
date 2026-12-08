@@ -1,0 +1,30 @@
+PASS commit EIO: reads, mutations, fsck and sync blocked until remount
+PASS create cache=0: 38 commit cuts, 16 replay cuts, 4 journal pages
+PASS overwrite cache=0: 38 commit cuts, 14 replay cuts, 3 journal pages
+PASS mkdir cache=0: 28 commit cuts, 16 replay cuts, 4 journal pages
+PASS remove cache=0: 28 commit cuts, 18 replay cuts, 5 journal pages
+PASS batch cache=0: 52 commit cuts, 16 replay cuts, 4 journal pages
+PASS fullremove cache=0: 28 commit cuts, 18 replay cuts, 5 journal pages
+PASS indexed_head cache=0: 46 commit cuts, 36 replay cuts, 14 journal pages
+PASS indexed_tail cache=0: 28 commit cuts, 18 replay cuts, 5 journal pages
+PASS indexed_boundary cache=0: 28 commit cuts, 18 replay cuts, 5 journal pages
+PASS create cache=1: 38 commit cuts, 16 replay cuts, 4 journal pages
+PASS overwrite cache=1: 38 commit cuts, 14 replay cuts, 3 journal pages
+PASS mkdir cache=1: 28 commit cuts, 16 replay cuts, 4 journal pages
+PASS remove cache=1: 28 commit cuts, 18 replay cuts, 5 journal pages
+PASS batch cache=1: 52 commit cuts, 16 replay cuts, 4 journal pages
+PASS fullremove cache=1: 28 commit cuts, 18 replay cuts, 5 journal pages
+PASS indexed_head cache=1: 46 commit cuts, 36 replay cuts, 14 journal pages
+PASS indexed_tail cache=1: 28 commit cuts, 18 replay cuts, 5 journal pages
+PASS indexed_boundary cache=1: 28 commit cuts, 18 replay cuts, 5 journal pages
+PASS create cache=64: 38 commit cuts, 16 replay cuts, 4 journal pages
+PASS overwrite cache=64: 38 commit cuts, 14 replay cuts, 3 journal pages
+PASS mkdir cache=64: 28 commit cuts, 16 replay cuts, 4 journal pages
+PASS remove cache=64: 28 commit cuts, 18 replay cuts, 5 journal pages
+PASS batch cache=64: 52 commit cuts, 16 replay cuts, 4 journal pages
+PASS fullremove cache=64: 28 commit cuts, 18 replay cuts, 5 journal pages
+PASS indexed_head cache=64: 46 commit cuts, 36 replay cuts, 14 journal pages
+PASS indexed_tail cache=64: 28 commit cuts, 18 replay cuts, 5 journal pages
+PASS indexed_boundary cache=64: 28 commit cuts, 18 replay cuts, 5 journal pages
+PASS 942 commit syscall cuts and 510 repeated-recovery cuts; exact metadata/journal dirty-page oracle
+CLEANUP /tmp/oslab-stagestrict-storage-w69lvixy: 27652624 logical bytes; 17604608 allocated bytes (tmpfs)

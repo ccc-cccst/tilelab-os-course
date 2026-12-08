@@ -1,0 +1,36 @@
+[
+  {
+    "server_pid": 13007,
+    "kernel_children": [
+      13008,
+      13009,
+      13010,
+      13011
+    ],
+    "api_workers": [
+      13008,
+      13009,
+      13010,
+      13011
+    ],
+    "kernel_states": {
+      "13008": {
+        "state": "S",
+        "parent": 13007
+      },
+      "13009": {
+        "state": "S",
+        "parent": 13007
+      },
+      "13010": {
+        "state": "S",
+        "parent": 13007
+      },
+      "13011": {
+        "state": "S",
+        "parent": 13007
+      }
+    },
+    "settle_timeout_seconds": 5
+  }
+]

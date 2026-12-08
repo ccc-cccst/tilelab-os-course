@@ -1,0 +1,524 @@
+[
+  {
+    "op": "create",
+    "cache": 0,
+    "journal_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "actual_changed_metadata": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "commit_cuts": 38,
+    "replay_cuts": 16
+  },
+  {
+    "op": "overwrite",
+    "cache": 0,
+    "journal_ids": [
+      0,
+      1,
+      3
+    ],
+    "actual_changed_metadata": [
+      0,
+      1,
+      3
+    ],
+    "commit_cuts": 38,
+    "replay_cuts": 14
+  },
+  {
+    "op": "mkdir",
+    "cache": 0,
+    "journal_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "actual_changed_metadata": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "commit_cuts": 28,
+    "replay_cuts": 16
+  },
+  {
+    "op": "remove",
+    "cache": 0,
+    "journal_ids": [
+      0,
+      1,
+      2,
+      3,
+      207
+    ],
+    "actual_changed_metadata": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "commit_cuts": 28,
+    "replay_cuts": 18
+  },
+  {
+    "op": "batch",
+    "cache": 0,
+    "journal_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "actual_changed_metadata": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "commit_cuts": 52,
+    "replay_cuts": 16
+  },
+  {
+    "op": "fullremove",
+    "cache": 0,
+    "journal_ids": [
+      0,
+      1,
+      2,
+      3,
+      201
+    ],
+    "actual_changed_metadata": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "commit_cuts": 28,
+    "replay_cuts": 18
+  },
+  {
+    "op": "indexed_head",
+    "cache": 0,
+    "journal_ids": [
+      0,
+      2,
+      3,
+      499,
+      500,
+      501,
+      502,
+      503,
+      504,
+      505,
+      506,
+      507,
+      508,
+      511
+    ],
+    "actual_changed_metadata": [
+      0,
+      2,
+      3
+    ],
+    "commit_cuts": 46,
+    "replay_cuts": 36
+  },
+  {
+    "op": "indexed_tail",
+    "cache": 0,
+    "journal_ids": [
+      0,
+      2,
+      3,
+      23,
+      508
+    ],
+    "actual_changed_metadata": [
+      0,
+      2,
+      3,
+      23
+    ],
+    "commit_cuts": 28,
+    "replay_cuts": 18
+  },
+  {
+    "op": "indexed_boundary",
+    "cache": 0,
+    "journal_ids": [
+      0,
+      1,
+      2,
+      3,
+      23
+    ],
+    "actual_changed_metadata": [
+      0,
+      1,
+      2,
+      3,
+      23
+    ],
+    "commit_cuts": 28,
+    "replay_cuts": 18
+  },
+  {
+    "op": "create",
+    "cache": 1,
+    "journal_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "actual_changed_metadata": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "commit_cuts": 38,
+    "replay_cuts": 16
+  },
+  {
+    "op": "overwrite",
+    "cache": 1,
+    "journal_ids": [
+      0,
+      1,
+      3
+    ],
+    "actual_changed_metadata": [
+      0,
+      1,
+      3
+    ],
+    "commit_cuts": 38,
+    "replay_cuts": 14
+  },
+  {
+    "op": "mkdir",
+    "cache": 1,
+    "journal_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "actual_changed_metadata": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "commit_cuts": 28,
+    "replay_cuts": 16
+  },
+  {
+    "op": "remove",
+    "cache": 1,
+    "journal_ids": [
+      0,
+      1,
+      2,
+      3,
+      207
+    ],
+    "actual_changed_metadata": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "commit_cuts": 28,
+    "replay_cuts": 18
+  },
+  {
+    "op": "batch",
+    "cache": 1,
+    "journal_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "actual_changed_metadata": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "commit_cuts": 52,
+    "replay_cuts": 16
+  },
+  {
+    "op": "fullremove",
+    "cache": 1,
+    "journal_ids": [
+      0,
+      1,
+      2,
+      3,
+      201
+    ],
+    "actual_changed_metadata": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "commit_cuts": 28,
+    "replay_cuts": 18
+  },
+  {
+    "op": "indexed_head",
+    "cache": 1,
+    "journal_ids": [
+      0,
+      2,
+      3,
+      499,
+      500,
+      501,
+      502,
+      503,
+      504,
+      505,
+      506,
+      507,
+      508,
+      511
+    ],
+    "actual_changed_metadata": [
+      0,
+      2,
+      3
+    ],
+    "commit_cuts": 46,
+    "replay_cuts": 36
+  },
+  {
+    "op": "indexed_tail",
+    "cache": 1,
+    "journal_ids": [
+      0,
+      2,
+      3,
+      23,
+      508
+    ],
+    "actual_changed_metadata": [
+      0,
+      2,
+      3,
+      23
+    ],
+    "commit_cuts": 28,
+    "replay_cuts": 18
+  },
+  {
+    "op": "indexed_boundary",
+    "cache": 1,
+    "journal_ids": [
+      0,
+      1,
+      2,
+      3,
+      23
+    ],
+    "actual_changed_metadata": [
+      0,
+      1,
+      2,
+      3,
+      23
+    ],
+    "commit_cuts": 28,
+    "replay_cuts": 18
+  },
+  {
+    "op": "create",
+    "cache": 64,
+    "journal_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "actual_changed_metadata": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "commit_cuts": 38,
+    "replay_cuts": 16
+  },
+  {
+    "op": "overwrite",
+    "cache": 64,
+    "journal_ids": [
+      0,
+      1,
+      3
+    ],
+    "actual_changed_metadata": [
+      0,
+      1,
+      3
+    ],
+    "commit_cuts": 38,
+    "replay_cuts": 14
+  },
+  {
+    "op": "mkdir",
+    "cache": 64,
+    "journal_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "actual_changed_metadata": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "commit_cuts": 28,
+    "replay_cuts": 16
+  },
+  {
+    "op": "remove",
+    "cache": 64,
+    "journal_ids": [
+      0,
+      1,
+      2,
+      3,
+      207
+    ],
+    "actual_changed_metadata": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "commit_cuts": 28,
+    "replay_cuts": 18
+  },
+  {
+    "op": "batch",
+    "cache": 64,
+    "journal_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "actual_changed_metadata": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "commit_cuts": 52,
+    "replay_cuts": 16
+  },
+  {
+    "op": "fullremove",
+    "cache": 64,
+    "journal_ids": [
+      0,
+      1,
+      2,
+      3,
+      201
+    ],
+    "actual_changed_metadata": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "commit_cuts": 28,
+    "replay_cuts": 18
+  },
+  {
+    "op": "indexed_head",
+    "cache": 64,
+    "journal_ids": [
+      0,
+      2,
+      3,
+      499,
+      500,
+      501,
+      502,
+      503,
+      504,
+      505,
+      506,
+      507,
+      508,
+      511
+    ],
+    "actual_changed_metadata": [
+      0,
+      2,
+      3
+    ],
+    "commit_cuts": 46,
+    "replay_cuts": 36
+  },
+  {
+    "op": "indexed_tail",
+    "cache": 64,
+    "journal_ids": [
+      0,
+      2,
+      3,
+      23,
+      508
+    ],
+    "actual_changed_metadata": [
+      0,
+      2,
+      3,
+      23
+    ],
+    "commit_cuts": 28,
+    "replay_cuts": 18
+  },
+  {
+    "op": "indexed_boundary",
+    "cache": 64,
+    "journal_ids": [
+      0,
+      1,
+      2,
+      3,
+      23
+    ],
+    "actual_changed_metadata": [
+      0,
+      1,
+      2,
+      3,
+      23
+    ],
+    "commit_cuts": 28,
+    "replay_cuts": 18
+  }
+]

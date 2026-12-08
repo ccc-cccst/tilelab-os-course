@@ -1,0 +1,20 @@
+[
+  {
+    "ipc": "socket",
+    "workers": 4,
+    "width": 3840,
+    "height": 2160,
+    "operation": "gray",
+    "submit_to_completion_ms": 3484.9776370001564,
+    "sha256": "1c75d4013b5f54ce51f24b395543ce867a43b272bca7feeb29263646f7038eca"
+  },
+  {
+    "ipc": "shm",
+    "workers": 4,
+    "width": 3840,
+    "height": 2160,
+    "operation": "gray",
+    "submit_to_completion_ms": 3399.662066000019,
+    "sha256": "1c75d4013b5f54ce51f24b395543ce867a43b272bca7feeb29263646f7038eca"
+  }
+]

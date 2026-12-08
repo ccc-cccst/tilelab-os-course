@@ -1,0 +1,36 @@
+[
+  {
+    "server_pid": 774,
+    "kernel_children": [
+      775,
+      776,
+      777,
+      778
+    ],
+    "api_workers": [
+      775,
+      776,
+      777,
+      778
+    ],
+    "kernel_states": {
+      "776": {
+        "state": "S",
+        "parent": 774
+      },
+      "777": {
+        "state": "S",
+        "parent": 774
+      },
+      "778": {
+        "state": "S",
+        "parent": 774
+      },
+      "775": {
+        "state": "S",
+        "parent": 774
+      }
+    },
+    "settle_timeout_seconds": 5
+  }
+]

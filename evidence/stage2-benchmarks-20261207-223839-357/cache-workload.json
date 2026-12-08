@@ -1,0 +1,15 @@
+{
+  "source": "evidence/unit-stage1.log",
+  "trace": "4 rounds, files b0..b11, each exactly one data block; each lookup also reads the root directory",
+  "capacity_blocks": [
+    0,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128
+  ],
+  "cache_initial_state": "empty for every capacity",
+  "measurement": "application block-cache accesses, not Linux page-cache or physical device hit rate"
+}

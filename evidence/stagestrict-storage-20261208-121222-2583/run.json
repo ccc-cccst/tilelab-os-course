@@ -1,0 +1,30 @@
+{
+  "node": "CCC",
+  "kernel": "6.6.87.2-microsoft-standard-WSL2",
+  "seed": 20261207,
+  "stage": "strict-storage",
+  "started": "2026-12-08T12:12:22+0800",
+  "owned_temp": "/tmp/oslab-stagestrict-storage-5etn5jsl",
+  "purpose": "rebuildable disk images, backup copies, unit fixtures",
+  "shm": "anonymous memfd only; no named /dev/shm paths",
+  "shared_storage": [],
+  "formal_assets": "source, configs, inputs, outputs and logs retained in workspace evidence",
+  "commands": [
+    [
+      "/usr/bin/python3",
+      "-B",
+      "tests/strict_storage.py",
+      "--probe-only"
+    ]
+  ],
+  "status": "FAIL",
+  "binary": "/mnt/d/大三上/课程/操作系统os/操作系统实训/code/build/oslab",
+  "binary_sha256": "e05f57f9266a2a2f1e0a42f71d79de152d5c8786a24bce95107115b16fdefe33",
+  "audit_binary_sha256": {
+    "build/fs_audit": "f431ef6552feadc1dab18ebd5d093fcc675df53795fc7790b7caa6ba70afe509",
+    "build/fs_faults.so": "b5fd5525a34b984a170617c681d288083489f74d07136262028e8203d21d6e9e"
+  },
+  "shutdown_errors": [],
+  "checks": [],
+  "finished": "2026-12-08T12:12:23+0800"
+}

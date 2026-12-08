@@ -1,0 +1,36 @@
+[
+  {
+    "server_pid": 12962,
+    "kernel_children": [
+      12964,
+      12965,
+      12966,
+      12967
+    ],
+    "api_workers": [
+      12964,
+      12965,
+      12966,
+      12967
+    ],
+    "kernel_states": {
+      "12964": {
+        "state": "S",
+        "parent": 12962
+      },
+      "12965": {
+        "state": "S",
+        "parent": 12962
+      },
+      "12966": {
+        "state": "S",
+        "parent": 12962
+      },
+      "12967": {
+        "state": "S",
+        "parent": 12962
+      }
+    },
+    "settle_timeout_seconds": 5
+  }
+]

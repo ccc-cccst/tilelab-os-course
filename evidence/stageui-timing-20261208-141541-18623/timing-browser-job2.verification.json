@@ -1,0 +1,13 @@
+{
+  "id": 2,
+  "width": 385,
+  "height": 259,
+  "operation": "blur",
+  "user": "alice",
+  "priority": "normal",
+  "seed": 20261207,
+  "max_pixel_diff": 0,
+  "sha256": "21c62a27e72cdd9d05b58e9ea142bd5dca67fb82b804c58f9b780a31b28469f3",
+  "reference_sha256": "21c62a27e72cdd9d05b58e9ea142bd5dca67fb82b804c58f9b780a31b28469f3",
+  "match": true
+}

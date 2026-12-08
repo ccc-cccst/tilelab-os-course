@@ -1,0 +1,3 @@
+VERIFY baseline-4k/job1: Max Pixel Diff = 0; SHA-256 Match 1c75d4013b5f54ce51f24b395543ce867a43b272bca7feeb29263646f7038eca
+PASS pre-patch full-disk delete and cache ghosts reproduced; comparable 4K baseline persisted
+CLEANUP /tmp/oslab-stagepatch-baseline-ffekcjev: 138417776 logical bytes; 83169280 allocated bytes (tmpfs)

@@ -1,0 +1,13 @@
+{
+  "node": "CCC",
+  "time": "2026-12-08T11:19:25+0800",
+  "path": "/tmp/oslab-stagefs-boundaries-zfm2_sbc",
+  "filesystem": "tmpfs",
+  "logical_bytes_removed": 79691824,
+  "disk_bytes_released": 0,
+  "tmpfs_memory_bytes_released": 61833216,
+  "anonymous_shm": "all worker processes reaped; mappings and memfd descriptors released",
+  "anonymous_shm_worker_slots_peak": 0,
+  "retained": "evidence inputs/outputs/logs/manifests required for reproduction",
+  "dependencies_remaining": []
+}

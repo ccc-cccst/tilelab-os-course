@@ -1,0 +1,13 @@
+{
+  "node": "CCC",
+  "time": "2026-12-08T13:44:33+0800",
+  "path": "/tmp/oslab-stageall-chaos-l9che73r",
+  "filesystem": "tmpfs",
+  "logical_bytes_removed": 268435456,
+  "disk_bytes_released": 0,
+  "tmpfs_memory_bytes_released": 18636800,
+  "anonymous_shm": "all worker processes reaped; mappings and memfd descriptors released",
+  "anonymous_shm_worker_slots_peak": 4,
+  "retained": "evidence inputs/outputs/logs/manifests required for reproduction",
+  "dependencies_remaining": []
+}

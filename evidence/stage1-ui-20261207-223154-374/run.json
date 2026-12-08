@@ -1,0 +1,42 @@
+{
+  "node": "CCC",
+  "kernel": "6.6.87.2-microsoft-standard-WSL2",
+  "seed": 20261207,
+  "stage": "1-ui",
+  "started": "2026-12-07T22:31:54+0800",
+  "owned_temp": "/tmp/oslab-stage1-ui-gc1f3s0m",
+  "purpose": "rebuildable disk images, backup copies, unit fixtures",
+  "shm": "anonymous memfd only; no named /dev/shm paths",
+  "shared_storage": [],
+  "formal_assets": "source, configs, inputs, outputs and logs retained in workspace evidence",
+  "commands": [
+    [
+      "/mnt/d/大三上/课程/操作系统os/操作系统实训/code/build/oslab",
+      "--disk",
+      "/tmp/oslab-stage1-ui-gc1f3s0m/browser.img",
+      "--disk-mb",
+      "128",
+      "--web",
+      "/mnt/d/大三上/课程/操作系统os/操作系统实训/code/web",
+      "--port",
+      "8080",
+      "--workers",
+      "4",
+      "--delay",
+      "300",
+      "--timeout",
+      "5000",
+      "--ipc",
+      "socket",
+      "--policy",
+      "priority",
+      "--cache",
+      "16"
+    ]
+  ],
+  "status": "PASS",
+  "checks": [
+    "real browser fixture completed; see output/playwright for interaction evidence"
+  ],
+  "finished": "2026-12-07T22:35:33+0800"
+}

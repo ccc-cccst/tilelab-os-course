@@ -1,0 +1,26 @@
+{
+  "node": "CCC",
+  "kernel": "6.6.87.2-microsoft-standard-WSL2",
+  "seed": 20261207,
+  "stage": "2-benchmarks",
+  "started": "2026-12-07T22:56:44+0800",
+  "owned_temp": "/tmp/oslab-stage2-benchmarks-kdw6y4cb",
+  "purpose": "rebuildable disk images, backup copies, unit fixtures",
+  "shm": "anonymous memfd only; no named /dev/shm paths",
+  "shared_storage": [],
+  "formal_assets": "source, configs, inputs, outputs and logs retained in workspace evidence",
+  "commands": [
+    [
+      "/mnt/d/大三上/课程/操作系统os/操作系统实训/code/build/cache_bench",
+      "/tmp/oslab-stage2-benchmarks-kdw6y4cb/cache.img"
+    ]
+  ],
+  "status": "PASS",
+  "binary": "/mnt/d/大三上/课程/操作系统os/操作系统实训/code/build/oslab",
+  "binary_sha256": "2974e25571b45d00b3a9c8eccb7014cd0dddc4bcc592dcd534200fd01bb428e1",
+  "shutdown_errors": [],
+  "checks": [
+    "Stage 2 fixed-trace LRU capacity comparison; raw hit/miss counts retained"
+  ],
+  "finished": "2026-12-07T22:56:45+0800"
+}

@@ -1,0 +1,36 @@
+[
+  {
+    "server_pid": 1965,
+    "kernel_children": [
+      1966,
+      1967,
+      1968,
+      1969
+    ],
+    "api_workers": [
+      1966,
+      1967,
+      1968,
+      1969
+    ],
+    "kernel_states": {
+      "1968": {
+        "state": "S",
+        "parent": 1965
+      },
+      "1969": {
+        "state": "S",
+        "parent": 1965
+      },
+      "1966": {
+        "state": "S",
+        "parent": 1965
+      },
+      "1967": {
+        "state": "S",
+        "parent": 1965
+      }
+    },
+    "settle_timeout_seconds": 5
+  }
+]

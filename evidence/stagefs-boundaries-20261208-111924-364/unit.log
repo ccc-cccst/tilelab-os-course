@@ -1,0 +1,14 @@
+PASS ENOSPC: 900000 bytes fit total data area, exceed free blocks, reach allocator failure after real COW writes; old file and counts preserved
+PASS boundaries: literal full-disk delete, metadata reserve, cache rollback, atomic batches, 16 crash windows, legacy journal replay
+PASS filesystem: addressing, ENOSPC rollback, persistence, journal replay, backup, locking, reclamation
+CACHE capacity,hits,misses
+CACHE 0,0,96
+CACHE 4,47,49
+CACHE 8,47,49
+CACHE 16,83,13
+CACHE 32,83,13
+CACHE 64,83,13
+CACHE 128,83,13
+PASS scheduler: priority, FIFO, FCFS, aging, weighted fairness
+PASS images: codecs, odd dimensions, halo seams, all operators
+ALL UNIT CHECKS PASSED

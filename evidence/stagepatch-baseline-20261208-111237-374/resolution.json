@@ -1,0 +1,8 @@
+{
+  "verified_by": [
+    "evidence/stagepatch-baseline-20261208-111315-344"
+  ],
+  "recorded_at": "2026-12-08",
+  "reason": "Baseline runner stopped with NameError: Path was not imported. Import corrected; the replacement run preserved the actual reproduction and timing.",
+  "preserved_status": true
+}

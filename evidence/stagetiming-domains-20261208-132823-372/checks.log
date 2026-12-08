@@ -1,0 +1,14 @@
+VERIFY timing-same_boot/job1: Max Pixel Diff = 0; SHA-256 Match 402b1c165888504a0f5c830283015a670c99b27fd20a1aa720755c0ab730dd84
+VERIFY timing-same_boot/job2: Max Pixel Diff = 0; SHA-256 Match 21c62a27e72cdd9d05b58e9ea142bd5dca67fb82b804c58f9b780a31b28469f3
+PASS same_boot: resumed data, explicit timing domains, cold reopen and exact references
+VERIFY timing-foreign_boot/job1: Max Pixel Diff = 0; SHA-256 Match 402b1c165888504a0f5c830283015a670c99b27fd20a1aa720755c0ab730dd84
+VERIFY timing-foreign_boot/job2: Max Pixel Diff = 0; SHA-256 Match 21c62a27e72cdd9d05b58e9ea142bd5dca67fb82b804c58f9b780a31b28469f3
+PASS foreign_boot: resumed data, explicit timing domains, cold reopen and exact references
+VERIFY timing-legacy/job1: Max Pixel Diff = 0; SHA-256 Match 402b1c165888504a0f5c830283015a670c99b27fd20a1aa720755c0ab730dd84
+VERIFY timing-legacy/job2: Max Pixel Diff = 0; SHA-256 Match 21c62a27e72cdd9d05b58e9ea142bd5dca67fb82b804c58f9b780a31b28469f3
+PASS legacy: resumed data, explicit timing domains, cold reopen and exact references
+VERIFY wall--1/job1: Max Pixel Diff = 0; SHA-256 Match 402b1c165888504a0f5c830283015a670c99b27fd20a1aa720755c0ab730dd84
+PASS wall clock -1h: watchdog, sessions, result and monotonic duration
+VERIFY wall-1/job1: Max Pixel Diff = 0; SHA-256 Match 402b1c165888504a0f5c830283015a670c99b27fd20a1aa720755c0ab730dd84
+PASS wall clock +1h: watchdog, sessions, result and monotonic duration
+CLEANUP /tmp/oslab-stagetiming-domains-f1vpx70b: 671088655 logical bytes; 4202496 allocated bytes (tmpfs)

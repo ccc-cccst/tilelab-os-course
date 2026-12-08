@@ -1,0 +1,9 @@
+{
+  "verified_by": [
+    "evidence/stagefs-boundaries-20261208-115924-505",
+    "evidence/stageall-20261208-115926-528"
+  ],
+  "recorded_at": "2026-12-08T12:00:34.5129702+08:00",
+  "reason": "Expected regression failure: tail unlink staged unchanged directory/index pages. Fixed by change-time dirty registration and changed-page directory logging.",
+  "preserved_status": true
+}

@@ -1,0 +1,31 @@
+{
+  "width": 3840,
+  "height": 2160,
+  "operation": "blur",
+  "kernel": [
+    1,
+    4,
+    6,
+    4,
+    1
+  ],
+  "tile_edge": 128,
+  "demo_delay_ms": 0,
+  "input_generator": "byte[i] = (i*71+i/511)%256",
+  "timer": "after process creation and serial reference, before first tile dispatch; includes initial exec readiness",
+  "includes": [
+    "halo extraction",
+    "IPC",
+    "worker computation",
+    "result CRC",
+    "stitching"
+  ],
+  "excludes": [
+    "HTTP",
+    "custom filesystem",
+    "image codecs",
+    "serial reference"
+  ],
+  "shared_memory": "eliminates socket transfer of pixel payload; user-space memcpy operations remain",
+  "strace_limit": "system-call counts/time do not measure kernel copy time directly"
+}

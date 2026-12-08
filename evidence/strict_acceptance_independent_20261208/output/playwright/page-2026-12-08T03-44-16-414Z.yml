@@ -1,0 +1,110 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - strong [ref=e4]: TileLab
+      - generic [ref=e5]: 并行图像处理与故障恢复
+    - generic [ref=e6]:
+      - generic [ref=e7]: admin · 已连接
+      - button "切换账号" [ref=e8] [cursor=pointer]
+  - main [ref=e9]:
+    - status [ref=e10]
+    - generic [ref=e11]:
+      - complementary [ref=e12]:
+        - generic [ref=e13]:
+          - heading "提交图像作业" [level=1] [ref=e14]
+          - generic [ref=e15] [cursor=pointer]:
+            - text: 选择图片
+            - button "选择图片" [ref=e16]
+          - paragraph [ref=e17]: 也可以先生成一张示例图。
+          - button "生成示例图" [ref=e18] [cursor=pointer]
+          - generic [ref=e19]:
+            - text: 处理操作
+            - combobox "处理操作" [ref=e20]:
+              - option "灰度化 Grayscale" [selected]
+              - option "反色 Invert"
+              - option "高斯模糊 Gaussian 5×5"
+          - generic [ref=e21]:
+            - text: 作业优先级
+            - combobox "作业优先级" [ref=e22]:
+              - option "普通 Normal" [selected]
+              - option "高 High"
+          - button "提交作业" [ref=e23] [cursor=pointer]
+        - generic [ref=e24]:
+          - heading "作业记录" [level=2] [ref=e25]
+          - paragraph [ref=e79]: 尚无作业，先上传图片或生成示例图。
+      - generic [ref=e28]:
+        - generic [ref=e29]:
+          - generic [ref=e30]:
+            - generic [ref=e31]:
+              - heading "图像处理画布" [level=2] [ref=e32]
+              - paragraph [ref=e33]: 上传图像后，可观察每个图块的实际处理进度。
+            - button "下载结果" [disabled] [ref=e34]
+          - generic [ref=e35]:
+            - generic "图像图块状态，选择下方图块编号查看执行历史" [ref=e36]
+            - paragraph: 选择或提交一个作业
+          - generic [ref=e37]:
+            - generic [ref=e38]: 等待
+            - generic [ref=e39]: 计算中
+            - generic [ref=e40]: 已提交
+            - generic [ref=e41]: 重试
+        - generic [ref=e42]:
+          - generic [ref=e43]:
+            - heading "单块执行历史" [level=2] [ref=e44]
+            - generic [ref=e45]:
+              - text: 图块
+              - combobox "选择图块" [ref=e46]
+          - paragraph [ref=e80]: 选择图块以查看执行历史。
+    - generic [ref=e49]:
+      - generic [ref=e50]:
+        - generic [ref=e51]:
+          - heading "就绪队列与进程时间线" [level=2] [ref=e52]
+          - paragraph [ref=e53]: 每条泳道对应真实 Linux 工作进程。老化提权派发 0 次。
+        - generic [ref=e81]: 策略 priority · IPC socket
+      - generic [ref=e82]:
+        - generic [ref=e83]:
+          - strong [ref=e84]: PID 4425
+          - generic [ref=e85]: IDLE
+          - button "终止" [disabled] [ref=e86]
+        - generic [ref=e87]:
+          - strong [ref=e88]: PID 4426
+          - generic [ref=e89]: IDLE
+          - button "终止" [disabled] [ref=e90]
+        - generic [ref=e91]:
+          - strong [ref=e92]: PID 4427
+          - generic [ref=e93]: IDLE
+          - button "终止" [disabled] [ref=e94]
+        - generic [ref=e95]:
+          - strong [ref=e96]: PID 4428
+          - generic [ref=e97]: IDLE
+          - button "终止" [disabled] [ref=e98]
+      - generic [ref=e54]:
+        - generic [ref=e55]:
+          - heading "高优先级就绪队列" [level=3] [ref=e56]
+          - paragraph [ref=e99]: 队列为空
+          - heading "普通就绪队列" [level=3] [ref=e58]
+          - paragraph [ref=e100]: 队列为空
+        - generic "工作进程图块执行甘特图" [ref=e61]
+    - group [ref=e101]:
+      - generic "管理员工具 · 调度、磁盘与恢复" [ref=e102] [cursor=pointer]
+      - option "静态优先级" [selected]
+      - option "FCFS"
+      - option "优先级老化"
+      - option "3:1 加权公平"
+    - generic [ref=e62]:
+      - heading "调度与恢复事件" [level=2] [ref=e63]
+      - generic [ref=e64]:
+        - generic [ref=e103]:
+          - time [ref=e104]: 464,554 ms
+          - generic [ref=e105]: WORKER_STARTED
+        - generic [ref=e106]:
+          - time [ref=e107]: 464,554 ms
+          - generic [ref=e108]: WORKER_STARTED
+        - generic [ref=e109]:
+          - time [ref=e110]: 464,553 ms
+          - generic [ref=e111]: WORKER_STARTED
+        - generic [ref=e112]:
+          - time [ref=e113]: 464,552 ms
+          - generic [ref=e114]: WORKER_STARTED
+    - generic [ref=e66]:
+      - generic [ref=e67]: 磁盘 0.8 / 128 MiB · 缓存命中 15 / 15
+      - generic [ref=e68]: 性能测试请将演示延时设为 0 ms。

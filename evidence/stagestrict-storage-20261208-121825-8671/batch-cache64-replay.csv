@@ -1,0 +1,8 @@
+1,pwrite,0,4096,1330857555,after
+2,pwrite,4096,4096,4294967295,after
+3,pwrite,8192,4096,15,after
+4,pwrite,12288,4096,2,after
+5,fdatasync,0,0,0,after
+6,pwrite,274432,4096,0,after
+7,fdatasync,0,0,0,after
+8,fdatasync,0,0,0,after

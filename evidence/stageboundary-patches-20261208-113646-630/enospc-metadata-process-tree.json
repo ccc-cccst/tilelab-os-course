@@ -1,0 +1,36 @@
+[
+  {
+    "server_pid": 678,
+    "kernel_children": [
+      683,
+      684,
+      685,
+      686
+    ],
+    "api_workers": [
+      683,
+      684,
+      685,
+      686
+    ],
+    "kernel_states": {
+      "683": {
+        "state": "R",
+        "parent": 678
+      },
+      "684": {
+        "state": "R",
+        "parent": 678
+      },
+      "685": {
+        "state": "D",
+        "parent": 678
+      },
+      "686": {
+        "state": "D",
+        "parent": 678
+      }
+    },
+    "settle_timeout_seconds": 5
+  }
+]

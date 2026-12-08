@@ -1,0 +1,70 @@
+[
+  {
+    "server_pid": 626,
+    "kernel_children": [
+      629,
+      630,
+      634,
+      635
+    ],
+    "api_workers": [
+      629,
+      630,
+      634,
+      635
+    ],
+    "kernel_states": {
+      "634": {
+        "state": "S",
+        "parent": 626
+      },
+      "635": {
+        "state": "S",
+        "parent": 626
+      },
+      "629": {
+        "state": "S",
+        "parent": 626
+      },
+      "630": {
+        "state": "S",
+        "parent": 626
+      }
+    },
+    "settle_timeout_seconds": 5
+  },
+  {
+    "server_pid": 626,
+    "kernel_children": [
+      629,
+      630,
+      634,
+      636
+    ],
+    "api_workers": [
+      629,
+      630,
+      634,
+      636
+    ],
+    "kernel_states": {
+      "634": {
+        "state": "S",
+        "parent": 626
+      },
+      "636": {
+        "state": "R",
+        "parent": 626
+      },
+      "629": {
+        "state": "S",
+        "parent": 626
+      },
+      "630": {
+        "state": "S",
+        "parent": 626
+      }
+    },
+    "settle_timeout_seconds": 5
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "purpose": "Formal regression input: valid legacy v2 filesystem with zero free blocks",
+  "sha256": "d285be4f169c96185b5b65017936e159b2996918ed1c9ef6c56cb7ca6f4300e2",
+  "bytes": 2097152,
+  "block_size": 4096,
+  "free_blocks": 0,
+  "generator": "tests/fixtures/generate_full_v2.cpp compiled with the pre-fix filesystem",
+  "pre_fix_sources": "evidence/source-before-boundary-fixes.zip",
+  "original_reproduction": "evidence/stagepatch-baseline-20261208-111315-344/reproduced-bugs.json",
+  "retention": "Required immutable test input; not a disposable cache"
+}

@@ -1,0 +1,362 @@
+{
+  "user": "admin",
+  "admin": true,
+  "now": 110762,
+  "policy": "priority",
+  "delay": 200,
+  "ipc": "socket",
+  "timeout": 5000,
+  "aging_ms": 1000,
+  "aging_dispatches": 0,
+  "jobs": [
+    {
+      "id": 1,
+      "owner": "alice",
+      "operation": "gray",
+      "priority": "normal",
+      "width": 127,
+      "height": 125,
+      "submitted": 110463,
+      "completed": 110669,
+      "status": "COMPLETED",
+      "error": "",
+      "done": 1,
+      "total": 1,
+      "tiles": [
+        {
+          "id": 0,
+          "x": 0,
+          "y": 0,
+          "w": 127,
+          "h": 125,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 65537,
+              "pid": 662,
+              "start": 110465,
+              "end": 110667,
+              "outcome": "COMMITTED"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "owner": "bob",
+      "operation": "gray",
+      "priority": "normal",
+      "width": 129,
+      "height": 129,
+      "submitted": 110473,
+      "completed": 0,
+      "status": "FAILED",
+      "error": "injected allocation exhaustion",
+      "done": 2,
+      "total": 4,
+      "tiles": [
+        {
+          "id": 0,
+          "x": 0,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "state": "RUNNING",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 65537,
+              "pid": 663,
+              "start": 110475,
+              "end": 110680,
+              "outcome": "JOB_FAILED"
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "x": 128,
+          "y": 0,
+          "w": 1,
+          "h": 128,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 65537,
+              "pid": 664,
+              "start": 110475,
+              "end": 110676,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "x": 0,
+          "y": 128,
+          "w": 128,
+          "h": 1,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 65537,
+              "pid": 665,
+              "start": 110475,
+              "end": 110676,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "x": 128,
+          "y": 128,
+          "w": 1,
+          "h": 1,
+          "state": "RUNNING",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 65537,
+              "pid": 662,
+              "start": 110670,
+              "end": 110679,
+              "outcome": "JOB_FAILED"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "workers": [
+    {
+      "pid": 666,
+      "state": "IDLE",
+      "job": 0,
+      "tile": 0,
+      "attempt": 0
+    },
+    {
+      "pid": 667,
+      "state": "IDLE",
+      "job": 0,
+      "tile": 0,
+      "attempt": 0
+    },
+    {
+      "pid": 664,
+      "state": "IDLE",
+      "job": 0,
+      "tile": 0,
+      "attempt": 0
+    },
+    {
+      "pid": 665,
+      "state": "IDLE",
+      "job": 0,
+      "tile": 0,
+      "attempt": 0
+    }
+  ],
+  "queue": [],
+  "events": [
+    {
+      "sequence": 1,
+      "time": 110440,
+      "job": 0,
+      "tile": 0,
+      "attempt": 0,
+      "pid": 662,
+      "action": "WORKER_STARTED"
+    },
+    {
+      "sequence": 2,
+      "time": 110441,
+      "job": 0,
+      "tile": 0,
+      "attempt": 0,
+      "pid": 663,
+      "action": "WORKER_STARTED"
+    },
+    {
+      "sequence": 3,
+      "time": 110441,
+      "job": 0,
+      "tile": 0,
+      "attempt": 0,
+      "pid": 664,
+      "action": "WORKER_STARTED"
+    },
+    {
+      "sequence": 4,
+      "time": 110442,
+      "job": 0,
+      "tile": 0,
+      "attempt": 0,
+      "pid": 665,
+      "action": "WORKER_STARTED"
+    },
+    {
+      "sequence": 5,
+      "time": 110465,
+      "job": 1,
+      "tile": 0,
+      "attempt": 0,
+      "pid": 0,
+      "action": "JOB_SUBMITTED"
+    },
+    {
+      "sequence": 6,
+      "time": 110465,
+      "job": 1,
+      "tile": 0,
+      "attempt": 65537,
+      "pid": 662,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 7,
+      "time": 110475,
+      "job": 2,
+      "tile": 0,
+      "attempt": 0,
+      "pid": 0,
+      "action": "JOB_SUBMITTED"
+    },
+    {
+      "sequence": 8,
+      "time": 110475,
+      "job": 2,
+      "tile": 0,
+      "attempt": 65537,
+      "pid": 663,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 9,
+      "time": 110475,
+      "job": 2,
+      "tile": 1,
+      "attempt": 65537,
+      "pid": 664,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 10,
+      "time": 110475,
+      "job": 2,
+      "tile": 2,
+      "attempt": 65537,
+      "pid": 665,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 11,
+      "time": 110668,
+      "job": 1,
+      "tile": 0,
+      "attempt": 65537,
+      "pid": 662,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 12,
+      "time": 110670,
+      "job": 1,
+      "tile": 0,
+      "attempt": 0,
+      "pid": 0,
+      "action": "JOB_COMPLETED"
+    },
+    {
+      "sequence": 13,
+      "time": 110670,
+      "job": 2,
+      "tile": 3,
+      "attempt": 65537,
+      "pid": 662,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 14,
+      "time": 110676,
+      "job": 2,
+      "tile": 2,
+      "attempt": 65537,
+      "pid": 665,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 15,
+      "time": 110677,
+      "job": 2,
+      "tile": 1,
+      "attempt": 65537,
+      "pid": 664,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 16,
+      "time": 110678,
+      "job": 2,
+      "tile": 0,
+      "attempt": 0,
+      "pid": 0,
+      "action": "JOB_FAILED"
+    },
+    {
+      "sequence": 17,
+      "time": 110679,
+      "job": 2,
+      "tile": 3,
+      "attempt": 65537,
+      "pid": 662,
+      "action": "WORKER_EXIT_JOB_FAILED"
+    },
+    {
+      "sequence": 18,
+      "time": 110680,
+      "job": 0,
+      "tile": 0,
+      "attempt": 0,
+      "pid": 666,
+      "action": "WORKER_STARTED"
+    },
+    {
+      "sequence": 19,
+      "time": 110680,
+      "job": 2,
+      "tile": 0,
+      "attempt": 65537,
+      "pid": 663,
+      "action": "WORKER_EXIT_JOB_FAILED"
+    },
+    {
+      "sequence": 20,
+      "time": 110681,
+      "job": 0,
+      "tile": 0,
+      "attempt": 0,
+      "pid": 667,
+      "action": "WORKER_STARTED"
+    }
+  ],
+  "fs": {
+    "total": 32768,
+    "free": 32503,
+    "inodes": 17,
+    "cache": 16,
+    "hits": 96,
+    "misses": 45,
+    "reserve": 16,
+    "cache_free": 0,
+    "cache_dirty": 0,
+    "transactions": 18,
+    "journal_records": 69,
+    "sync_calls": 90
+  }
+}

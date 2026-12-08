@@ -1,0 +1,15 @@
+PASS fixed hotspot cache trace; 4/8/16/32 differentiated by measured hit rates
+MEASURE priority repeat=0 aging_dispatches=0
+MEASURE priority repeat=1 aging_dispatches=0
+MEASURE priority repeat=2 aging_dispatches=0
+MEASURE fcfs repeat=0 aging_dispatches=0
+MEASURE fcfs repeat=1 aging_dispatches=0
+MEASURE fcfs repeat=2 aging_dispatches=0
+MEASURE aging repeat=0 aging_dispatches=144
+MEASURE aging repeat=1 aging_dispatches=144
+MEASURE aging repeat=2 aging_dispatches=144
+MEASURE fair repeat=0 aging_dispatches=0
+MEASURE fair repeat=1 aging_dispatches=0
+MEASURE fair repeat=2 aging_dispatches=0
+PASS scheduling: 4 policies x 3 repeats; real aging bypasses asserted
+CLEANUP /tmp/oslab-stage2-benchmarks-locality-aging-6f1fdc0p: 1612709888 logical bytes; 451715072 allocated bytes (tmpfs)

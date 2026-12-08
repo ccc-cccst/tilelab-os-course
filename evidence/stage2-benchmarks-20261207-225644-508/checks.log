@@ -1,0 +1,2 @@
+PASS Stage 2 fixed-trace LRU capacity comparison; raw hit/miss counts retained
+CLEANUP /tmp/oslab-stage2-benchmarks-kdw6y4cb: 2097152 logical bytes; 614400 allocated bytes (tmpfs)

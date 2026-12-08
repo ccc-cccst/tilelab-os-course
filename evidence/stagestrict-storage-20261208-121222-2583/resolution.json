@@ -1,0 +1,9 @@
+{
+  "reason": "Actual defect reproduced: commit EIO left reads/fsck/sync usable and rejected later writes only after mutation. Fixed by entry guards and skipping poisoned destructor flush.",
+  "verified_by": [
+    "evidence/stagestrict-storage-20261208-121825-8671",
+    "evidence/stagestrict-storage-20261208-122147-13980"
+  ],
+  "recorded_at": "2026-12-08T12:31:21.5946312+08:00",
+  "preserved_status": true
+}

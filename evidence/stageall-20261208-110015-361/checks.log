@@ -1,0 +1,21 @@
+PASS filesystem/image/scheduler unit gates
+PASS real worker framing and malformed-input gates
+VERIFY required/job1: Max Pixel Diff = 0; SHA-256 Match 22b0c5e1b563af17682f480bdd7dbbd9698412465681901c11d261889de10a43
+VERIFY required/job2: Max Pixel Diff = 0; SHA-256 Match 516e7c7d8a3c2ae1275fa551d4d20ea04bb31d8d41be0713360510de4e7d7875
+VERIFY required/job1: Max Pixel Diff = 0; SHA-256 Match 22b0c5e1b563af17682f480bdd7dbbd9698412465681901c11d261889de10a43
+VERIFY required/job2: Max Pixel Diff = 0; SHA-256 Match 516e7c7d8a3c2ae1275fa551d4d20ea04bb31d8d41be0713360510de4e7d7875
+PASS Stage 1: two users, four real processes, priority/FIFO, two external SIGKILL recoveries, exact independent references, authorization, HTTP framing, persistence, fsck, no zombies
+VERIFY extensions/job1: Max Pixel Diff = 0; SHA-256 Match 20a7e99e0bf753b660af5caedfa648fed6abe1f54f591693d3de5d9af642d36d
+VERIFY extensions/job1: Max Pixel Diff = 0; SHA-256 Match 20a7e99e0bf753b660af5caedfa648fed6abe1f54f591693d3de5d9af642d36d
+PASS Stage 2: server crash resumes missing tiles only, consistent backup/restore preserves SHA-256, restored fsck and disk mapping
+VERIFY resilience-socket/job1: Max Pixel Diff = 0; SHA-256 Match fd99c2f65b579f6f862c4b3453b0dbaca04192b0265304021e1bf451c6d5d609
+VERIFY resilience-socket/job3: Max Pixel Diff = 0; SHA-256 Match c0f0319b3c8f0cd3d47d67bfdbc95f5cecbb4339d805f169e6397daad1e639a9
+VERIFY resilience-socket/job2: Max Pixel Diff = 0; SHA-256 Match 531318eed2bd1aaf1b82e3b6ac1660df8485af03de520eeda179fbb656edc88e
+VERIFY resilience-socket/job4: Max Pixel Diff = 0; SHA-256 Match fa29545dfbec7ed05e1c5846c40004870f4abffbdf984bab0c3c9827e2e98424
+PASS Stage 3 socket: SIGSTOP + SIGKILL; independent pixel/SHA-256 verification, exactly-once contribution, fsck
+VERIFY resilience-shm/job1: Max Pixel Diff = 0; SHA-256 Match fd99c2f65b579f6f862c4b3453b0dbaca04192b0265304021e1bf451c6d5d609
+VERIFY resilience-shm/job3: Max Pixel Diff = 0; SHA-256 Match c0f0319b3c8f0cd3d47d67bfdbc95f5cecbb4339d805f169e6397daad1e639a9
+VERIFY resilience-shm/job2: Max Pixel Diff = 0; SHA-256 Match 531318eed2bd1aaf1b82e3b6ac1660df8485af03de520eeda179fbb656edc88e
+VERIFY resilience-shm/job4: Max Pixel Diff = 0; SHA-256 Match fa29545dfbec7ed05e1c5846c40004870f4abffbdf984bab0c3c9827e2e98424
+PASS Stage 3 shm: SIGSTOP + SIGKILL; independent pixel/SHA-256 verification, exactly-once contribution, fsck
+CLEANUP /tmp/oslab-stageall-z8rhe7wr: 710934600 logical bytes; 321200128 allocated bytes (tmpfs)

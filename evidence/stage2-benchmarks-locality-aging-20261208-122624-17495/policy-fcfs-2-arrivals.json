@@ -1,0 +1,156 @@
+[
+  {
+    "id": 1,
+    "width": 1921,
+    "height": 1081,
+    "operation": "blur",
+    "user": "alice",
+    "priority": "normal",
+    "seed": 20261207,
+    "scheduled_s": 0,
+    "sent_s": 0.0002499990000615071
+  },
+  {
+    "id": 2,
+    "width": 129,
+    "height": 129,
+    "operation": "gray",
+    "user": "alice",
+    "priority": "normal",
+    "seed": 20261208,
+    "scheduled_s": 0.005,
+    "sent_s": 0.005155528000159393
+  },
+  {
+    "id": 3,
+    "width": 385,
+    "height": 385,
+    "operation": "blur",
+    "user": "bob",
+    "priority": "high",
+    "seed": 20261209,
+    "scheduled_s": 0.01,
+    "sent_s": 0.01014938000002985
+  },
+  {
+    "id": 4,
+    "width": 385,
+    "height": 385,
+    "operation": "blur",
+    "user": "bob",
+    "priority": "high",
+    "seed": 20261210,
+    "scheduled_s": 0.015,
+    "sent_s": 0.015082035000204996
+  },
+  {
+    "id": 5,
+    "width": 385,
+    "height": 385,
+    "operation": "blur",
+    "user": "bob",
+    "priority": "high",
+    "seed": 20261211,
+    "scheduled_s": 0.02,
+    "sent_s": 0.020123761000149898
+  },
+  {
+    "id": 6,
+    "width": 385,
+    "height": 385,
+    "operation": "blur",
+    "user": "bob",
+    "priority": "high",
+    "seed": 20261212,
+    "scheduled_s": 0.025,
+    "sent_s": 0.025112848000162558
+  },
+  {
+    "id": 7,
+    "width": 385,
+    "height": 385,
+    "operation": "blur",
+    "user": "bob",
+    "priority": "high",
+    "seed": 20261213,
+    "scheduled_s": 0.03,
+    "sent_s": 0.03011527900002875
+  },
+  {
+    "id": 8,
+    "width": 385,
+    "height": 385,
+    "operation": "blur",
+    "user": "bob",
+    "priority": "high",
+    "seed": 20261214,
+    "scheduled_s": 0.035,
+    "sent_s": 0.0351065440002003
+  },
+  {
+    "id": 9,
+    "width": 385,
+    "height": 385,
+    "operation": "blur",
+    "user": "bob",
+    "priority": "high",
+    "seed": 20261215,
+    "scheduled_s": 0.04,
+    "sent_s": 0.0401943570000185
+  },
+  {
+    "id": 10,
+    "width": 385,
+    "height": 385,
+    "operation": "blur",
+    "user": "bob",
+    "priority": "high",
+    "seed": 20261216,
+    "scheduled_s": 0.045000000000000005,
+    "sent_s": 0.04520344900015516
+  },
+  {
+    "id": 11,
+    "width": 385,
+    "height": 385,
+    "operation": "blur",
+    "user": "bob",
+    "priority": "high",
+    "seed": 20261217,
+    "scheduled_s": 0.05,
+    "sent_s": 0.05010689200003071
+  },
+  {
+    "id": 12,
+    "width": 385,
+    "height": 385,
+    "operation": "blur",
+    "user": "bob",
+    "priority": "high",
+    "seed": 20261218,
+    "scheduled_s": 0.055,
+    "sent_s": 0.055114312000114296
+  },
+  {
+    "id": 13,
+    "width": 385,
+    "height": 385,
+    "operation": "blur",
+    "user": "bob",
+    "priority": "high",
+    "seed": 20261219,
+    "scheduled_s": 0.060000000000000005,
+    "sent_s": 0.06014887300011651
+  },
+  {
+    "id": 14,
+    "width": 385,
+    "height": 385,
+    "operation": "blur",
+    "user": "bob",
+    "priority": "high",
+    "seed": 20261220,
+    "scheduled_s": 0.065,
+    "sent_s": 0.06515988000001016
+  }
+]

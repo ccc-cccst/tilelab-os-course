@@ -1,0 +1,2 @@
+PASS full disk, reserve, cache rollback, atomic batches and crash-window matrix
+CLEANUP /tmp/oslab-stagefs-boundaries-yrma2dc5: 90177584 logical bytes; 67186688 allocated bytes (tmpfs)

@@ -1,0 +1,2 @@
+PASS eight malformed committed journals rejected before any home write; independent CRC and unchanged-image hashes
+CLEANUP /tmp/oslab-stagestrict-storage-xgx3s7xc: 4194639 logical bytes; 2179072 allocated bytes (tmpfs)

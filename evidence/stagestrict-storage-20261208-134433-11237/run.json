@@ -1,0 +1,32 @@
+{
+  "node": "CCC",
+  "kernel": "6.6.87.2-microsoft-standard-WSL2",
+  "seed": 20261207,
+  "stage": "strict-storage",
+  "started": "2026-12-08T13:44:33+0800",
+  "owned_temp": "/tmp/oslab-stagestrict-storage-euz5se3z",
+  "purpose": "rebuildable disk images, backup copies, unit fixtures",
+  "shm": "anonymous memfd only; no named /dev/shm paths",
+  "shared_storage": [],
+  "formal_assets": "source, configs, inputs, outputs and logs retained in workspace evidence",
+  "commands": [
+    [
+      "/usr/bin/python3",
+      "-B",
+      "tests/strict_storage.py",
+      "--probe-only"
+    ]
+  ],
+  "status": "PASS",
+  "binary": "build/oslab-asan",
+  "binary_sha256": "1145966973cdac1d90e6d8cfff47b9a10e6047ea2f4baf99156f959329bf00f7",
+  "audit_binary_sha256": {
+    "build/fs_audit-asan": "b8429b7335ef6438d096ed3d76580662635194f5fa1ac59f4768e452cd41975f",
+    "build/fs_faults.so": "b5fd5525a34b984a170617c681d288083489f74d07136262028e8203d21d6e9e"
+  },
+  "shutdown_errors": [],
+  "checks": [
+    "27 commit EIO cuts: all 16 operational APIs blocked, no later write/sync, remount recovers old/new"
+  ],
+  "finished": "2026-12-08T13:44:42+0800"
+}

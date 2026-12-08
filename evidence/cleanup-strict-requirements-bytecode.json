@@ -1,0 +1,10 @@
+{
+  "reason": "Owned Python fault-worker import cache; all test processes have stopped. Worker launch now disables Python bytecode generation.",
+  "logical_bytes": 62488,
+  "path": "D:\\大三上\\课程\\操作系统os\\操作系统实训\\code\\tests\\__pycache__\\run.cpython-314.pyc",
+  "node": "CCC",
+  "time": "2026-12-08T12:33:55.4501447+08:00",
+  "disk_allocated_bytes_released": null,
+  "sha256": "CA1BFAFA21550816A4D0D6F651A42056FDF7D482BD82D0AE3AB2ED6EDD95C6B8",
+  "memory_bytes_released": 0
+}

@@ -1,0 +1,9 @@
+{
+  "node": "CCC",
+  "time": "2026-12-08T12:06:47.545126+08:00",
+  "owned_temp": "D:\\大三上\\课程\\操作系统os\\操作系统实训\\code\\tmp\\pdfs\\strict-requirements-20261208",
+  "purpose": "render scanned course requirement PDF for strict acceptance; no runtime data",
+  "retained": "PDF originals and extracted evidence fingerprints",
+  "status": "CLOSED",
+  "cleanup_record": "evidence/cleanup-requirement-render-20261208.json"
+}

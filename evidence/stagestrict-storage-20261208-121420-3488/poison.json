@@ -1,0 +1,26 @@
+{
+  "cut": 7,
+  "response": {
+    "injected_error_seen": 1,
+    "read_blocked": 1,
+    "write_blocked": 1,
+    "check_blocked": 1,
+    "sync_blocked": 1
+  },
+  "remounted": {
+    "keeper_ok": true,
+    "target": "old",
+    "created": false,
+    "created_ok": true,
+    "newdir": false,
+    "free": 305,
+    "inodes": 3,
+    "fsck": {
+      "ok": true,
+      "missing": 0,
+      "duplicate": 0,
+      "orphan": 0,
+      "bad_links": 0
+    }
+  }
+}

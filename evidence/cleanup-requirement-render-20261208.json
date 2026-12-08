@@ -1,0 +1,34 @@
+{
+  "disk_allocated_bytes_released": null,
+  "renderer_status": "tool process exited before review completed",
+  "retained": "original PDFs, source fingerprints, clause mapping and acceptance evidence",
+  "memory_bytes_released": 0,
+  "note": "Logical file sizes measured; no physical NTFS allocation claim",
+  "removed": [
+    {
+      "logical_bytes": 913187,
+      "path": "D:\\大三上\\课程\\操作系统os\\操作系统实训\\code\\tmp\\pdfs\\strict-requirements-20261208\\page-1.png",
+      "sha256": "14A1AE8F59D88BC6AC3CF42CF4C626F39202E3549B4E986B9D9FEAAE35BE57A4"
+    },
+    {
+      "logical_bytes": 929603,
+      "path": "D:\\大三上\\课程\\操作系统os\\操作系统实训\\code\\tmp\\pdfs\\strict-requirements-20261208\\page-2.png",
+      "sha256": "41AAF9564135C95BA7CB2A0202815B31C46BD3E365DDED305D3D8673E669EB53"
+    },
+    {
+      "logical_bytes": 753762,
+      "path": "D:\\大三上\\课程\\操作系统os\\操作系统实训\\code\\tmp\\pdfs\\strict-requirements-20261208\\page-3.png",
+      "sha256": "D635CCDA475EC29D4D3DD536A161F267FB66DBFC3F1E0F807C8EF75FABD8404F"
+    },
+    {
+      "logical_bytes": 299515,
+      "path": "D:\\大三上\\课程\\操作系统os\\操作系统实训\\code\\tmp\\pdfs\\strict-requirements-20261208\\page-4.png",
+      "sha256": "1696704D7AEA914723389E9DC62FB2D5CE2AD68B22186F33B6308E31D27E39AD"
+    }
+  ],
+  "cache_absent": true,
+  "node": "CCC",
+  "dependencies_remaining": [],
+  "purpose": "Four scanned requirement pages rendered and visually reviewed",
+  "time": "2026-12-08T12:32:45.5354338+08:00"
+}

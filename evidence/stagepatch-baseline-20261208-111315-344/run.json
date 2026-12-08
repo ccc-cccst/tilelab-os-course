@@ -1,0 +1,50 @@
+{
+  "node": "CCC",
+  "kernel": "6.6.87.2-microsoft-standard-WSL2",
+  "seed": 20261207,
+  "stage": "patch-baseline",
+  "started": "2026-12-08T11:13:15+0800",
+  "owned_temp": "/tmp/oslab-stagepatch-baseline-ffekcjev",
+  "purpose": "rebuildable disk images, backup copies, unit fixtures",
+  "shm": "anonymous memfd only; no named /dev/shm paths",
+  "shared_storage": [],
+  "formal_assets": "source, configs, inputs, outputs and logs retained in workspace evidence",
+  "commands": [
+    [
+      "/mnt/d/大三上/课程/操作系统os/操作系统实训/code/build/generate_full_v2",
+      "/tmp/oslab-stagepatch-baseline-ffekcjev/full-v2.img",
+      "/tmp/oslab-stagepatch-baseline-ffekcjev/rollback.img"
+    ],
+    [
+      "/mnt/d/大三上/课程/操作系统os/操作系统实训/code/build/oslab",
+      "--disk",
+      "/tmp/oslab-stagepatch-baseline-ffekcjev/baseline-4k.img",
+      "--disk-mb",
+      "128",
+      "--web",
+      "/mnt/d/大三上/课程/操作系统os/操作系统实训/code/web",
+      "--port",
+      "58129",
+      "--workers",
+      "4",
+      "--delay",
+      "0",
+      "--timeout",
+      "5000",
+      "--ipc",
+      "socket",
+      "--policy",
+      "priority",
+      "--cache",
+      "16"
+    ]
+  ],
+  "status": "PASS",
+  "binary": "/mnt/d/大三上/课程/操作系统os/操作系统实训/code/build/oslab",
+  "binary_sha256": "2974e25571b45d00b3a9c8eccb7014cd0dddc4bcc592dcd534200fd01bb428e1",
+  "shutdown_errors": [],
+  "checks": [
+    "pre-patch full-disk delete and cache ghosts reproduced; comparable 4K baseline persisted"
+  ],
+  "finished": "2026-12-08T11:13:28+0800"
+}

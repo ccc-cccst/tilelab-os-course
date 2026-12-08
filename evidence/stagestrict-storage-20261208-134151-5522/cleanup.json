@@ -1,0 +1,13 @@
+{
+  "node": "CCC",
+  "time": "2026-12-08T13:42:55+0800",
+  "path": "/tmp/oslab-stagestrict-storage-7w2mal3k",
+  "filesystem": "tmpfs",
+  "logical_bytes_removed": 38138719,
+  "disk_bytes_released": 0,
+  "tmpfs_memory_bytes_released": 24010752,
+  "anonymous_shm": "all worker processes reaped; mappings and memfd descriptors released",
+  "anonymous_shm_worker_slots_peak": 0,
+  "retained": "evidence inputs/outputs/logs/manifests required for reproduction",
+  "dependencies_remaining": []
+}

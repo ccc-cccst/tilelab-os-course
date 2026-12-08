@@ -1,0 +1,82 @@
+{
+  "node": "CCC",
+  "time": "2026-12-08T12:34:00+0800",
+  "kernel": "6.6.87.2-microsoft-standard-WSL2",
+  "leftover_temp": [],
+  "unattributed_temp_retained": [
+    {
+      "path": "/tmp/oslab-stagesupplement-soak-shm-fyq2l6nn",
+      "uid": 1001,
+      "entries": [
+        "shm.img",
+        "shm.img.bak"
+      ],
+      "retention_reason": "No manifest in this project proves ownership or dependent-task closure; left untouched."
+    },
+    {
+      "path": "/tmp/oslab-stagesupplement-soak-socket-mgwdil_s",
+      "uid": 1001,
+      "entries": [
+        "socket.img",
+        "socket.img.bak"
+      ],
+      "retention_reason": "No manifest in this project proves ownership or dependent-task closure; left untouched."
+    }
+  ],
+  "active_project_processes": [],
+  "named_shm": [],
+  "report": "deferred by explicit user request",
+  "audit_scope": "Registered-run closure, file fingerprints and owned-resource cleanup only. Unattributed directories remain untouched. ok does not certify exhaustive functional acceptance.",
+  "binary_sha256": {
+    "cache_bench": "861292c44e1e327485c3b38161be51f7efdd8ce13d05797ecc568787cffa0d96",
+    "fs_audit": "aecbc1f6631bc7d9c19cccc4116849682ca5137b725aa7807cb2cc281ec3f594",
+    "fs_audit-asan": "f1f606125964d56b021ce9e5102f91cb55c76eaf16d6f8ee0c05bbef345b51c0",
+    "fs_faults.so": "b5fd5525a34b984a170617c681d288083489f74d07136262028e8203d21d6e9e",
+    "ipc_bench": "509e0bd0d890910e9e5b916486dab53bcfa1a25e30e14a70b6831f80a1174583",
+    "oslab": "1c86c6a55d60be3826b2244958262cf04af6b68b79e304ef0a017834190367a5",
+    "oslab-asan": "209cd8fe81e42ea3f0684e91b7970988b87af6ad6af051e48ceeb06814a1bef2",
+    "unit": "2763036c3408ea59b26af8b2ac2dafe267430a99759e12d1b4d4786b5bc9d712",
+    "unit-asan": "ebac5e62a3858ca5233ba5c257b19d6f48278205f3b2febb2a70a5cd804e294f"
+  },
+  "formal_fixture_sha256": {
+    "tests/fixtures/full-v2.img": "d285be4f169c96185b5b65017936e159b2996918ed1c9ef6c56cb7ca6f4300e2",
+    "tests/fixtures/full-v2.json": "0904b4bf495dfa407a1e98c78b099c0802e792df8f774c84eca80ef8e472e683",
+    "tests/fixtures/generate_full_v2.cpp": "ede80001bd83cd5d99ec86edd6faec04892341572aa18572e60588351eb04c9d"
+  },
+  "earlier_unattributed_observations": {
+    "node": "CCC",
+    "first_observed": "2026-12-08T11:47:07+0800",
+    "directories": [
+      {
+        "path": "/tmp/oslab-stagestrict-real-browser-mjkewtmu",
+        "uid": 1001,
+        "entries": [
+          "browser.img"
+        ]
+      },
+      {
+        "path": "/tmp/oslab-stagestrict-business-v2-vgqlef6v",
+        "uid": 1001,
+        "entries": [
+          "socket-completed_metadata-after-header.img",
+          "socket-completed_metadata-before-header.img",
+          "socket-final-transaction-complete.img",
+          "socket-final-after-header.img",
+          "socket-final-before-header.img",
+          "socket-tile_and_metadata-transaction-complete.img",
+          "socket-tile_and_metadata-after-header.img",
+          "socket-tile_and_metadata-before-header.img",
+          "socket-baseline.img"
+        ]
+      }
+    ],
+    "decision": "No project manifest established ownership or dependency closure; no deletion performed by this repair task.",
+    "subsequent_observation": "2026-12-08T11:52:14+0800",
+    "subsequent_status": "both directories absent",
+    "release_cause": "not observed",
+    "disk_bytes_released_by_this_task": 0,
+    "memory_bytes_released_by_this_task": 0
+  },
+  "ok": true
+}
+Audited completed runs: 47

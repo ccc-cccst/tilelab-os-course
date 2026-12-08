@@ -1,0 +1,17 @@
+1,pwrite,827392,4096,3869202449,after
+2,pwrite,851968,4096,4003946521,after
+3,pwrite,856064,4096,4138690593,after
+4,pwrite,860160,4096,4273434665,after
+5,pwrite,864256,4096,113211441,after
+6,pwrite,868352,4096,1,after
+7,fdatasync,0,0,0,after
+8,pwrite,278528,16400,0,after
+9,fdatasync,0,0,0,after
+10,pwrite,274432,4096,1246645298,after
+11,fdatasync,0,0,0,after
+12,pwrite,0,4096,1330857555,after
+13,pwrite,4096,4096,4294967295,after
+14,pwrite,8192,4096,15,after
+15,pwrite,12288,4096,2,after
+16,fdatasync,0,0,0,after
+17,pwrite,274432,4096,0,eio

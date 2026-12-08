@@ -1,0 +1,39 @@
+{
+  "trace": "8192 fixed accesses, 48 one-block files, hierarchical hot/warm/cold groups; root directory is one block",
+  "groups": [
+    [
+      0,
+      2,
+      55
+    ],
+    [
+      3,
+      8,
+      25
+    ],
+    [
+      9,
+      20,
+      15
+    ],
+    [
+      21,
+      47,
+      5
+    ]
+  ],
+  "group_units": "first file, last file, percent selection weight",
+  "generator": "LCG 1664525*x+1013904223 modulo 2^32",
+  "seed": 20261207,
+  "capacity_blocks": [
+    0,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128
+  ],
+  "initial_cache": "empty at every capacity",
+  "measurement": "application data-block cache; host page cache excluded"
+}

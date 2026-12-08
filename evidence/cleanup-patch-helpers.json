@@ -1,0 +1,21 @@
+{
+  "memory_bytes_released": 0,
+  "disk_allocated_bytes_released": null,
+  "note": "Only logical file sizes measured; physical NTFS allocation release is not claimed. Linux process inspection found no project processes before removing the helper.",
+  "node": "CCC Windows workspace",
+  "time": "2026-12-08T11:52:05.1860330+08:00",
+  "removed": [
+    {
+      "path": "D:\\大三上\\课程\\操作系统os\\操作系统实训\\code\\build\\generate_full_v2",
+      "sha256": "E12E093F76432AF809F66F7E9A12EE530D8C2962C31B20DAF6B6F63E014E3532",
+      "logical_bytes": 117072,
+      "reason": "Owned rebuildable fixture-generator executable or Python bytecode; fixture, generator source, old source archive and test evidence are preserved."
+    },
+    {
+      "path": "D:\\大三上\\课程\\操作系统os\\操作系统实训\\code\\tests\\__pycache__\\run.cpython-314.pyc",
+      "sha256": "CA1BFAFA21550816A4D0D6F651A42056FDF7D482BD82D0AE3AB2ED6EDD95C6B8",
+      "logical_bytes": 62488,
+      "reason": "Owned rebuildable fixture-generator executable or Python bytecode; fixture, generator source, old source archive and test evidence are preserved."
+    }
+  ]
+}

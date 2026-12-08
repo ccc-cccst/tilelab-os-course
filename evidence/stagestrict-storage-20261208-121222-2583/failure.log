@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/mnt/d/大三上/课程/操作系统os/操作系统实训/code/tests/strict_storage.py", line 91, in main
+    probe(run)
+    ~~~~~^^^^^
+  File "/mnt/d/大三上/课程/操作系统os/操作系统实训/code/tests/strict_storage.py", line 32, in probe
+    check(all(data.get(k)==1 for k in ('read_blocked','write_blocked','check_blocked','sync_blocked')),'poisoned mount exposed uncommitted state or continued I/O')
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/d/大三上/课程/操作系统os/操作系统实训/code/tests/run.py", line 35, in check
+    raise AssertionError(message)
+AssertionError: poisoned mount exposed uncommitted state or continued I/O

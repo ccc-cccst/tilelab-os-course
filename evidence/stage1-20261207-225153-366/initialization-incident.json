@@ -1,0 +1,8 @@
+{
+  "status": "RESOLVED",
+  "failure": "An additional sanitizer command resolved the binary path against the wrong directory. No experiment computation started.",
+  "fix": "Explicit project-relative binary paths; verify binary before allocating temporary resources.",
+  "verification": "stage1-20261207-225358-373 passed, including worker protocol checks under ASan/UBSan.",
+  "original_temp_path": "Not recorded before constructor failure. No oslab-stage temporary directory remains at final node audit.",
+  "released_bytes": "Not measured for this empty allocation."
+}

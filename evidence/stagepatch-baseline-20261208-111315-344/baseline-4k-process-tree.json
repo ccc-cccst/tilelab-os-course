@@ -1,0 +1,36 @@
+[
+  {
+    "server_pid": 479,
+    "kernel_children": [
+      480,
+      481,
+      482,
+      483
+    ],
+    "api_workers": [
+      480,
+      481,
+      482,
+      483
+    ],
+    "kernel_states": {
+      "480": {
+        "state": "S",
+        "parent": 479
+      },
+      "481": {
+        "state": "S",
+        "parent": 479
+      },
+      "482": {
+        "state": "S",
+        "parent": 479
+      },
+      "483": {
+        "state": "S",
+        "parent": 479
+      }
+    },
+    "settle_timeout_seconds": 5
+  }
+]

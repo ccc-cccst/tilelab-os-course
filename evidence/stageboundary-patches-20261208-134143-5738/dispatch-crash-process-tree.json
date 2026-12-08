@@ -1,0 +1,36 @@
+[
+  {
+    "server_pid": 5924,
+    "kernel_children": [
+      5925,
+      5926,
+      5927,
+      5928
+    ],
+    "api_workers": [
+      5925,
+      5926,
+      5927,
+      5928
+    ],
+    "kernel_states": {
+      "5928": {
+        "state": "S",
+        "parent": 5924
+      },
+      "5925": {
+        "state": "S",
+        "parent": 5924
+      },
+      "5926": {
+        "state": "S",
+        "parent": 5924
+      },
+      "5927": {
+        "state": "S",
+        "parent": 5924
+      }
+    },
+    "settle_timeout_seconds": 5
+  }
+]

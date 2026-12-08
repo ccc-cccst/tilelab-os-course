@@ -1,0 +1,3 @@
+PASS ENOSPC: 900000 bytes fit total data area, exceed free blocks, reach allocator failure after real COW writes; old file and counts preserved
+PASS log absorption: repeated writes to shared inode/bitmap pages, four distinct journal records, final contents survive remount
+FAIL tail unlink journaled unchanged directory/index pages

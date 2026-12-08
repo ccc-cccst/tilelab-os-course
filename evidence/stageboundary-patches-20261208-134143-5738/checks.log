@@ -1,0 +1,26 @@
+VERIFY admission/job1: Max Pixel Diff = 0; SHA-256 Match 402b1c165888504a0f5c830283015a670c99b27fd20a1aa720755c0ab730dd84
+PASS five source-fit/output-unfit jobs rejected without changing allocation; existing paused job completes
+VERIFY enospc-source/job1: Max Pixel Diff = 0; SHA-256 Match 402b1c165888504a0f5c830283015a670c99b27fd20a1aa720755c0ab730dd84
+VERIFY enospc-source/job2: Max Pixel Diff = 0; SHA-256 Match 353cd082ba5cf5529b3fe448e16ace1a6e861f666d01864fd6dd52e6f0901c26
+PASS HTTP source allocation failure: rollback, truthful job state, unaffected peer, fsck
+VERIFY enospc-tile/job1: Max Pixel Diff = 0; SHA-256 Match 402b1c165888504a0f5c830283015a670c99b27fd20a1aa720755c0ab730dd84
+PASS HTTP tile allocation failure: rollback, truthful job state, unaffected peer, fsck
+VERIFY enospc-metadata/job1: Max Pixel Diff = 0; SHA-256 Match 402b1c165888504a0f5c830283015a670c99b27fd20a1aa720755c0ab730dd84
+PASS HTTP metadata allocation failure: rollback, truthful job state, unaffected peer, fsck
+VERIFY enospc-final/job1: Max Pixel Diff = 0; SHA-256 Match 402b1c165888504a0f5c830283015a670c99b27fd20a1aa720755c0ab730dd84
+PASS HTTP final allocation failure: rollback, truthful job state, unaffected peer, fsck
+VERIFY invalid-bad_crc/job1: Max Pixel Diff = 0; SHA-256 Match fd99c2f65b579f6f862c4b3453b0dbaca04192b0265304021e1bf451c6d5d609
+PASS server rejects bad_crc result and finishes bit-exactly
+VERIFY invalid-wrong_attempt/job1: Max Pixel Diff = 0; SHA-256 Match fd99c2f65b579f6f862c4b3453b0dbaca04192b0265304021e1bf451c6d5d609
+PASS server rejects wrong_attempt result and finishes bit-exactly
+VERIFY invalid-length/job1: Max Pixel Diff = 0; SHA-256 Match fd99c2f65b579f6f862c4b3453b0dbaca04192b0265304021e1bf451c6d5d609
+PASS server rejects length result and finishes bit-exactly
+VERIFY invalid-partial/job1: Max Pixel Diff = 0; SHA-256 Match fd99c2f65b579f6f862c4b3453b0dbaca04192b0265304021e1bf451c6d5d609
+PASS server rejects partial result and finishes bit-exactly
+VERIFY invalid-duplicate/job1: Max Pixel Diff = 0; SHA-256 Match fd99c2f65b579f6f862c4b3453b0dbaca04192b0265304021e1bf451c6d5d609
+PASS server rejects duplicate result and finishes bit-exactly
+VERIFY invalid-late/job1: Max Pixel Diff = 0; SHA-256 Match fd99c2f65b579f6f862c4b3453b0dbaca04192b0265304021e1bf451c6d5d609
+PASS server rejects late result and finishes bit-exactly
+VERIFY dispatch-crash/job1: Max Pixel Diff = 0; SHA-256 Match fd99c2f65b579f6f862c4b3453b0dbaca04192b0265304021e1bf451c6d5d609
+PASS crash before first result resumes job with a fresh durable attempt epoch
+CLEANUP /tmp/oslab-stageboundary-patches-a428llqq: 1478492160 logical bytes; 9134080 allocated bytes (tmpfs)

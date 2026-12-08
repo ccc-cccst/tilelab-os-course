@@ -1,0 +1,642 @@
+[
+  {
+    "target": {
+      "pid": 10978,
+      "state": "BUSY",
+      "job": 1,
+      "tile": 7,
+      "attempt": 65537
+    },
+    "kernel_stopped_state": "Name:\toslab-asan\nUmask:\t0022\nState:\tT (stopped)\nTgid:\t10978\nNgid:\t0\nPid:\t10978\nPPid:\t10974\nTracerPid:\t0\nUid:\t1001\t1001\t1001\t1001\nGid:\t1001\t1001\t1001\t1001\nFDSize:\t128\nGroups:\t4 24 27 30 46 100 1001 \nNStgid:\t10978\nNSpid:\t10978\nNSpgid:\t10502\nNSsid:\t10502\nKthread:\t0\nVmPeak:\t21474904208 kB\nVmSize:\t21474904208 kB\nVmLck:\t       0 kB\nVmPin:\t       0 kB\nVmHWM:\t   11776 kB\nVmRSS:\t   11776 kB\nRssAnon:\t    4096 kB\nRssFile:\t    7680 kB\nRssShmem:\t       0 kB\nVmData:\t15032436488 kB\nVmStk:\t     132 kB\nVmExe:\t    1652 kB\nVmLib:\t    5732 kB\nVmPTE:\t     352 kB\nVmSwap:\t       0 kB\nHugetlbPages:\t       0 kB\nCoreDumping:\t0\nTHP_enabled:\t1\nuntag_mask:\t0xffffffffffffffff\nThreads:\t1\nSigQ:\t0/63361\nSigPnd:\t0000000000000000\nShdPnd:\t0000000000000000\nSigBlk:\t0000000000000000\nSigIgn:\t0000000000001000\nSigCgt:\t00000000000004c0\nCapInh:\t0000000000000000\nCapPrm:\t0000000000000000\nCapEff:\t0000000000000000\nCapBnd:\t000001ffffffffff\nCapAmb:\t0000000000000000\nNoNewPrivs:\t0\nSeccomp:\t0\nSeccomp_filters:\t0\nSpeculation_Store_Bypass:\tthread vulnerable\nSpeculationIndirectBranch:\tconditional enabled\nCpus_allowed:\tffffffff\nCpus_allowed_list:\t0-31\nMems_allowed:\t00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001\nMems_allowed_list:\t0\nvoluntary_ctxt_switches:\t13\nnonvoluntary_ctxt_switches:\t0\n",
+    "confirmed_busy_worker": {
+      "pid": 10978,
+      "state": "BUSY",
+      "job": 1,
+      "tile": 7,
+      "attempt": 65537
+    },
+    "exit_event": {
+      "sequence": 25,
+      "time": 1796708657880,
+      "job": 1,
+      "tile": 7,
+      "attempt": 65537,
+      "pid": 10978,
+      "action": "WORKER_EXIT_IPC_EOF"
+    },
+    "requeue_event": {
+      "sequence": 26,
+      "time": 1796708657880,
+      "job": 1,
+      "tile": 7,
+      "attempt": 65537,
+      "pid": 10978,
+      "action": "REQUEUED"
+    },
+    "kernel_pid_gone": true,
+    "final_attempts": [
+      {
+        "id": 65537,
+        "pid": 10978,
+        "start": 1796708657875,
+        "end": 1796708657880,
+        "start_monotonic": 760046,
+        "end_monotonic": 760051,
+        "start_boot_id": "3daaa0e0-738d-43af-aec1-05b140670ac6",
+        "end_boot_id": "3daaa0e0-738d-43af-aec1-05b140670ac6",
+        "duration_ms": 5,
+        "timing_status": "monotonic",
+        "outcome": "IPC_EOF"
+      },
+      {
+        "id": 131073,
+        "pid": 11007,
+        "start": 1796708658281,
+        "end": 1796708658493,
+        "start_monotonic": 760452,
+        "end_monotonic": 760663,
+        "start_boot_id": "3daaa0e0-738d-43af-aec1-05b140670ac6",
+        "end_boot_id": "3daaa0e0-738d-43af-aec1-05b140670ac6",
+        "duration_ms": 211,
+        "timing_status": "monotonic",
+        "outcome": "COMMITTED"
+      }
+    ]
+  },
+  {
+    "target": {
+      "pid": 10976,
+      "state": "BUSY",
+      "job": 1,
+      "tile": 5,
+      "attempt": 65537
+    },
+    "kernel_stopped_state": "Name:\toslab-asan\nUmask:\t0022\nState:\tT (stopped)\nTgid:\t10976\nNgid:\t0\nPid:\t10976\nPPid:\t10974\nTracerPid:\t0\nUid:\t1001\t1001\t1001\t1001\nGid:\t1001\t1001\t1001\t1001\nFDSize:\t128\nGroups:\t4 24 27 30 46 100 1001 \nNStgid:\t10976\nNSpid:\t10976\nNSpgid:\t10502\nNSsid:\t10502\nKthread:\t0\nVmPeak:\t21474904208 kB\nVmSize:\t21474904208 kB\nVmLck:\t       0 kB\nVmPin:\t       0 kB\nVmHWM:\t   11776 kB\nVmRSS:\t   11776 kB\nRssAnon:\t    4096 kB\nRssFile:\t    7680 kB\nRssShmem:\t       0 kB\nVmData:\t15032436488 kB\nVmStk:\t     132 kB\nVmExe:\t    1652 kB\nVmLib:\t    5732 kB\nVmPTE:\t     360 kB\nVmSwap:\t       0 kB\nHugetlbPages:\t       0 kB\nCoreDumping:\t0\nTHP_enabled:\t1\nuntag_mask:\t0xffffffffffffffff\nThreads:\t1\nSigQ:\t0/63361\nSigPnd:\t0000000000000000\nShdPnd:\t0000000000000000\nSigBlk:\t0000000000000000\nSigIgn:\t0000000000001000\nSigCgt:\t00000000000004c0\nCapInh:\t0000000000000000\nCapPrm:\t0000000000000000\nCapEff:\t0000000000000000\nCapBnd:\t000001ffffffffff\nCapAmb:\t0000000000000000\nNoNewPrivs:\t0\nSeccomp:\t0\nSeccomp_filters:\t0\nSpeculation_Store_Bypass:\tthread vulnerable\nSpeculationIndirectBranch:\tconditional enabled\nCpus_allowed:\tffffffff\nCpus_allowed_list:\t0-31\nMems_allowed:\t00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001\nMems_allowed_list:\t0\nvoluntary_ctxt_switches:\t13\nnonvoluntary_ctxt_switches:\t0\n",
+    "confirmed_busy_worker": {
+      "pid": 10976,
+      "state": "BUSY",
+      "job": 1,
+      "tile": 5,
+      "attempt": 65537
+    },
+    "exit_event": {
+      "sequence": 29,
+      "time": 1796708657908,
+      "job": 1,
+      "tile": 5,
+      "attempt": 65537,
+      "pid": 10976,
+      "action": "WORKER_EXIT_IPC_EOF"
+    },
+    "requeue_event": {
+      "sequence": 30,
+      "time": 1796708657908,
+      "job": 1,
+      "tile": 5,
+      "attempt": 65537,
+      "pid": 10976,
+      "action": "REQUEUED"
+    },
+    "kernel_pid_gone": true,
+    "final_attempts": [
+      {
+        "id": 65537,
+        "pid": 10976,
+        "start": 1796708657871,
+        "end": 1796708657908,
+        "start_monotonic": 760042,
+        "end_monotonic": 760079,
+        "start_boot_id": "3daaa0e0-738d-43af-aec1-05b140670ac6",
+        "end_boot_id": "3daaa0e0-738d-43af-aec1-05b140670ac6",
+        "duration_ms": 37,
+        "timing_status": "monotonic",
+        "outcome": "IPC_EOF"
+      },
+      {
+        "id": 131073,
+        "pid": 11005,
+        "start": 1796708658280,
+        "end": 1796708658489,
+        "start_monotonic": 760451,
+        "end_monotonic": 760660,
+        "start_boot_id": "3daaa0e0-738d-43af-aec1-05b140670ac6",
+        "end_boot_id": "3daaa0e0-738d-43af-aec1-05b140670ac6",
+        "duration_ms": 209,
+        "timing_status": "monotonic",
+        "outcome": "COMMITTED"
+      }
+    ]
+  },
+  {
+    "target": {
+      "pid": 10989,
+      "state": "BUSY",
+      "job": 1,
+      "tile": 8,
+      "attempt": 65537
+    },
+    "kernel_stopped_state": "Name:\toslab-asan\nUmask:\t0022\nState:\tT (stopped)\nTgid:\t10989\nNgid:\t0\nPid:\t10989\nPPid:\t10974\nTracerPid:\t0\nUid:\t1001\t1001\t1001\t1001\nGid:\t1001\t1001\t1001\t1001\nFDSize:\t128\nGroups:\t4 24 27 30 46 100 1001 \nNStgid:\t10989\nNSpid:\t10989\nNSpgid:\t10502\nNSsid:\t10502\nKthread:\t0\nVmPeak:\t21474904208 kB\nVmSize:\t21474904208 kB\nVmLck:\t       0 kB\nVmPin:\t       0 kB\nVmHWM:\t   11776 kB\nVmRSS:\t   11776 kB\nRssAnon:\t    4096 kB\nRssFile:\t    7680 kB\nRssShmem:\t       0 kB\nVmData:\t15032435976 kB\nVmStk:\t     132 kB\nVmExe:\t    1652 kB\nVmLib:\t    5732 kB\nVmPTE:\t     328 kB\nVmSwap:\t       0 kB\nHugetlbPages:\t       0 kB\nCoreDumping:\t0\nTHP_enabled:\t1\nuntag_mask:\t0xffffffffffffffff\nThreads:\t1\nSigQ:\t0/63361\nSigPnd:\t0000000000000000\nShdPnd:\t0000000000000000\nSigBlk:\t0000000000000000\nSigIgn:\t0000000000001000\nSigCgt:\t00000000000004c0\nCapInh:\t0000000000000000\nCapPrm:\t0000000000000000\nCapEff:\t0000000000000000\nCapBnd:\t000001ffffffffff\nCapAmb:\t0000000000000000\nNoNewPrivs:\t0\nSeccomp:\t0\nSeccomp_filters:\t0\nSpeculation_Store_Bypass:\tthread vulnerable\nSpeculationIndirectBranch:\tconditional enabled\nCpus_allowed:\tffffffff\nCpus_allowed_list:\t0-31\nMems_allowed:\t00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001\nMems_allowed_list:\t0\nvoluntary_ctxt_switches:\t8\nnonvoluntary_ctxt_switches:\t1\n",
+    "confirmed_busy_worker": {
+      "pid": 10989,
+      "state": "BUSY",
+      "job": 1,
+      "tile": 8,
+      "attempt": 65537
+    },
+    "exit_event": {
+      "sequence": 33,
+      "time": 1796708657930,
+      "job": 1,
+      "tile": 8,
+      "attempt": 65537,
+      "pid": 10989,
+      "action": "WORKER_EXIT_IPC_EOF"
+    },
+    "requeue_event": {
+      "sequence": 34,
+      "time": 1796708657930,
+      "job": 1,
+      "tile": 8,
+      "attempt": 65537,
+      "pid": 10989,
+      "action": "REQUEUED"
+    },
+    "kernel_pid_gone": true,
+    "final_attempts": [
+      {
+        "id": 65537,
+        "pid": 10989,
+        "start": 1796708657883,
+        "end": 1796708657930,
+        "start_monotonic": 760053,
+        "end_monotonic": 760100,
+        "start_boot_id": "3daaa0e0-738d-43af-aec1-05b140670ac6",
+        "end_boot_id": "3daaa0e0-738d-43af-aec1-05b140670ac6",
+        "duration_ms": 47,
+        "timing_status": "monotonic",
+        "outcome": "IPC_EOF"
+      },
+      {
+        "id": 131073,
+        "pid": 11004,
+        "start": 1796708658488,
+        "end": 1796708658691,
+        "start_monotonic": 760659,
+        "end_monotonic": 760861,
+        "start_boot_id": "3daaa0e0-738d-43af-aec1-05b140670ac6",
+        "end_boot_id": "3daaa0e0-738d-43af-aec1-05b140670ac6",
+        "duration_ms": 202,
+        "timing_status": "monotonic",
+        "outcome": "COMMITTED"
+      }
+    ]
+  },
+  {
+    "target": {
+      "pid": 10990,
+      "state": "BUSY",
+      "job": 1,
+      "tile": 9,
+      "attempt": 65537
+    },
+    "kernel_stopped_state": "Name:\toslab-asan\nUmask:\t0022\nState:\tT (stopped)\nTgid:\t10990\nNgid:\t0\nPid:\t10990\nPPid:\t10974\nTracerPid:\t0\nUid:\t1001\t1001\t1001\t1001\nGid:\t1001\t1001\t1001\t1001\nFDSize:\t128\nGroups:\t4 24 27 30 46 100 1001 \nNStgid:\t10990\nNSpid:\t10990\nNSpgid:\t10502\nNSsid:\t10502\nKthread:\t0\nVmPeak:\t21474904208 kB\nVmSize:\t21474904208 kB\nVmLck:\t       0 kB\nVmPin:\t       0 kB\nVmHWM:\t   11520 kB\nVmRSS:\t   11520 kB\nRssAnon:\t    3840 kB\nRssFile:\t    7680 kB\nRssShmem:\t       0 kB\nVmData:\t15032435976 kB\nVmStk:\t     132 kB\nVmExe:\t    1652 kB\nVmLib:\t    5732 kB\nVmPTE:\t     332 kB\nVmSwap:\t       0 kB\nHugetlbPages:\t       0 kB\nCoreDumping:\t0\nTHP_enabled:\t1\nuntag_mask:\t0xffffffffffffffff\nThreads:\t1\nSigQ:\t0/63361\nSigPnd:\t0000000000000000\nShdPnd:\t0000000000000000\nSigBlk:\t0000000000000000\nSigIgn:\t0000000000001000\nSigCgt:\t00000000000004c0\nCapInh:\t0000000000000000\nCapPrm:\t0000000000000000\nCapEff:\t0000000000000000\nCapBnd:\t000001ffffffffff\nCapAmb:\t0000000000000000\nNoNewPrivs:\t0\nSeccomp:\t0\nSeccomp_filters:\t0\nSpeculation_Store_Bypass:\tthread vulnerable\nSpeculationIndirectBranch:\tconditional enabled\nCpus_allowed:\tffffffff\nCpus_allowed_list:\t0-31\nMems_allowed:\t00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001\nMems_allowed_list:\t0\nvoluntary_ctxt_switches:\t8\nnonvoluntary_ctxt_switches:\t0\n",
+    "confirmed_busy_worker": {
+      "pid": 10990,
+      "state": "BUSY",
+      "job": 1,
+      "tile": 9,
+      "attempt": 65537
+    },
+    "exit_event": {
+      "sequence": 37,
+      "time": 1796708657949,
+      "job": 1,
+      "tile": 9,
+      "attempt": 65537,
+      "pid": 10990,
+      "action": "WORKER_EXIT_IPC_EOF"
+    },
+    "requeue_event": {
+      "sequence": 38,
+      "time": 1796708657949,
+      "job": 1,
+      "tile": 9,
+      "attempt": 65537,
+      "pid": 10990,
+      "action": "REQUEUED"
+    },
+    "kernel_pid_gone": true,
+    "final_attempts": [
+      {
+        "id": 65537,
+        "pid": 10990,
+        "start": 1796708657910,
+        "end": 1796708657949,
+        "start_monotonic": 760081,
+        "end_monotonic": 760120,
+        "start_boot_id": "3daaa0e0-738d-43af-aec1-05b140670ac6",
+        "end_boot_id": "3daaa0e0-738d-43af-aec1-05b140670ac6",
+        "duration_ms": 39,
+        "timing_status": "monotonic",
+        "outcome": "IPC_EOF"
+      },
+      {
+        "id": 131073,
+        "pid": 11005,
+        "start": 1796708658494,
+        "end": 1796708658695,
+        "start_monotonic": 760665,
+        "end_monotonic": 760866,
+        "start_boot_id": "3daaa0e0-738d-43af-aec1-05b140670ac6",
+        "end_boot_id": "3daaa0e0-738d-43af-aec1-05b140670ac6",
+        "duration_ms": 201,
+        "timing_status": "monotonic",
+        "outcome": "COMMITTED"
+      }
+    ]
+  },
+  {
+    "target": {
+      "pid": 10991,
+      "state": "BUSY",
+      "job": 1,
+      "tile": 10,
+      "attempt": 65537
+    },
+    "kernel_stopped_state": "Name:\toslab-asan\nUmask:\t0022\nState:\tT (stopped)\nTgid:\t10991\nNgid:\t0\nPid:\t10991\nPPid:\t10974\nTracerPid:\t0\nUid:\t1001\t1001\t1001\t1001\nGid:\t1001\t1001\t1001\t1001\nFDSize:\t128\nGroups:\t4 24 27 30 46 100 1001 \nNStgid:\t10991\nNSpid:\t10991\nNSpgid:\t10502\nNSsid:\t10502\nKthread:\t0\nVmPeak:\t21474904208 kB\nVmSize:\t21474904208 kB\nVmLck:\t       0 kB\nVmPin:\t       0 kB\nVmHWM:\t   11520 kB\nVmRSS:\t   11520 kB\nRssAnon:\t    3840 kB\nRssFile:\t    7680 kB\nRssShmem:\t       0 kB\nVmData:\t15032435976 kB\nVmStk:\t     132 kB\nVmExe:\t    1652 kB\nVmLib:\t    5732 kB\nVmPTE:\t     324 kB\nVmSwap:\t       0 kB\nHugetlbPages:\t       0 kB\nCoreDumping:\t0\nTHP_enabled:\t1\nuntag_mask:\t0xffffffffffffffff\nThreads:\t1\nSigQ:\t0/63361\nSigPnd:\t0000000000000000\nShdPnd:\t0000000000000000\nSigBlk:\t0000000000000000\nSigIgn:\t0000000000001000\nSigCgt:\t00000000000004c0\nCapInh:\t0000000000000000\nCapPrm:\t0000000000000000\nCapEff:\t0000000000000000\nCapBnd:\t000001ffffffffff\nCapAmb:\t0000000000000000\nNoNewPrivs:\t0\nSeccomp:\t0\nSeccomp_filters:\t0\nSpeculation_Store_Bypass:\tthread vulnerable\nSpeculationIndirectBranch:\tconditional enabled\nCpus_allowed:\tffffffff\nCpus_allowed_list:\t0-31\nMems_allowed:\t00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001\nMems_allowed_list:\t0\nvoluntary_ctxt_switches:\t8\nnonvoluntary_ctxt_switches:\t0\n",
+    "confirmed_busy_worker": {
+      "pid": 10991,
+      "state": "BUSY",
+      "job": 1,
+      "tile": 10,
+      "attempt": 65537
+    },
+    "exit_event": {
+      "sequence": 41,
+      "time": 1796708657969,
+      "job": 1,
+      "tile": 10,
+      "attempt": 65537,
+      "pid": 10991,
+      "action": "WORKER_EXIT_IPC_EOF"
+    },
+    "requeue_event": {
+      "sequence": 42,
+      "time": 1796708657969,
+      "job": 1,
+      "tile": 10,
+      "attempt": 65537,
+      "pid": 10991,
+      "action": "REQUEUED"
+    },
+    "kernel_pid_gone": true,
+    "final_attempts": [
+      {
+        "id": 65537,
+        "pid": 10991,
+        "start": 1796708657931,
+        "end": 1796708657969,
+        "start_monotonic": 760102,
+        "end_monotonic": 760140,
+        "start_boot_id": "3daaa0e0-738d-43af-aec1-05b140670ac6",
+        "end_boot_id": "3daaa0e0-738d-43af-aec1-05b140670ac6",
+        "duration_ms": 38,
+        "timing_status": "monotonic",
+        "outcome": "IPC_EOF"
+      },
+      {
+        "id": 131073,
+        "pid": 11006,
+        "start": 1796708658494,
+        "end": 1796708658694,
+        "start_monotonic": 760665,
+        "end_monotonic": 760865,
+        "start_boot_id": "3daaa0e0-738d-43af-aec1-05b140670ac6",
+        "end_boot_id": "3daaa0e0-738d-43af-aec1-05b140670ac6",
+        "duration_ms": 200,
+        "timing_status": "monotonic",
+        "outcome": "COMMITTED"
+      }
+    ]
+  },
+  {
+    "target": {
+      "pid": 10993,
+      "state": "BUSY",
+      "job": 1,
+      "tile": 12,
+      "attempt": 65537
+    },
+    "kernel_stopped_state": "Name:\toslab-asan\nUmask:\t0022\nState:\tT (stopped)\nTgid:\t10993\nNgid:\t0\nPid:\t10993\nPPid:\t10974\nTracerPid:\t0\nUid:\t1001\t1001\t1001\t1001\nGid:\t1001\t1001\t1001\t1001\nFDSize:\t128\nGroups:\t4 24 27 30 46 100 1001 \nNStgid:\t10993\nNSpid:\t10993\nNSpgid:\t10502\nNSsid:\t10502\nKthread:\t0\nVmPeak:\t21474904208 kB\nVmSize:\t21474904208 kB\nVmLck:\t       0 kB\nVmPin:\t       0 kB\nVmHWM:\t   11520 kB\nVmRSS:\t   11520 kB\nRssAnon:\t    3840 kB\nRssFile:\t    7680 kB\nRssShmem:\t       0 kB\nVmData:\t15032435976 kB\nVmStk:\t     132 kB\nVmExe:\t    1652 kB\nVmLib:\t    5732 kB\nVmPTE:\t     320 kB\nVmSwap:\t       0 kB\nHugetlbPages:\t       0 kB\nCoreDumping:\t0\nTHP_enabled:\t1\nuntag_mask:\t0xffffffffffffffff\nThreads:\t1\nSigQ:\t0/63361\nSigPnd:\t0000000000000000\nShdPnd:\t0000000000000000\nSigBlk:\t0000000000000000\nSigIgn:\t0000000000001000\nSigCgt:\t00000000000004c0\nCapInh:\t0000000000000000\nCapPrm:\t0000000000000000\nCapEff:\t0000000000000000\nCapBnd:\t000001ffffffffff\nCapAmb:\t0000000000000000\nNoNewPrivs:\t0\nSeccomp:\t0\nSeccomp_filters:\t0\nSpeculation_Store_Bypass:\tthread vulnerable\nSpeculationIndirectBranch:\tconditional enabled\nCpus_allowed:\tffffffff\nCpus_allowed_list:\t0-31\nMems_allowed:\t00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001\nMems_allowed_list:\t0\nvoluntary_ctxt_switches:\t8\nnonvoluntary_ctxt_switches:\t0\n",
+    "confirmed_busy_worker": {
+      "pid": 10993,
+      "state": "BUSY",
+      "job": 1,
+      "tile": 12,
+      "attempt": 65537
+    },
+    "exit_event": {
+      "sequence": 45,
+      "time": 1796708657993,
+      "job": 1,
+      "tile": 12,
+      "attempt": 65537,
+      "pid": 10993,
+      "action": "WORKER_EXIT_IPC_EOF"
+    },
+    "requeue_event": {
+      "sequence": 46,
+      "time": 1796708657993,
+      "job": 1,
+      "tile": 12,
+      "attempt": 65537,
+      "pid": 10993,
+      "action": "REQUEUED"
+    },
+    "kernel_pid_gone": true,
+    "final_attempts": [
+      {
+        "id": 65537,
+        "pid": 10993,
+        "start": 1796708657971,
+        "end": 1796708657993,
+        "start_monotonic": 760141,
+        "end_monotonic": 760164,
+        "start_boot_id": "3daaa0e0-738d-43af-aec1-05b140670ac6",
+        "end_boot_id": "3daaa0e0-738d-43af-aec1-05b140670ac6",
+        "duration_ms": 23,
+        "timing_status": "monotonic",
+        "outcome": "IPC_EOF"
+      },
+      {
+        "id": 131073,
+        "pid": 11004,
+        "start": 1796708658692,
+        "end": 1796708658893,
+        "start_monotonic": 760862,
+        "end_monotonic": 761063,
+        "start_boot_id": "3daaa0e0-738d-43af-aec1-05b140670ac6",
+        "end_boot_id": "3daaa0e0-738d-43af-aec1-05b140670ac6",
+        "duration_ms": 201,
+        "timing_status": "monotonic",
+        "outcome": "COMMITTED"
+      }
+    ]
+  },
+  {
+    "target": {
+      "pid": 10977,
+      "state": "BUSY",
+      "job": 1,
+      "tile": 6,
+      "attempt": 65537
+    },
+    "kernel_stopped_state": "Name:\toslab-asan\nUmask:\t0022\nState:\tT (stopped)\nTgid:\t10977\nNgid:\t0\nPid:\t10977\nPPid:\t10974\nTracerPid:\t0\nUid:\t1001\t1001\t1001\t1001\nGid:\t1001\t1001\t1001\t1001\nFDSize:\t128\nGroups:\t4 24 27 30 46 100 1001 \nNStgid:\t10977\nNSpid:\t10977\nNSpgid:\t10502\nNSsid:\t10502\nKthread:\t0\nVmPeak:\t21474904208 kB\nVmSize:\t21474904208 kB\nVmLck:\t       0 kB\nVmPin:\t       0 kB\nVmHWM:\t   11776 kB\nVmRSS:\t   11776 kB\nRssAnon:\t    4096 kB\nRssFile:\t    7680 kB\nRssShmem:\t       0 kB\nVmData:\t15032436488 kB\nVmStk:\t     132 kB\nVmExe:\t    1652 kB\nVmLib:\t    5732 kB\nVmPTE:\t     364 kB\nVmSwap:\t       0 kB\nHugetlbPages:\t       0 kB\nCoreDumping:\t0\nTHP_enabled:\t1\nuntag_mask:\t0xffffffffffffffff\nThreads:\t1\nSigQ:\t0/63361\nSigPnd:\t0000000000000000\nShdPnd:\t0000000000000000\nSigBlk:\t0000000000000000\nSigIgn:\t0000000000001000\nSigCgt:\t00000000000004c0\nCapInh:\t0000000000000000\nCapPrm:\t0000000000000000\nCapEff:\t0000000000000000\nCapBnd:\t000001ffffffffff\nCapAmb:\t0000000000000000\nNoNewPrivs:\t0\nSeccomp:\t0\nSeccomp_filters:\t0\nSpeculation_Store_Bypass:\tthread vulnerable\nSpeculationIndirectBranch:\tconditional enabled\nCpus_allowed:\tffffffff\nCpus_allowed_list:\t0-31\nMems_allowed:\t00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001\nMems_allowed_list:\t0\nvoluntary_ctxt_switches:\t14\nnonvoluntary_ctxt_switches:\t0\n",
+    "confirmed_busy_worker": {
+      "pid": 10977,
+      "state": "BUSY",
+      "job": 1,
+      "tile": 6,
+      "attempt": 65537
+    },
+    "exit_event": {
+      "sequence": 49,
+      "time": 1796708658013,
+      "job": 1,
+      "tile": 6,
+      "attempt": 65537,
+      "pid": 10977,
+      "action": "WORKER_EXIT_IPC_EOF"
+    },
+    "requeue_event": {
+      "sequence": 50,
+      "time": 1796708658013,
+      "job": 1,
+      "tile": 6,
+      "attempt": 65537,
+      "pid": 10977,
+      "action": "REQUEUED"
+    },
+    "kernel_pid_gone": true,
+    "final_attempts": [
+      {
+        "id": 65537,
+        "pid": 10977,
+        "start": 1796708657875,
+        "end": 1796708658013,
+        "start_monotonic": 760045,
+        "end_monotonic": 760184,
+        "start_boot_id": "3daaa0e0-738d-43af-aec1-05b140670ac6",
+        "end_boot_id": "3daaa0e0-738d-43af-aec1-05b140670ac6",
+        "duration_ms": 139,
+        "timing_status": "monotonic",
+        "outcome": "IPC_EOF"
+      },
+      {
+        "id": 131073,
+        "pid": 11006,
+        "start": 1796708658281,
+        "end": 1796708658491,
+        "start_monotonic": 760451,
+        "end_monotonic": 760662,
+        "start_boot_id": "3daaa0e0-738d-43af-aec1-05b140670ac6",
+        "end_boot_id": "3daaa0e0-738d-43af-aec1-05b140670ac6",
+        "duration_ms": 211,
+        "timing_status": "monotonic",
+        "outcome": "COMMITTED"
+      }
+    ]
+  },
+  {
+    "target": {
+      "pid": 10995,
+      "state": "BUSY",
+      "job": 1,
+      "tile": 14,
+      "attempt": 65537
+    },
+    "kernel_stopped_state": "Name:\toslab-asan\nUmask:\t0022\nState:\tT (stopped)\nTgid:\t10995\nNgid:\t0\nPid:\t10995\nPPid:\t10974\nTracerPid:\t0\nUid:\t1001\t1001\t1001\t1001\nGid:\t1001\t1001\t1001\t1001\nFDSize:\t128\nGroups:\t4 24 27 30 46 100 1001 \nNStgid:\t10995\nNSpid:\t10995\nNSpgid:\t10502\nNSsid:\t10502\nKthread:\t0\nVmPeak:\t21474904208 kB\nVmSize:\t21474904208 kB\nVmLck:\t       0 kB\nVmPin:\t       0 kB\nVmHWM:\t   11520 kB\nVmRSS:\t   11520 kB\nRssAnon:\t    3840 kB\nRssFile:\t    7680 kB\nRssShmem:\t       0 kB\nVmData:\t15032435976 kB\nVmStk:\t     132 kB\nVmExe:\t    1652 kB\nVmLib:\t    5732 kB\nVmPTE:\t     324 kB\nVmSwap:\t       0 kB\nHugetlbPages:\t       0 kB\nCoreDumping:\t0\nTHP_enabled:\t1\nuntag_mask:\t0xffffffffffffffff\nThreads:\t1\nSigQ:\t0/63361\nSigPnd:\t0000000000000000\nShdPnd:\t0000000000000000\nSigBlk:\t0000000000000000\nSigIgn:\t0000000000001000\nSigCgt:\t00000000000004c0\nCapInh:\t0000000000000000\nCapPrm:\t0000000000000000\nCapEff:\t0000000000000000\nCapBnd:\t000001ffffffffff\nCapAmb:\t0000000000000000\nNoNewPrivs:\t0\nSeccomp:\t0\nSeccomp_filters:\t0\nSpeculation_Store_Bypass:\tthread vulnerable\nSpeculationIndirectBranch:\tconditional enabled\nCpus_allowed:\tffffffff\nCpus_allowed_list:\t0-31\nMems_allowed:\t00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001\nMems_allowed_list:\t0\nvoluntary_ctxt_switches:\t8\nnonvoluntary_ctxt_switches:\t0\n",
+    "confirmed_busy_worker": {
+      "pid": 10995,
+      "state": "BUSY",
+      "job": 1,
+      "tile": 14,
+      "attempt": 65537
+    },
+    "exit_event": {
+      "sequence": 53,
+      "time": 1796708658042,
+      "job": 1,
+      "tile": 14,
+      "attempt": 65537,
+      "pid": 10995,
+      "action": "WORKER_EXIT_IPC_EOF"
+    },
+    "requeue_event": {
+      "sequence": 54,
+      "time": 1796708658042,
+      "job": 1,
+      "tile": 14,
+      "attempt": 65537,
+      "pid": 10995,
+      "action": "REQUEUED"
+    },
+    "kernel_pid_gone": true,
+    "final_attempts": [
+      {
+        "id": 65537,
+        "pid": 10995,
+        "start": 1796708658015,
+        "end": 1796708658042,
+        "start_monotonic": 760185,
+        "end_monotonic": 760213,
+        "start_boot_id": "3daaa0e0-738d-43af-aec1-05b140670ac6",
+        "end_boot_id": "3daaa0e0-738d-43af-aec1-05b140670ac6",
+        "duration_ms": 28,
+        "timing_status": "monotonic",
+        "outcome": "IPC_EOF"
+      },
+      {
+        "id": 131073,
+        "pid": 11005,
+        "start": 1796708658696,
+        "end": 1796708658897,
+        "start_monotonic": 760867,
+        "end_monotonic": 761068,
+        "start_boot_id": "3daaa0e0-738d-43af-aec1-05b140670ac6",
+        "end_boot_id": "3daaa0e0-738d-43af-aec1-05b140670ac6",
+        "duration_ms": 201,
+        "timing_status": "monotonic",
+        "outcome": "COMMITTED"
+      }
+    ]
+  },
+  {
+    "target": {
+      "pid": 10992,
+      "state": "BUSY",
+      "job": 1,
+      "tile": 11,
+      "attempt": 65537
+    },
+    "kernel_stopped_state": "Name:\toslab-asan\nUmask:\t0022\nState:\tT (stopped)\nTgid:\t10992\nNgid:\t0\nPid:\t10992\nPPid:\t10974\nTracerPid:\t0\nUid:\t1001\t1001\t1001\t1001\nGid:\t1001\t1001\t1001\t1001\nFDSize:\t128\nGroups:\t4 24 27 30 46 100 1001 \nNStgid:\t10992\nNSpid:\t10992\nNSpgid:\t10502\nNSsid:\t10502\nKthread:\t0\nVmPeak:\t21474904208 kB\nVmSize:\t21474904208 kB\nVmLck:\t       0 kB\nVmPin:\t       0 kB\nVmHWM:\t   11520 kB\nVmRSS:\t   11520 kB\nRssAnon:\t    3840 kB\nRssFile:\t    7680 kB\nRssShmem:\t       0 kB\nVmData:\t15032435976 kB\nVmStk:\t     132 kB\nVmExe:\t    1652 kB\nVmLib:\t    5732 kB\nVmPTE:\t     324 kB\nVmSwap:\t       0 kB\nHugetlbPages:\t       0 kB\nCoreDumping:\t0\nTHP_enabled:\t1\nuntag_mask:\t0xffffffffffffffff\nThreads:\t1\nSigQ:\t1/63361\nSigPnd:\t0000000000000000\nShdPnd:\t0000000000000000\nSigBlk:\t0000000000000000\nSigIgn:\t0000000000001000\nSigCgt:\t00000000000004c0\nCapInh:\t0000000000000000\nCapPrm:\t0000000000000000\nCapEff:\t0000000000000000\nCapBnd:\t000001ffffffffff\nCapAmb:\t0000000000000000\nNoNewPrivs:\t0\nSeccomp:\t0\nSeccomp_filters:\t0\nSpeculation_Store_Bypass:\tthread vulnerable\nSpeculationIndirectBranch:\tconditional enabled\nCpus_allowed:\tffffffff\nCpus_allowed_list:\t0-31\nMems_allowed:\t00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001\nMems_allowed_list:\t0\nvoluntary_ctxt_switches:\t8\nnonvoluntary_ctxt_switches:\t0\n",
+    "confirmed_busy_worker": {
+      "pid": 10992,
+      "state": "BUSY",
+      "job": 1,
+      "tile": 11,
+      "attempt": 65537
+    },
+    "exit_event": {
+      "sequence": 57,
+      "time": 1796708658068,
+      "job": 1,
+      "tile": 11,
+      "attempt": 65537,
+      "pid": 10992,
+      "action": "WORKER_EXIT_IPC_EOF"
+    },
+    "requeue_event": {
+      "sequence": 58,
+      "time": 1796708658068,
+      "job": 1,
+      "tile": 11,
+      "attempt": 65537,
+      "pid": 10992,
+      "action": "REQUEUED"
+    },
+    "kernel_pid_gone": true,
+    "final_attempts": [
+      {
+        "id": 65537,
+        "pid": 10992,
+        "start": 1796708657958,
+        "end": 1796708658068,
+        "start_monotonic": 760129,
+        "end_monotonic": 760239,
+        "start_boot_id": "3daaa0e0-738d-43af-aec1-05b140670ac6",
+        "end_boot_id": "3daaa0e0-738d-43af-aec1-05b140670ac6",
+        "duration_ms": 110,
+        "timing_status": "monotonic",
+        "outcome": "IPC_EOF"
+      },
+      {
+        "id": 131073,
+        "pid": 11007,
+        "start": 1796708658494,
+        "end": 1796708658696,
+        "start_monotonic": 760665,
+        "end_monotonic": 760866,
+        "start_boot_id": "3daaa0e0-738d-43af-aec1-05b140670ac6",
+        "end_boot_id": "3daaa0e0-738d-43af-aec1-05b140670ac6",
+        "duration_ms": 201,
+        "timing_status": "monotonic",
+        "outcome": "COMMITTED"
+      }
+    ]
+  },
+  {
+    "target": {
+      "pid": 10994,
+      "state": "BUSY",
+      "job": 1,
+      "tile": 13,
+      "attempt": 65537
+    },
+    "kernel_stopped_state": "Name:\toslab-asan\nUmask:\t0022\nState:\tT (stopped)\nTgid:\t10994\nNgid:\t0\nPid:\t10994\nPPid:\t10974\nTracerPid:\t0\nUid:\t1001\t1001\t1001\t1001\nGid:\t1001\t1001\t1001\t1001\nFDSize:\t128\nGroups:\t4 24 27 30 46 100 1001 \nNStgid:\t10994\nNSpid:\t10994\nNSpgid:\t10502\nNSsid:\t10502\nKthread:\t0\nVmPeak:\t21474904208 kB\nVmSize:\t21474904208 kB\nVmLck:\t       0 kB\nVmPin:\t       0 kB\nVmHWM:\t   11520 kB\nVmRSS:\t   11520 kB\nRssAnon:\t    3840 kB\nRssFile:\t    7680 kB\nRssShmem:\t       0 kB\nVmData:\t15032435976 kB\nVmStk:\t     132 kB\nVmExe:\t    1652 kB\nVmLib:\t    5732 kB\nVmPTE:\t     328 kB\nVmSwap:\t       0 kB\nHugetlbPages:\t       0 kB\nCoreDumping:\t0\nTHP_enabled:\t1\nuntag_mask:\t0xffffffffffffffff\nThreads:\t1\nSigQ:\t0/63361\nSigPnd:\t0000000000000000\nShdPnd:\t0000000000000000\nSigBlk:\t0000000000000000\nSigIgn:\t0000000000001000\nSigCgt:\t00000000000004c0\nCapInh:\t0000000000000000\nCapPrm:\t0000000000000000\nCapEff:\t0000000000000000\nCapBnd:\t000001ffffffffff\nCapAmb:\t0000000000000000\nNoNewPrivs:\t0\nSeccomp:\t0\nSeccomp_filters:\t0\nSpeculation_Store_Bypass:\tthread vulnerable\nSpeculationIndirectBranch:\tconditional enabled\nCpus_allowed:\tffffffff\nCpus_allowed_list:\t0-31\nMems_allowed:\t00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001\nMems_allowed_list:\t0\nvoluntary_ctxt_switches:\t8\nnonvoluntary_ctxt_switches:\t0\n",
+    "confirmed_busy_worker": {
+      "pid": 10994,
+      "state": "BUSY",
+      "job": 1,
+      "tile": 13,
+      "attempt": 65537
+    },
+    "exit_event": {
+      "sequence": 61,
+      "time": 1796708658091,
+      "job": 1,
+      "tile": 13,
+      "attempt": 65537,
+      "pid": 10994,
+      "action": "WORKER_EXIT_IPC_EOF"
+    },
+    "requeue_event": {
+      "sequence": 62,
+      "time": 1796708658091,
+      "job": 1,
+      "tile": 13,
+      "attempt": 65537,
+      "pid": 10994,
+      "action": "REQUEUED"
+    },
+    "kernel_pid_gone": true,
+    "final_attempts": [
+      {
+        "id": 65537,
+        "pid": 10994,
+        "start": 1796708657995,
+        "end": 1796708658091,
+        "start_monotonic": 760166,
+        "end_monotonic": 760261,
+        "start_boot_id": "3daaa0e0-738d-43af-aec1-05b140670ac6",
+        "end_boot_id": "3daaa0e0-738d-43af-aec1-05b140670ac6",
+        "duration_ms": 95,
+        "timing_status": "monotonic",
+        "outcome": "IPC_EOF"
+      },
+      {
+        "id": 131073,
+        "pid": 11006,
+        "start": 1796708658695,
+        "end": 1796708658896,
+        "start_monotonic": 760866,
+        "end_monotonic": 761067,
+        "start_boot_id": "3daaa0e0-738d-43af-aec1-05b140670ac6",
+        "end_boot_id": "3daaa0e0-738d-43af-aec1-05b140670ac6",
+        "duration_ms": 201,
+        "timing_status": "monotonic",
+        "outcome": "COMMITTED"
+      }
+    ]
+  }
+]

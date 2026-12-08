@@ -1,0 +1,15 @@
+PASS Stage 2 fixed-trace LRU capacity comparison; raw hit/miss counts retained
+MEASURE priority repetition=0 complete
+MEASURE priority repetition=1 complete
+MEASURE priority repetition=2 complete
+MEASURE fcfs repetition=0 complete
+MEASURE fcfs repetition=1 complete
+MEASURE fcfs repetition=2 complete
+MEASURE aging repetition=0 complete
+MEASURE aging repetition=1 complete
+MEASURE aging repetition=2 complete
+MEASURE fair repetition=0 complete
+MEASURE fair repetition=1 complete
+MEASURE fair repetition=2 complete
+PASS Stage 2 controlled scheduling experiment: 4 policies × 3 repeats, same inputs, four workers, zero demo delay
+CLEANUP /tmp/oslab-stage2-benchmarks-l_ova2n5: 1610612736 logical bytes; 71172096 allocated bytes (tmpfs)

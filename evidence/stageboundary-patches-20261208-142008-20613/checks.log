@@ -1,0 +1,8 @@
+MEASURE socket 0: 1141.6ms {'transactions': 514, 'journal_records': 2544, 'sync_calls': 2570}
+MEASURE socket 1: 1155.0ms {'transactions': 514, 'journal_records': 2544, 'sync_calls': 2570}
+MEASURE socket 2: 1135.7ms {'transactions': 514, 'journal_records': 2544, 'sync_calls': 2570}
+MEASURE shm 0: 1119.2ms {'transactions': 514, 'journal_records': 2544, 'sync_calls': 2570}
+MEASURE shm 1: 1130.4ms {'transactions': 514, 'journal_records': 2544, 'sync_calls': 2570}
+MEASURE shm 2: 1124.5ms {'transactions': 514, 'journal_records': 2544, 'sync_calls': 2570}
+PASS 4K full path: sparse journal, one tile/checkpoint transaction, six exact output hashes
+CLEANUP /tmp/oslab-stageboundary-patches-6rg6bya_: 805306368 logical bytes; 475054080 allocated bytes (tmpfs)

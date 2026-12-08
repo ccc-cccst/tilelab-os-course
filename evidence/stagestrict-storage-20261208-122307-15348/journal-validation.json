@@ -1,0 +1,90 @@
+[
+  {
+    "case": "header_crc",
+    "exit": 2,
+    "response": {
+      "error": "invalid committed journal header",
+      "code": 5
+    },
+    "sha256": "1ae9aef6e57e27144c996272f999918cc4d8038ef3f20b1bb713e49d180ce0bb",
+    "unchanged": true,
+    "writes": ""
+  },
+  {
+    "case": "payload_crc",
+    "exit": 2,
+    "response": {
+      "error": "journal checksum mismatch",
+      "code": 5
+    },
+    "sha256": "f5fed0c095dd3f6617ec4d140eb8f2515f727c918af19cf27cb7ae6e40c7c698",
+    "unchanged": true,
+    "writes": ""
+  },
+  {
+    "case": "magic",
+    "exit": 2,
+    "response": {
+      "error": "invalid committed journal header",
+      "code": 5
+    },
+    "sha256": "ab42226ecefb62b2fd5bbe8334cad6dd9cc3efa90a3531f8a67b6a777a061852",
+    "unchanged": true,
+    "writes": ""
+  },
+  {
+    "case": "zero_count",
+    "exit": 2,
+    "response": {
+      "error": "invalid committed journal header",
+      "code": 5
+    },
+    "sha256": "f5a57acc2078a2b990691dfbedef744519a939e5583d3b5295a54565a69abf62",
+    "unchanged": true,
+    "writes": ""
+  },
+  {
+    "case": "oversized_count",
+    "exit": 2,
+    "response": {
+      "error": "invalid committed journal header",
+      "code": 5
+    },
+    "sha256": "d0ac6d7d40d7d8f026ff942ff514794f171e6d2eb971102007fa54f63827ce54",
+    "unchanged": true,
+    "writes": ""
+  },
+  {
+    "case": "duplicate_target",
+    "exit": 2,
+    "response": {
+      "error": "journal target mismatch",
+      "code": 5
+    },
+    "sha256": "96054eec624d5dbc48ae2f2965c588f6334da76efc1f8e92ddb5a214be3769ea",
+    "unchanged": true,
+    "writes": ""
+  },
+  {
+    "case": "journal_target",
+    "exit": 2,
+    "response": {
+      "error": "journal target mismatch",
+      "code": 5
+    },
+    "sha256": "d3acc01b1e44eb8f01f9d172f1afe77997f379cb99197d7e8bfed14b53b5a24f",
+    "unchanged": true,
+    "writes": ""
+  },
+  {
+    "case": "out_of_range_target",
+    "exit": 2,
+    "response": {
+      "error": "journal target mismatch",
+      "code": 5
+    },
+    "sha256": "713a26795cddf027cab6c72acc9c4deb281345e848d93129c2cec07c7a23c0cd",
+    "unchanged": true,
+    "writes": ""
+  }
+]

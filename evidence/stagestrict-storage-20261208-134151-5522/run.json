@@ -1,0 +1,33 @@
+{
+  "node": "CCC",
+  "kernel": "6.6.87.2-microsoft-standard-WSL2",
+  "seed": 20261207,
+  "stage": "strict-storage",
+  "started": "2026-12-08T13:41:51+0800",
+  "owned_temp": "/tmp/oslab-stagestrict-storage-7w2mal3k",
+  "purpose": "rebuildable disk images, backup copies, unit fixtures",
+  "shm": "anonymous memfd only; no named /dev/shm paths",
+  "shared_storage": [],
+  "formal_assets": "source, configs, inputs, outputs and logs retained in workspace evidence",
+  "commands": [
+    [
+      "/usr/bin/python3",
+      "-B",
+      "tests/strict_storage.py"
+    ]
+  ],
+  "status": "PASS",
+  "binary": "/mnt/d/大三上/课程/操作系统os/操作系统实训/code/build/oslab",
+  "binary_sha256": "1f4db3bf2be5ff556fd6bbf385cc5c24f59e75b082dfc87cd6e30355701e2801",
+  "audit_binary_sha256": {
+    "build/fs_audit": "bc120168e9e90f1c8321412ac2df7cf8089c34cea303514aca35a691ed9d7c8e",
+    "build/fs_faults.so": "b5fd5525a34b984a170617c681d288083489f74d07136262028e8203d21d6e9e"
+  },
+  "shutdown_errors": [],
+  "checks": [
+    "27 commit EIO cuts: all 16 operational APIs blocked, no later write/sync, remount recovers old/new",
+    "942 commit syscall cuts and 510 repeated-recovery cuts; exact metadata/journal dirty-page oracle",
+    "eight malformed committed journals rejected before any home write; independent CRC and unchanged-image hashes"
+  ],
+  "finished": "2026-12-08T13:42:55+0800"
+}

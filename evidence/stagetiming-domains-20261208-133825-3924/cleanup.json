@@ -1,0 +1,11 @@
+{
+  "path": "/tmp/oslab-stagetiming-domains-4s45jb1y",
+  "node": "CCC",
+  "time": "2026-12-08T14:24:21.104263+08:00",
+  "dependencies_remaining": [],
+  "filesystem": "tmpfs",
+  "logical_bytes_removed": 402653185,
+  "tmpfs_memory_bytes_released": 3715072,
+  "disk_bytes_released": 0,
+  "retained": "original FAIL, complete logs/inputs/outputs and verified compressed cache archive; replacement PASS is separate"
+}

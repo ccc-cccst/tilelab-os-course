@@ -1,0 +1,13 @@
+{
+  "node": "CCC",
+  "time": "2026-12-08T14:20:18+0800",
+  "path": "/tmp/oslab-stageboundary-patches-6rg6bya_",
+  "filesystem": "tmpfs",
+  "logical_bytes_removed": 805306368,
+  "disk_bytes_released": 0,
+  "tmpfs_memory_bytes_released": 475054080,
+  "anonymous_shm": "all worker processes reaped; mappings and memfd descriptors released",
+  "anonymous_shm_worker_slots_peak": 4,
+  "retained": "evidence inputs/outputs/logs/manifests required for reproduction",
+  "dependencies_remaining": []
+}

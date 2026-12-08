@@ -1,0 +1,13 @@
+{
+  "id": 3,
+  "width": 385,
+  "height": 259,
+  "operation": "gray",
+  "user": "alice",
+  "priority": "normal",
+  "seed": 42,
+  "max_pixel_diff": 0,
+  "sha256": "cc71a66294cd37220f59de78bcf9beb6094c687f6e098c1d01720a62754083c3",
+  "reference_sha256": "cc71a66294cd37220f59de78bcf9beb6094c687f6e098c1d01720a62754083c3",
+  "match": true
+}

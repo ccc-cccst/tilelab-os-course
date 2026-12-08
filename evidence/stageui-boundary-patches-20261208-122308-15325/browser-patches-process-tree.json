@@ -1,0 +1,70 @@
+[
+  {
+    "server_pid": 15379,
+    "kernel_children": [
+      15380,
+      15381,
+      15382,
+      15383
+    ],
+    "api_workers": [
+      15380,
+      15381,
+      15382,
+      15383
+    ],
+    "kernel_states": {
+      "15380": {
+        "state": "S",
+        "parent": 15379
+      },
+      "15381": {
+        "state": "S",
+        "parent": 15379
+      },
+      "15382": {
+        "state": "S",
+        "parent": 15379
+      },
+      "15383": {
+        "state": "S",
+        "parent": 15379
+      }
+    },
+    "settle_timeout_seconds": 5
+  },
+  {
+    "server_pid": 15379,
+    "kernel_children": [
+      15380,
+      15381,
+      15382,
+      15383
+    ],
+    "api_workers": [
+      15380,
+      15381,
+      15382,
+      15383
+    ],
+    "kernel_states": {
+      "15380": {
+        "state": "S",
+        "parent": 15379
+      },
+      "15381": {
+        "state": "S",
+        "parent": 15379
+      },
+      "15382": {
+        "state": "S",
+        "parent": 15379
+      },
+      "15383": {
+        "state": "S",
+        "parent": 15379
+      }
+    },
+    "settle_timeout_seconds": 5
+  }
+]

@@ -1,0 +1,4 @@
+VERIFY extensions/job1: Max Pixel Diff = 0; SHA-256 Match 20a7e99e0bf753b660af5caedfa648fed6abe1f54f591693d3de5d9af642d36d
+VERIFY extensions/job1: Max Pixel Diff = 0; SHA-256 Match 20a7e99e0bf753b660af5caedfa648fed6abe1f54f591693d3de5d9af642d36d
+PASS Stage 2: server crash resumes missing tiles only, consistent backup/restore preserves SHA-256, restored fsck and disk mapping
+CLEANUP /tmp/oslab-stage2-io2u6_75: 268435480 logical bytes; 268439552 allocated bytes (tmpfs)

@@ -1,0 +1,32 @@
+{
+  "node": "CCC",
+  "kernel": "6.6.87.2-microsoft-standard-WSL2",
+  "seed": 20261207,
+  "stage": "strict-storage",
+  "started": "2026-12-08T12:23:07+0800",
+  "owned_temp": "/tmp/oslab-stagestrict-storage-xgx3s7xc",
+  "purpose": "rebuildable disk images, backup copies, unit fixtures",
+  "shm": "anonymous memfd only; no named /dev/shm paths",
+  "shared_storage": [],
+  "formal_assets": "source, configs, inputs, outputs and logs retained in workspace evidence",
+  "commands": [
+    [
+      "/usr/bin/python3",
+      "-B",
+      "tests/strict_storage.py",
+      "--journal-only"
+    ]
+  ],
+  "status": "PASS",
+  "binary": "/mnt/d/大三上/课程/操作系统os/操作系统实训/code/build/oslab",
+  "binary_sha256": "1c86c6a55d60be3826b2244958262cf04af6b68b79e304ef0a017834190367a5",
+  "audit_binary_sha256": {
+    "build/fs_audit": "aecbc1f6631bc7d9c19cccc4116849682ca5137b725aa7807cb2cc281ec3f594",
+    "build/fs_faults.so": "b5fd5525a34b984a170617c681d288083489f74d07136262028e8203d21d6e9e"
+  },
+  "shutdown_errors": [],
+  "checks": [
+    "eight malformed committed journals rejected before any home write; independent CRC and unchanged-image hashes"
+  ],
+  "finished": "2026-12-08T12:23:08+0800"
+}

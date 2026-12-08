@@ -1,0 +1,36 @@
+[
+  {
+    "server_pid": 504,
+    "kernel_children": [
+      505,
+      506,
+      507,
+      508
+    ],
+    "api_workers": [
+      505,
+      506,
+      507,
+      508
+    ],
+    "kernel_states": {
+      "505": {
+        "state": "S",
+        "parent": 504
+      },
+      "506": {
+        "state": "S",
+        "parent": 504
+      },
+      "507": {
+        "state": "S",
+        "parent": 504
+      },
+      "508": {
+        "state": "S",
+        "parent": 504
+      }
+    },
+    "settle_timeout_seconds": 5
+  }
+]

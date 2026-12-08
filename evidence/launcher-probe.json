@@ -1,0 +1,27 @@
+{
+  "started": "2026-12-07T22:57:41.379324+08:00",
+  "owned_temp": "/mnt/d/\u5927\u4e09\u4e0a/\u8bfe\u7a0b/\u64cd\u4f5c\u7cfb\u7edfos/\u64cd\u4f5c\u7cfb\u7edf\u5b9e\u8bad/code/tmp/launcher-probe",
+  "purpose": "temporary Windows launcher verification only",
+  "status": "PASS",
+  "shm": "anonymous memfd; released on shutdown",
+  "node": "CCC",
+  "health": {
+    "ready": true,
+    "workers": 4
+  },
+  "server_pid": 364,
+  "checks": [
+    "PowerShell entry builds and starts real Linux server",
+    "four workers",
+    "Windows localhost forwarding",
+    "graceful termination",
+    "owned file descriptors closed"
+  ],
+  "cleanup": {
+    "disk_bytes_released": 134217728,
+    "logical_bytes_removed": 134217728,
+    "memory_cache_bytes_remaining": 0,
+    "retained": "launcher probe evidence only"
+  },
+  "finished": "2026-12-07T22:58:36+0800"
+}

@@ -1,0 +1,36 @@
+[
+  {
+    "server_pid": 1841,
+    "kernel_children": [
+      1843,
+      1844,
+      1845,
+      1846
+    ],
+    "api_workers": [
+      1843,
+      1844,
+      1845,
+      1846
+    ],
+    "kernel_states": {
+      "1843": {
+        "state": "S",
+        "parent": 1841
+      },
+      "1844": {
+        "state": "S",
+        "parent": 1841
+      },
+      "1845": {
+        "state": "S",
+        "parent": 1841
+      },
+      "1846": {
+        "state": "S",
+        "parent": 1841
+      }
+    },
+    "settle_timeout_seconds": 5
+  }
+]

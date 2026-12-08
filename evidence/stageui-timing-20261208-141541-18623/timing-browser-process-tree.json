@@ -1,0 +1,104 @@
+[
+  {
+    "server_pid": 18654,
+    "kernel_children": [
+      18655,
+      18656,
+      18657,
+      18658
+    ],
+    "api_workers": [
+      18655,
+      18656,
+      18657,
+      18658
+    ],
+    "kernel_states": {
+      "18656": {
+        "state": "S",
+        "parent": 18654
+      },
+      "18657": {
+        "state": "S",
+        "parent": 18654
+      },
+      "18658": {
+        "state": "S",
+        "parent": 18654
+      },
+      "18655": {
+        "state": "S",
+        "parent": 18654
+      }
+    },
+    "settle_timeout_seconds": 5
+  },
+  {
+    "server_pid": 18669,
+    "kernel_children": [
+      18670,
+      18671,
+      18672,
+      18673
+    ],
+    "api_workers": [
+      18670,
+      18671,
+      18672,
+      18673
+    ],
+    "kernel_states": {
+      "18672": {
+        "state": "S",
+        "parent": 18669
+      },
+      "18673": {
+        "state": "S",
+        "parent": 18669
+      },
+      "18670": {
+        "state": "S",
+        "parent": 18669
+      },
+      "18671": {
+        "state": "S",
+        "parent": 18669
+      }
+    },
+    "settle_timeout_seconds": 5
+  },
+  {
+    "server_pid": 18669,
+    "kernel_children": [
+      18670,
+      18671,
+      18672,
+      18673
+    ],
+    "api_workers": [
+      18670,
+      18671,
+      18672,
+      18673
+    ],
+    "kernel_states": {
+      "18672": {
+        "state": "S",
+        "parent": 18669
+      },
+      "18673": {
+        "state": "S",
+        "parent": 18669
+      },
+      "18670": {
+        "state": "S",
+        "parent": 18669
+      },
+      "18671": {
+        "state": "S",
+        "parent": 18669
+      }
+    },
+    "settle_timeout_seconds": 5
+  }
+]

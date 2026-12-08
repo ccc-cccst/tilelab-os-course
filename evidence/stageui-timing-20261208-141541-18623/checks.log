@@ -1,0 +1,4 @@
+VERIFY timing-browser/job1: Max Pixel Diff = 0; SHA-256 Match 402b1c165888504a0f5c830283015a670c99b27fd20a1aa720755c0ab730dd84
+VERIFY timing-browser/job2: Max Pixel Diff = 0; SHA-256 Match 21c62a27e72cdd9d05b58e9ea142bd5dca67fb82b804c58f9b780a31b28469f3
+PASS legacy and foreign-boot UI fixture: exact outputs, clock contract and fsck
+CLEANUP /tmp/oslab-stageui-timing-4ndq9xi4: 134217728 logical bytes; 1236992 allocated bytes (tmpfs)

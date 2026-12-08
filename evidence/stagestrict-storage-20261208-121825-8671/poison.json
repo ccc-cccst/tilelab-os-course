@@ -1,0 +1,1352 @@
+[
+  {
+    "cache": 0,
+    "cut": 7,
+    "response": {
+      "injected_error_seen": 1,
+      "read_blocked": 1,
+      "write_blocked": 1,
+      "check_blocked": 1,
+      "sync_blocked": 1,
+      "needs_remount": 1,
+      "guards": {
+        "exists": 1,
+        "list": 1,
+        "usage": 1,
+        "mkdirs": 1,
+        "metadata": 1,
+        "batch": 1,
+        "remove": 1,
+        "xray": 1,
+        "cache_capacity": 1,
+        "cache_reset": 1,
+        "backup": 1,
+        "restore": 1
+      }
+    },
+    "remounted": {
+      "keeper_ok": true,
+      "target": "old",
+      "created": false,
+      "created_ok": true,
+      "newdir": false,
+      "free": 305,
+      "inodes": 3,
+      "fsck": {
+        "ok": true,
+        "missing": 0,
+        "duplicate": 0,
+        "orphan": 0,
+        "bad_links": 0
+      }
+    },
+    "last_io": [
+      "7",
+      "fdatasync",
+      "0",
+      "0",
+      "0",
+      "eio"
+    ]
+  },
+  {
+    "cache": 0,
+    "cut": 8,
+    "response": {
+      "injected_error_seen": 1,
+      "read_blocked": 1,
+      "write_blocked": 1,
+      "check_blocked": 1,
+      "sync_blocked": 1,
+      "needs_remount": 1,
+      "guards": {
+        "exists": 1,
+        "list": 1,
+        "usage": 1,
+        "mkdirs": 1,
+        "metadata": 1,
+        "batch": 1,
+        "remove": 1,
+        "xray": 1,
+        "cache_capacity": 1,
+        "cache_reset": 1,
+        "backup": 1,
+        "restore": 1
+      }
+    },
+    "remounted": {
+      "keeper_ok": true,
+      "target": "old",
+      "created": false,
+      "created_ok": true,
+      "newdir": false,
+      "free": 305,
+      "inodes": 3,
+      "fsck": {
+        "ok": true,
+        "missing": 0,
+        "duplicate": 0,
+        "orphan": 0,
+        "bad_links": 0
+      }
+    },
+    "last_io": [
+      "8",
+      "pwrite",
+      "278528",
+      "16400",
+      "0",
+      "eio"
+    ]
+  },
+  {
+    "cache": 0,
+    "cut": 9,
+    "response": {
+      "injected_error_seen": 1,
+      "read_blocked": 1,
+      "write_blocked": 1,
+      "check_blocked": 1,
+      "sync_blocked": 1,
+      "needs_remount": 1,
+      "guards": {
+        "exists": 1,
+        "list": 1,
+        "usage": 1,
+        "mkdirs": 1,
+        "metadata": 1,
+        "batch": 1,
+        "remove": 1,
+        "xray": 1,
+        "cache_capacity": 1,
+        "cache_reset": 1,
+        "backup": 1,
+        "restore": 1
+      }
+    },
+    "remounted": {
+      "keeper_ok": true,
+      "target": "old",
+      "created": false,
+      "created_ok": true,
+      "newdir": false,
+      "free": 305,
+      "inodes": 3,
+      "fsck": {
+        "ok": true,
+        "missing": 0,
+        "duplicate": 0,
+        "orphan": 0,
+        "bad_links": 0
+      }
+    },
+    "last_io": [
+      "9",
+      "fdatasync",
+      "0",
+      "0",
+      "0",
+      "eio"
+    ]
+  },
+  {
+    "cache": 0,
+    "cut": 10,
+    "response": {
+      "injected_error_seen": 1,
+      "read_blocked": 1,
+      "write_blocked": 1,
+      "check_blocked": 1,
+      "sync_blocked": 1,
+      "needs_remount": 1,
+      "guards": {
+        "exists": 1,
+        "list": 1,
+        "usage": 1,
+        "mkdirs": 1,
+        "metadata": 1,
+        "batch": 1,
+        "remove": 1,
+        "xray": 1,
+        "cache_capacity": 1,
+        "cache_reset": 1,
+        "backup": 1,
+        "restore": 1
+      }
+    },
+    "remounted": {
+      "keeper_ok": true,
+      "target": "old",
+      "created": false,
+      "created_ok": true,
+      "newdir": false,
+      "free": 305,
+      "inodes": 3,
+      "fsck": {
+        "ok": true,
+        "missing": 0,
+        "duplicate": 0,
+        "orphan": 0,
+        "bad_links": 0
+      }
+    },
+    "last_io": [
+      "10",
+      "pwrite",
+      "274432",
+      "4096",
+      "1246645298",
+      "eio"
+    ]
+  },
+  {
+    "cache": 0,
+    "cut": 11,
+    "response": {
+      "injected_error_seen": 1,
+      "read_blocked": 1,
+      "write_blocked": 1,
+      "check_blocked": 1,
+      "sync_blocked": 1,
+      "needs_remount": 1,
+      "guards": {
+        "exists": 1,
+        "list": 1,
+        "usage": 1,
+        "mkdirs": 1,
+        "metadata": 1,
+        "batch": 1,
+        "remove": 1,
+        "xray": 1,
+        "cache_capacity": 1,
+        "cache_reset": 1,
+        "backup": 1,
+        "restore": 1
+      }
+    },
+    "remounted": {
+      "keeper_ok": true,
+      "target": "old",
+      "created": true,
+      "created_ok": true,
+      "newdir": false,
+      "free": 300,
+      "inodes": 4,
+      "fsck": {
+        "ok": true,
+        "missing": 0,
+        "duplicate": 0,
+        "orphan": 0,
+        "bad_links": 0
+      }
+    },
+    "last_io": [
+      "11",
+      "fdatasync",
+      "0",
+      "0",
+      "0",
+      "eio"
+    ]
+  },
+  {
+    "cache": 0,
+    "cut": 12,
+    "response": {
+      "injected_error_seen": 1,
+      "read_blocked": 1,
+      "write_blocked": 1,
+      "check_blocked": 1,
+      "sync_blocked": 1,
+      "needs_remount": 1,
+      "guards": {
+        "exists": 1,
+        "list": 1,
+        "usage": 1,
+        "mkdirs": 1,
+        "metadata": 1,
+        "batch": 1,
+        "remove": 1,
+        "xray": 1,
+        "cache_capacity": 1,
+        "cache_reset": 1,
+        "backup": 1,
+        "restore": 1
+      }
+    },
+    "remounted": {
+      "keeper_ok": true,
+      "target": "old",
+      "created": true,
+      "created_ok": true,
+      "newdir": false,
+      "free": 300,
+      "inodes": 4,
+      "fsck": {
+        "ok": true,
+        "missing": 0,
+        "duplicate": 0,
+        "orphan": 0,
+        "bad_links": 0
+      }
+    },
+    "last_io": [
+      "12",
+      "pwrite",
+      "0",
+      "4096",
+      "1330857555",
+      "eio"
+    ]
+  },
+  {
+    "cache": 0,
+    "cut": 16,
+    "response": {
+      "injected_error_seen": 1,
+      "read_blocked": 1,
+      "write_blocked": 1,
+      "check_blocked": 1,
+      "sync_blocked": 1,
+      "needs_remount": 1,
+      "guards": {
+        "exists": 1,
+        "list": 1,
+        "usage": 1,
+        "mkdirs": 1,
+        "metadata": 1,
+        "batch": 1,
+        "remove": 1,
+        "xray": 1,
+        "cache_capacity": 1,
+        "cache_reset": 1,
+        "backup": 1,
+        "restore": 1
+      }
+    },
+    "remounted": {
+      "keeper_ok": true,
+      "target": "old",
+      "created": true,
+      "created_ok": true,
+      "newdir": false,
+      "free": 300,
+      "inodes": 4,
+      "fsck": {
+        "ok": true,
+        "missing": 0,
+        "duplicate": 0,
+        "orphan": 0,
+        "bad_links": 0
+      }
+    },
+    "last_io": [
+      "16",
+      "fdatasync",
+      "0",
+      "0",
+      "0",
+      "eio"
+    ]
+  },
+  {
+    "cache": 0,
+    "cut": 17,
+    "response": {
+      "injected_error_seen": 1,
+      "read_blocked": 1,
+      "write_blocked": 1,
+      "check_blocked": 1,
+      "sync_blocked": 1,
+      "needs_remount": 1,
+      "guards": {
+        "exists": 1,
+        "list": 1,
+        "usage": 1,
+        "mkdirs": 1,
+        "metadata": 1,
+        "batch": 1,
+        "remove": 1,
+        "xray": 1,
+        "cache_capacity": 1,
+        "cache_reset": 1,
+        "backup": 1,
+        "restore": 1
+      }
+    },
+    "remounted": {
+      "keeper_ok": true,
+      "target": "old",
+      "created": true,
+      "created_ok": true,
+      "newdir": false,
+      "free": 300,
+      "inodes": 4,
+      "fsck": {
+        "ok": true,
+        "missing": 0,
+        "duplicate": 0,
+        "orphan": 0,
+        "bad_links": 0
+      }
+    },
+    "last_io": [
+      "17",
+      "pwrite",
+      "274432",
+      "4096",
+      "0",
+      "eio"
+    ]
+  },
+  {
+    "cache": 0,
+    "cut": 18,
+    "response": {
+      "injected_error_seen": 1,
+      "read_blocked": 1,
+      "write_blocked": 1,
+      "check_blocked": 1,
+      "sync_blocked": 1,
+      "needs_remount": 1,
+      "guards": {
+        "exists": 1,
+        "list": 1,
+        "usage": 1,
+        "mkdirs": 1,
+        "metadata": 1,
+        "batch": 1,
+        "remove": 1,
+        "xray": 1,
+        "cache_capacity": 1,
+        "cache_reset": 1,
+        "backup": 1,
+        "restore": 1
+      }
+    },
+    "remounted": {
+      "keeper_ok": true,
+      "target": "old",
+      "created": true,
+      "created_ok": true,
+      "newdir": false,
+      "free": 300,
+      "inodes": 4,
+      "fsck": {
+        "ok": true,
+        "missing": 0,
+        "duplicate": 0,
+        "orphan": 0,
+        "bad_links": 0
+      }
+    },
+    "last_io": [
+      "18",
+      "fdatasync",
+      "0",
+      "0",
+      "0",
+      "eio"
+    ]
+  },
+  {
+    "cache": 1,
+    "cut": 7,
+    "response": {
+      "injected_error_seen": 1,
+      "read_blocked": 1,
+      "write_blocked": 1,
+      "check_blocked": 1,
+      "sync_blocked": 1,
+      "needs_remount": 1,
+      "guards": {
+        "exists": 1,
+        "list": 1,
+        "usage": 1,
+        "mkdirs": 1,
+        "metadata": 1,
+        "batch": 1,
+        "remove": 1,
+        "xray": 1,
+        "cache_capacity": 1,
+        "cache_reset": 1,
+        "backup": 1,
+        "restore": 1
+      }
+    },
+    "remounted": {
+      "keeper_ok": true,
+      "target": "old",
+      "created": false,
+      "created_ok": true,
+      "newdir": false,
+      "free": 305,
+      "inodes": 3,
+      "fsck": {
+        "ok": true,
+        "missing": 0,
+        "duplicate": 0,
+        "orphan": 0,
+        "bad_links": 0
+      }
+    },
+    "last_io": [
+      "7",
+      "fdatasync",
+      "0",
+      "0",
+      "0",
+      "eio"
+    ]
+  },
+  {
+    "cache": 1,
+    "cut": 8,
+    "response": {
+      "injected_error_seen": 1,
+      "read_blocked": 1,
+      "write_blocked": 1,
+      "check_blocked": 1,
+      "sync_blocked": 1,
+      "needs_remount": 1,
+      "guards": {
+        "exists": 1,
+        "list": 1,
+        "usage": 1,
+        "mkdirs": 1,
+        "metadata": 1,
+        "batch": 1,
+        "remove": 1,
+        "xray": 1,
+        "cache_capacity": 1,
+        "cache_reset": 1,
+        "backup": 1,
+        "restore": 1
+      }
+    },
+    "remounted": {
+      "keeper_ok": true,
+      "target": "old",
+      "created": false,
+      "created_ok": true,
+      "newdir": false,
+      "free": 305,
+      "inodes": 3,
+      "fsck": {
+        "ok": true,
+        "missing": 0,
+        "duplicate": 0,
+        "orphan": 0,
+        "bad_links": 0
+      }
+    },
+    "last_io": [
+      "8",
+      "pwrite",
+      "278528",
+      "16400",
+      "0",
+      "eio"
+    ]
+  },
+  {
+    "cache": 1,
+    "cut": 9,
+    "response": {
+      "injected_error_seen": 1,
+      "read_blocked": 1,
+      "write_blocked": 1,
+      "check_blocked": 1,
+      "sync_blocked": 1,
+      "needs_remount": 1,
+      "guards": {
+        "exists": 1,
+        "list": 1,
+        "usage": 1,
+        "mkdirs": 1,
+        "metadata": 1,
+        "batch": 1,
+        "remove": 1,
+        "xray": 1,
+        "cache_capacity": 1,
+        "cache_reset": 1,
+        "backup": 1,
+        "restore": 1
+      }
+    },
+    "remounted": {
+      "keeper_ok": true,
+      "target": "old",
+      "created": false,
+      "created_ok": true,
+      "newdir": false,
+      "free": 305,
+      "inodes": 3,
+      "fsck": {
+        "ok": true,
+        "missing": 0,
+        "duplicate": 0,
+        "orphan": 0,
+        "bad_links": 0
+      }
+    },
+    "last_io": [
+      "9",
+      "fdatasync",
+      "0",
+      "0",
+      "0",
+      "eio"
+    ]
+  },
+  {
+    "cache": 1,
+    "cut": 10,
+    "response": {
+      "injected_error_seen": 1,
+      "read_blocked": 1,
+      "write_blocked": 1,
+      "check_blocked": 1,
+      "sync_blocked": 1,
+      "needs_remount": 1,
+      "guards": {
+        "exists": 1,
+        "list": 1,
+        "usage": 1,
+        "mkdirs": 1,
+        "metadata": 1,
+        "batch": 1,
+        "remove": 1,
+        "xray": 1,
+        "cache_capacity": 1,
+        "cache_reset": 1,
+        "backup": 1,
+        "restore": 1
+      }
+    },
+    "remounted": {
+      "keeper_ok": true,
+      "target": "old",
+      "created": false,
+      "created_ok": true,
+      "newdir": false,
+      "free": 305,
+      "inodes": 3,
+      "fsck": {
+        "ok": true,
+        "missing": 0,
+        "duplicate": 0,
+        "orphan": 0,
+        "bad_links": 0
+      }
+    },
+    "last_io": [
+      "10",
+      "pwrite",
+      "274432",
+      "4096",
+      "1246645298",
+      "eio"
+    ]
+  },
+  {
+    "cache": 1,
+    "cut": 11,
+    "response": {
+      "injected_error_seen": 1,
+      "read_blocked": 1,
+      "write_blocked": 1,
+      "check_blocked": 1,
+      "sync_blocked": 1,
+      "needs_remount": 1,
+      "guards": {
+        "exists": 1,
+        "list": 1,
+        "usage": 1,
+        "mkdirs": 1,
+        "metadata": 1,
+        "batch": 1,
+        "remove": 1,
+        "xray": 1,
+        "cache_capacity": 1,
+        "cache_reset": 1,
+        "backup": 1,
+        "restore": 1
+      }
+    },
+    "remounted": {
+      "keeper_ok": true,
+      "target": "old",
+      "created": true,
+      "created_ok": true,
+      "newdir": false,
+      "free": 300,
+      "inodes": 4,
+      "fsck": {
+        "ok": true,
+        "missing": 0,
+        "duplicate": 0,
+        "orphan": 0,
+        "bad_links": 0
+      }
+    },
+    "last_io": [
+      "11",
+      "fdatasync",
+      "0",
+      "0",
+      "0",
+      "eio"
+    ]
+  },
+  {
+    "cache": 1,
+    "cut": 12,
+    "response": {
+      "injected_error_seen": 1,
+      "read_blocked": 1,
+      "write_blocked": 1,
+      "check_blocked": 1,
+      "sync_blocked": 1,
+      "needs_remount": 1,
+      "guards": {
+        "exists": 1,
+        "list": 1,
+        "usage": 1,
+        "mkdirs": 1,
+        "metadata": 1,
+        "batch": 1,
+        "remove": 1,
+        "xray": 1,
+        "cache_capacity": 1,
+        "cache_reset": 1,
+        "backup": 1,
+        "restore": 1
+      }
+    },
+    "remounted": {
+      "keeper_ok": true,
+      "target": "old",
+      "created": true,
+      "created_ok": true,
+      "newdir": false,
+      "free": 300,
+      "inodes": 4,
+      "fsck": {
+        "ok": true,
+        "missing": 0,
+        "duplicate": 0,
+        "orphan": 0,
+        "bad_links": 0
+      }
+    },
+    "last_io": [
+      "12",
+      "pwrite",
+      "0",
+      "4096",
+      "1330857555",
+      "eio"
+    ]
+  },
+  {
+    "cache": 1,
+    "cut": 16,
+    "response": {
+      "injected_error_seen": 1,
+      "read_blocked": 1,
+      "write_blocked": 1,
+      "check_blocked": 1,
+      "sync_blocked": 1,
+      "needs_remount": 1,
+      "guards": {
+        "exists": 1,
+        "list": 1,
+        "usage": 1,
+        "mkdirs": 1,
+        "metadata": 1,
+        "batch": 1,
+        "remove": 1,
+        "xray": 1,
+        "cache_capacity": 1,
+        "cache_reset": 1,
+        "backup": 1,
+        "restore": 1
+      }
+    },
+    "remounted": {
+      "keeper_ok": true,
+      "target": "old",
+      "created": true,
+      "created_ok": true,
+      "newdir": false,
+      "free": 300,
+      "inodes": 4,
+      "fsck": {
+        "ok": true,
+        "missing": 0,
+        "duplicate": 0,
+        "orphan": 0,
+        "bad_links": 0
+      }
+    },
+    "last_io": [
+      "16",
+      "fdatasync",
+      "0",
+      "0",
+      "0",
+      "eio"
+    ]
+  },
+  {
+    "cache": 1,
+    "cut": 17,
+    "response": {
+      "injected_error_seen": 1,
+      "read_blocked": 1,
+      "write_blocked": 1,
+      "check_blocked": 1,
+      "sync_blocked": 1,
+      "needs_remount": 1,
+      "guards": {
+        "exists": 1,
+        "list": 1,
+        "usage": 1,
+        "mkdirs": 1,
+        "metadata": 1,
+        "batch": 1,
+        "remove": 1,
+        "xray": 1,
+        "cache_capacity": 1,
+        "cache_reset": 1,
+        "backup": 1,
+        "restore": 1
+      }
+    },
+    "remounted": {
+      "keeper_ok": true,
+      "target": "old",
+      "created": true,
+      "created_ok": true,
+      "newdir": false,
+      "free": 300,
+      "inodes": 4,
+      "fsck": {
+        "ok": true,
+        "missing": 0,
+        "duplicate": 0,
+        "orphan": 0,
+        "bad_links": 0
+      }
+    },
+    "last_io": [
+      "17",
+      "pwrite",
+      "274432",
+      "4096",
+      "0",
+      "eio"
+    ]
+  },
+  {
+    "cache": 1,
+    "cut": 18,
+    "response": {
+      "injected_error_seen": 1,
+      "read_blocked": 1,
+      "write_blocked": 1,
+      "check_blocked": 1,
+      "sync_blocked": 1,
+      "needs_remount": 1,
+      "guards": {
+        "exists": 1,
+        "list": 1,
+        "usage": 1,
+        "mkdirs": 1,
+        "metadata": 1,
+        "batch": 1,
+        "remove": 1,
+        "xray": 1,
+        "cache_capacity": 1,
+        "cache_reset": 1,
+        "backup": 1,
+        "restore": 1
+      }
+    },
+    "remounted": {
+      "keeper_ok": true,
+      "target": "old",
+      "created": true,
+      "created_ok": true,
+      "newdir": false,
+      "free": 300,
+      "inodes": 4,
+      "fsck": {
+        "ok": true,
+        "missing": 0,
+        "duplicate": 0,
+        "orphan": 0,
+        "bad_links": 0
+      }
+    },
+    "last_io": [
+      "18",
+      "fdatasync",
+      "0",
+      "0",
+      "0",
+      "eio"
+    ]
+  },
+  {
+    "cache": 64,
+    "cut": 7,
+    "response": {
+      "injected_error_seen": 1,
+      "read_blocked": 1,
+      "write_blocked": 1,
+      "check_blocked": 1,
+      "sync_blocked": 1,
+      "needs_remount": 1,
+      "guards": {
+        "exists": 1,
+        "list": 1,
+        "usage": 1,
+        "mkdirs": 1,
+        "metadata": 1,
+        "batch": 1,
+        "remove": 1,
+        "xray": 1,
+        "cache_capacity": 1,
+        "cache_reset": 1,
+        "backup": 1,
+        "restore": 1
+      }
+    },
+    "remounted": {
+      "keeper_ok": true,
+      "target": "old",
+      "created": false,
+      "created_ok": true,
+      "newdir": false,
+      "free": 305,
+      "inodes": 3,
+      "fsck": {
+        "ok": true,
+        "missing": 0,
+        "duplicate": 0,
+        "orphan": 0,
+        "bad_links": 0
+      }
+    },
+    "last_io": [
+      "7",
+      "fdatasync",
+      "0",
+      "0",
+      "0",
+      "eio"
+    ]
+  },
+  {
+    "cache": 64,
+    "cut": 8,
+    "response": {
+      "injected_error_seen": 1,
+      "read_blocked": 1,
+      "write_blocked": 1,
+      "check_blocked": 1,
+      "sync_blocked": 1,
+      "needs_remount": 1,
+      "guards": {
+        "exists": 1,
+        "list": 1,
+        "usage": 1,
+        "mkdirs": 1,
+        "metadata": 1,
+        "batch": 1,
+        "remove": 1,
+        "xray": 1,
+        "cache_capacity": 1,
+        "cache_reset": 1,
+        "backup": 1,
+        "restore": 1
+      }
+    },
+    "remounted": {
+      "keeper_ok": true,
+      "target": "old",
+      "created": false,
+      "created_ok": true,
+      "newdir": false,
+      "free": 305,
+      "inodes": 3,
+      "fsck": {
+        "ok": true,
+        "missing": 0,
+        "duplicate": 0,
+        "orphan": 0,
+        "bad_links": 0
+      }
+    },
+    "last_io": [
+      "8",
+      "pwrite",
+      "278528",
+      "16400",
+      "0",
+      "eio"
+    ]
+  },
+  {
+    "cache": 64,
+    "cut": 9,
+    "response": {
+      "injected_error_seen": 1,
+      "read_blocked": 1,
+      "write_blocked": 1,
+      "check_blocked": 1,
+      "sync_blocked": 1,
+      "needs_remount": 1,
+      "guards": {
+        "exists": 1,
+        "list": 1,
+        "usage": 1,
+        "mkdirs": 1,
+        "metadata": 1,
+        "batch": 1,
+        "remove": 1,
+        "xray": 1,
+        "cache_capacity": 1,
+        "cache_reset": 1,
+        "backup": 1,
+        "restore": 1
+      }
+    },
+    "remounted": {
+      "keeper_ok": true,
+      "target": "old",
+      "created": false,
+      "created_ok": true,
+      "newdir": false,
+      "free": 305,
+      "inodes": 3,
+      "fsck": {
+        "ok": true,
+        "missing": 0,
+        "duplicate": 0,
+        "orphan": 0,
+        "bad_links": 0
+      }
+    },
+    "last_io": [
+      "9",
+      "fdatasync",
+      "0",
+      "0",
+      "0",
+      "eio"
+    ]
+  },
+  {
+    "cache": 64,
+    "cut": 10,
+    "response": {
+      "injected_error_seen": 1,
+      "read_blocked": 1,
+      "write_blocked": 1,
+      "check_blocked": 1,
+      "sync_blocked": 1,
+      "needs_remount": 1,
+      "guards": {
+        "exists": 1,
+        "list": 1,
+        "usage": 1,
+        "mkdirs": 1,
+        "metadata": 1,
+        "batch": 1,
+        "remove": 1,
+        "xray": 1,
+        "cache_capacity": 1,
+        "cache_reset": 1,
+        "backup": 1,
+        "restore": 1
+      }
+    },
+    "remounted": {
+      "keeper_ok": true,
+      "target": "old",
+      "created": false,
+      "created_ok": true,
+      "newdir": false,
+      "free": 305,
+      "inodes": 3,
+      "fsck": {
+        "ok": true,
+        "missing": 0,
+        "duplicate": 0,
+        "orphan": 0,
+        "bad_links": 0
+      }
+    },
+    "last_io": [
+      "10",
+      "pwrite",
+      "274432",
+      "4096",
+      "1246645298",
+      "eio"
+    ]
+  },
+  {
+    "cache": 64,
+    "cut": 11,
+    "response": {
+      "injected_error_seen": 1,
+      "read_blocked": 1,
+      "write_blocked": 1,
+      "check_blocked": 1,
+      "sync_blocked": 1,
+      "needs_remount": 1,
+      "guards": {
+        "exists": 1,
+        "list": 1,
+        "usage": 1,
+        "mkdirs": 1,
+        "metadata": 1,
+        "batch": 1,
+        "remove": 1,
+        "xray": 1,
+        "cache_capacity": 1,
+        "cache_reset": 1,
+        "backup": 1,
+        "restore": 1
+      }
+    },
+    "remounted": {
+      "keeper_ok": true,
+      "target": "old",
+      "created": true,
+      "created_ok": true,
+      "newdir": false,
+      "free": 300,
+      "inodes": 4,
+      "fsck": {
+        "ok": true,
+        "missing": 0,
+        "duplicate": 0,
+        "orphan": 0,
+        "bad_links": 0
+      }
+    },
+    "last_io": [
+      "11",
+      "fdatasync",
+      "0",
+      "0",
+      "0",
+      "eio"
+    ]
+  },
+  {
+    "cache": 64,
+    "cut": 12,
+    "response": {
+      "injected_error_seen": 1,
+      "read_blocked": 1,
+      "write_blocked": 1,
+      "check_blocked": 1,
+      "sync_blocked": 1,
+      "needs_remount": 1,
+      "guards": {
+        "exists": 1,
+        "list": 1,
+        "usage": 1,
+        "mkdirs": 1,
+        "metadata": 1,
+        "batch": 1,
+        "remove": 1,
+        "xray": 1,
+        "cache_capacity": 1,
+        "cache_reset": 1,
+        "backup": 1,
+        "restore": 1
+      }
+    },
+    "remounted": {
+      "keeper_ok": true,
+      "target": "old",
+      "created": true,
+      "created_ok": true,
+      "newdir": false,
+      "free": 300,
+      "inodes": 4,
+      "fsck": {
+        "ok": true,
+        "missing": 0,
+        "duplicate": 0,
+        "orphan": 0,
+        "bad_links": 0
+      }
+    },
+    "last_io": [
+      "12",
+      "pwrite",
+      "0",
+      "4096",
+      "1330857555",
+      "eio"
+    ]
+  },
+  {
+    "cache": 64,
+    "cut": 16,
+    "response": {
+      "injected_error_seen": 1,
+      "read_blocked": 1,
+      "write_blocked": 1,
+      "check_blocked": 1,
+      "sync_blocked": 1,
+      "needs_remount": 1,
+      "guards": {
+        "exists": 1,
+        "list": 1,
+        "usage": 1,
+        "mkdirs": 1,
+        "metadata": 1,
+        "batch": 1,
+        "remove": 1,
+        "xray": 1,
+        "cache_capacity": 1,
+        "cache_reset": 1,
+        "backup": 1,
+        "restore": 1
+      }
+    },
+    "remounted": {
+      "keeper_ok": true,
+      "target": "old",
+      "created": true,
+      "created_ok": true,
+      "newdir": false,
+      "free": 300,
+      "inodes": 4,
+      "fsck": {
+        "ok": true,
+        "missing": 0,
+        "duplicate": 0,
+        "orphan": 0,
+        "bad_links": 0
+      }
+    },
+    "last_io": [
+      "16",
+      "fdatasync",
+      "0",
+      "0",
+      "0",
+      "eio"
+    ]
+  },
+  {
+    "cache": 64,
+    "cut": 17,
+    "response": {
+      "injected_error_seen": 1,
+      "read_blocked": 1,
+      "write_blocked": 1,
+      "check_blocked": 1,
+      "sync_blocked": 1,
+      "needs_remount": 1,
+      "guards": {
+        "exists": 1,
+        "list": 1,
+        "usage": 1,
+        "mkdirs": 1,
+        "metadata": 1,
+        "batch": 1,
+        "remove": 1,
+        "xray": 1,
+        "cache_capacity": 1,
+        "cache_reset": 1,
+        "backup": 1,
+        "restore": 1
+      }
+    },
+    "remounted": {
+      "keeper_ok": true,
+      "target": "old",
+      "created": true,
+      "created_ok": true,
+      "newdir": false,
+      "free": 300,
+      "inodes": 4,
+      "fsck": {
+        "ok": true,
+        "missing": 0,
+        "duplicate": 0,
+        "orphan": 0,
+        "bad_links": 0
+      }
+    },
+    "last_io": [
+      "17",
+      "pwrite",
+      "274432",
+      "4096",
+      "0",
+      "eio"
+    ]
+  },
+  {
+    "cache": 64,
+    "cut": 18,
+    "response": {
+      "injected_error_seen": 1,
+      "read_blocked": 1,
+      "write_blocked": 1,
+      "check_blocked": 1,
+      "sync_blocked": 1,
+      "needs_remount": 1,
+      "guards": {
+        "exists": 1,
+        "list": 1,
+        "usage": 1,
+        "mkdirs": 1,
+        "metadata": 1,
+        "batch": 1,
+        "remove": 1,
+        "xray": 1,
+        "cache_capacity": 1,
+        "cache_reset": 1,
+        "backup": 1,
+        "restore": 1
+      }
+    },
+    "remounted": {
+      "keeper_ok": true,
+      "target": "old",
+      "created": true,
+      "created_ok": true,
+      "newdir": false,
+      "free": 300,
+      "inodes": 4,
+      "fsck": {
+        "ok": true,
+        "missing": 0,
+        "duplicate": 0,
+        "orphan": 0,
+        "bad_links": 0
+      }
+    },
+    "last_io": [
+      "18",
+      "fdatasync",
+      "0",
+      "0",
+      "0",
+      "eio"
+    ]
+  }
+]

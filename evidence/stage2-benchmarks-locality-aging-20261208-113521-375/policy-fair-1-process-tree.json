@@ -1,0 +1,36 @@
+[
+  {
+    "server_pid": 794,
+    "kernel_children": [
+      795,
+      796,
+      797,
+      798
+    ],
+    "api_workers": [
+      795,
+      796,
+      797,
+      798
+    ],
+    "kernel_states": {
+      "795": {
+        "state": "S",
+        "parent": 794
+      },
+      "796": {
+        "state": "S",
+        "parent": 794
+      },
+      "797": {
+        "state": "S",
+        "parent": 794
+      },
+      "798": {
+        "state": "S",
+        "parent": 794
+      }
+    },
+    "settle_timeout_seconds": 5
+  }
+]

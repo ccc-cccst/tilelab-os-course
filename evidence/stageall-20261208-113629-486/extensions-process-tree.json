@@ -1,0 +1,70 @@
+[
+  {
+    "server_pid": 569,
+    "kernel_children": [
+      570,
+      571,
+      572,
+      573
+    ],
+    "api_workers": [
+      570,
+      571,
+      572,
+      573
+    ],
+    "kernel_states": {
+      "570": {
+        "state": "S",
+        "parent": 569
+      },
+      "571": {
+        "state": "S",
+        "parent": 569
+      },
+      "572": {
+        "state": "S",
+        "parent": 569
+      },
+      "573": {
+        "state": "S",
+        "parent": 569
+      }
+    },
+    "settle_timeout_seconds": 5
+  },
+  {
+    "server_pid": 569,
+    "kernel_children": [
+      570,
+      571,
+      572,
+      573
+    ],
+    "api_workers": [
+      570,
+      571,
+      572,
+      573
+    ],
+    "kernel_states": {
+      "570": {
+        "state": "S",
+        "parent": 569
+      },
+      "571": {
+        "state": "S",
+        "parent": 569
+      },
+      "572": {
+        "state": "S",
+        "parent": 569
+      },
+      "573": {
+        "state": "S",
+        "parent": 569
+      }
+    },
+    "settle_timeout_seconds": 5
+  }
+]

@@ -1,0 +1,60 @@
+{
+  "node": "CCC",
+  "time": "2026-12-08T12:01:44+0800",
+  "kernel": "6.6.87.2-microsoft-standard-WSL2",
+  "leftover_temp": [],
+  "unattributed_temp_retained": [],
+  "active_project_processes": [],
+  "named_shm": [],
+  "report": "deferred by explicit user request",
+  "audit_scope": "Registered-run closure, file fingerprints and owned-resource cleanup only. Unattributed directories remain untouched. ok does not certify exhaustive functional acceptance.",
+  "binary_sha256": {
+    "cache_bench": "0d3811296eb9b01eb5db568d9e90fc2da2f993a3e805f4bb88e6bddfaf107846",
+    "ipc_bench": "509e0bd0d890910e9e5b916486dab53bcfa1a25e30e14a70b6831f80a1174583",
+    "oslab": "e05f57f9266a2a2f1e0a42f71d79de152d5c8786a24bce95107115b16fdefe33",
+    "oslab-asan": "79a9c6524fb2a367bc10605354407fa50ebd067d63dccfb2ea2aca1cafa33f9d",
+    "unit": "f7e217c990c75bfb46eafcbbb9d930ead2a9ed38bf5d11c6fe2a74241c50a162",
+    "unit-asan": "2d0c9b91d2cc302ee3c90366372f847dd498355c96dc69b229b9c73392f8b645"
+  },
+  "formal_fixture_sha256": {
+    "tests/fixtures/full-v2.img": "d285be4f169c96185b5b65017936e159b2996918ed1c9ef6c56cb7ca6f4300e2",
+    "tests/fixtures/full-v2.json": "0904b4bf495dfa407a1e98c78b099c0802e792df8f774c84eca80ef8e472e683",
+    "tests/fixtures/generate_full_v2.cpp": "ede80001bd83cd5d99ec86edd6faec04892341572aa18572e60588351eb04c9d"
+  },
+  "earlier_unattributed_observations": {
+    "node": "CCC",
+    "first_observed": "2026-12-08T11:47:07+0800",
+    "directories": [
+      {
+        "path": "/tmp/oslab-stagestrict-real-browser-mjkewtmu",
+        "uid": 1001,
+        "entries": [
+          "browser.img"
+        ]
+      },
+      {
+        "path": "/tmp/oslab-stagestrict-business-v2-vgqlef6v",
+        "uid": 1001,
+        "entries": [
+          "socket-completed_metadata-after-header.img",
+          "socket-completed_metadata-before-header.img",
+          "socket-final-transaction-complete.img",
+          "socket-final-after-header.img",
+          "socket-final-before-header.img",
+          "socket-tile_and_metadata-transaction-complete.img",
+          "socket-tile_and_metadata-after-header.img",
+          "socket-tile_and_metadata-before-header.img",
+          "socket-baseline.img"
+        ]
+      }
+    ],
+    "decision": "No project manifest established ownership or dependency closure; no deletion performed by this repair task.",
+    "subsequent_observation": "2026-12-08T11:52:14+0800",
+    "subsequent_status": "both directories absent",
+    "release_cause": "not observed",
+    "disk_bytes_released_by_this_task": 0,
+    "memory_bytes_released_by_this_task": 0
+  },
+  "ok": true
+}
+Audited completed runs: 36

@@ -1,0 +1,36 @@
+[
+  {
+    "server_pid": 836,
+    "kernel_children": [
+      837,
+      838,
+      839,
+      840
+    ],
+    "api_workers": [
+      837,
+      838,
+      839,
+      840
+    ],
+    "kernel_states": {
+      "840": {
+        "state": "S",
+        "parent": 836
+      },
+      "837": {
+        "state": "S",
+        "parent": 836
+      },
+      "838": {
+        "state": "S",
+        "parent": 836
+      },
+      "839": {
+        "state": "S",
+        "parent": 836
+      }
+    },
+    "settle_timeout_seconds": 5
+  }
+]

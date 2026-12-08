@@ -1,0 +1,2 @@
+REPRODUCED: valid v2 disk, free=0, removing /keep raises ENOSPC
+RECORDED: post-rollback block/cache map

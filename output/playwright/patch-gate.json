@@ -1,0 +1,89 @@
+{
+  "ok": true,
+  "initial": {
+    "requests": [
+      {
+        "path": "/api/result?job=1",
+        "start": 42354.89999999991,
+        "status": 200
+      },
+      {
+        "path": "/api/result?job=1",
+        "start": 91239.59999999963,
+        "status": 200
+      }
+    ],
+    "pixel": [
+      85,
+      85,
+      85,
+      255
+    ],
+    "dimensions": [
+      3840,
+      2160
+    ]
+  },
+  "highlight": {
+    "file": {
+      "path": "/jobs/job_1/final.bmp",
+      "inode": 519
+    },
+    "selected": 6083,
+    "gold": 6083,
+    "wrong": 0,
+    "freeCached": 0,
+    "info": "32768 个物理块，每块 4096 B；数据区从块 199 开始。 已高亮 /jobs/job_1/final.bmp 的 6083 个物理块。"
+  },
+  "cleared": 0,
+  "mobile": {
+    "viewport": 390,
+    "width": 390
+  },
+  "transition": {
+    "requests": [
+      {
+        "path": "/api/tile?job=2&tile=0",
+        "start": 208164.09999999963,
+        "error": "AbortError"
+      },
+      {
+        "path": "/api/tile?job=2&tile=1",
+        "start": 208164.59999999963,
+        "error": "AbortError"
+      },
+      {
+        "path": "/api/tile?job=2&tile=2",
+        "start": 208165,
+        "error": "AbortError"
+      },
+      {
+        "path": "/api/tile?job=2&tile=3",
+        "start": 208165.2999999998,
+        "error": "AbortError"
+      },
+      {
+        "path": "/api/tile?job=2&tile=4",
+        "start": 208165.5,
+        "error": "AbortError"
+      },
+      {
+        "path": "/api/tile?job=2&tile=5",
+        "start": 208165.59999999963,
+        "error": "AbortError"
+      },
+      {
+        "path": "/api/result?job=2",
+        "start": 210028.5,
+        "status": 200
+      }
+    ],
+    "pending": 0,
+    "loaded": true,
+    "dimensions": [
+      769,
+      513
+    ]
+  },
+  "errors": []
+}

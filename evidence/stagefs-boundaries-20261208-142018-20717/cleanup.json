@@ -1,0 +1,13 @@
+{
+  "node": "CCC",
+  "time": "2026-12-08T14:20:21+0800",
+  "path": "/tmp/oslab-stagefs-boundaries-yrma2dc5",
+  "filesystem": "tmpfs",
+  "logical_bytes_removed": 90177584,
+  "disk_bytes_released": 0,
+  "tmpfs_memory_bytes_released": 67186688,
+  "anonymous_shm": "all worker processes reaped; mappings and memfd descriptors released",
+  "anonymous_shm_worker_slots_peak": 0,
+  "retained": "evidence inputs/outputs/logs/manifests required for reproduction",
+  "dependencies_remaining": []
+}

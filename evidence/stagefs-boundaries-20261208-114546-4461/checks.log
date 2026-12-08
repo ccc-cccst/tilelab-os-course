@@ -1,0 +1,2 @@
+PASS full disk, reserve, cache rollback, atomic batches and crash-window matrix
+CLEANUP /tmp/oslab-stagefs-boundaries-vgkmuwn4: 81788976 logical bytes; 62103552 allocated bytes (tmpfs)

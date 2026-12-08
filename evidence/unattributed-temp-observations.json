@@ -1,0 +1,14 @@
+{
+  "node": "CCC",
+  "first_observed": "2026-12-08T11:47:07+0800",
+  "directories": [
+    {"path": "/tmp/oslab-stagestrict-real-browser-mjkewtmu", "uid": 1001, "entries": ["browser.img"]},
+    {"path": "/tmp/oslab-stagestrict-business-v2-vgqlef6v", "uid": 1001, "entries": ["socket-completed_metadata-after-header.img", "socket-completed_metadata-before-header.img", "socket-final-transaction-complete.img", "socket-final-after-header.img", "socket-final-before-header.img", "socket-tile_and_metadata-transaction-complete.img", "socket-tile_and_metadata-after-header.img", "socket-tile_and_metadata-before-header.img", "socket-baseline.img"]}
+  ],
+  "decision": "No project manifest established ownership or dependency closure; no deletion performed by this repair task.",
+  "subsequent_observation": "2026-12-08T11:52:14+0800",
+  "subsequent_status": "both directories absent",
+  "release_cause": "not observed",
+  "disk_bytes_released_by_this_task": 0,
+  "memory_bytes_released_by_this_task": 0
+}

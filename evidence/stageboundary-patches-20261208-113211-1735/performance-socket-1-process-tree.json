@@ -1,0 +1,36 @@
+[
+  {
+    "server_pid": 1946,
+    "kernel_children": [
+      1947,
+      1948,
+      1949,
+      1950
+    ],
+    "api_workers": [
+      1947,
+      1948,
+      1949,
+      1950
+    ],
+    "kernel_states": {
+      "1947": {
+        "state": "S",
+        "parent": 1946
+      },
+      "1948": {
+        "state": "S",
+        "parent": 1946
+      },
+      "1949": {
+        "state": "S",
+        "parent": 1946
+      },
+      "1950": {
+        "state": "S",
+        "parent": 1946
+      }
+    },
+    "settle_timeout_seconds": 5
+  }
+]

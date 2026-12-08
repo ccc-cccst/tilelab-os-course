@@ -1,0 +1,9 @@
+VERIFY resilience-socket/job1: Max Pixel Diff = 0; SHA-256 Match fd99c2f65b579f6f862c4b3453b0dbaca04192b0265304021e1bf451c6d5d609
+VERIFY resilience-socket/job3: Max Pixel Diff = 0; SHA-256 Match c0f0319b3c8f0cd3d47d67bfdbc95f5cecbb4339d805f169e6397daad1e639a9
+VERIFY resilience-socket/job2: Max Pixel Diff = 0; SHA-256 Match 531318eed2bd1aaf1b82e3b6ac1660df8485af03de520eeda179fbb656edc88e
+PASS Stage 3 socket: SIGSTOP + SIGKILL; independent pixel/SHA-256 verification, exactly-once contribution, fsck
+VERIFY resilience-shm/job2: Max Pixel Diff = 0; SHA-256 Match fd99c2f65b579f6f862c4b3453b0dbaca04192b0265304021e1bf451c6d5d609
+VERIFY resilience-shm/job3: Max Pixel Diff = 0; SHA-256 Match c0f0319b3c8f0cd3d47d67bfdbc95f5cecbb4339d805f169e6397daad1e639a9
+VERIFY resilience-shm/job1: Max Pixel Diff = 0; SHA-256 Match 531318eed2bd1aaf1b82e3b6ac1660df8485af03de520eeda179fbb656edc88e
+PASS Stage 3 shm: SIGSTOP + SIGKILL; independent pixel/SHA-256 verification, exactly-once contribution, fsck
+CLEANUP /tmp/oslab-stage3-6k6t15bs: 268435456 logical bytes; 7757824 allocated bytes (tmpfs)

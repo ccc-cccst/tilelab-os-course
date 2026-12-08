@@ -1,0 +1,2276 @@
+{
+  "user": "admin",
+  "admin": true,
+  "now": 9050,
+  "policy": "aging",
+  "delay": 0,
+  "ipc": "socket",
+  "timeout": 5000,
+  "jobs": [
+    {
+      "id": 1,
+      "owner": "alice",
+      "operation": "blur",
+      "priority": "normal",
+      "width": 769,
+      "height": 513,
+      "submitted": 8630,
+      "completed": 8984,
+      "status": "COMPLETED",
+      "error": "",
+      "done": 35,
+      "total": 35,
+      "tiles": [
+        {
+          "id": 0,
+          "x": 0,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 555,
+              "start": 8641,
+              "end": 8654,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "x": 128,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 556,
+              "start": 8644,
+              "end": 8659,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "x": 256,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 557,
+              "start": 8646,
+              "end": 8665,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "x": 384,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 558,
+              "start": 8648,
+              "end": 8669,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "x": 512,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 555,
+              "start": 8671,
+              "end": 8697,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "x": 640,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 556,
+              "start": 8674,
+              "end": 8701,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "x": 768,
+          "y": 0,
+          "w": 1,
+          "h": 128,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 557,
+              "start": 8676,
+              "end": 8682,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "x": 0,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 558,
+              "start": 8678,
+              "end": 8705,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "x": 128,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 557,
+              "start": 8693,
+              "end": 8716,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "x": 256,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 555,
+              "start": 8707,
+              "end": 8723,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "x": 384,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 556,
+              "start": 8709,
+              "end": 8728,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "x": 512,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 558,
+              "start": 8711,
+              "end": 8732,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "x": 640,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 557,
+              "start": 8718,
+              "end": 8743,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "x": 768,
+          "y": 128,
+          "w": 1,
+          "h": 128,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 555,
+              "start": 8734,
+              "end": 8749,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "x": 0,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 556,
+              "start": 8736,
+              "end": 8753,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 15,
+          "x": 128,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 558,
+              "start": 8738,
+              "end": 8757,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 16,
+          "x": 256,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 557,
+              "start": 8745,
+              "end": 8776,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 17,
+          "x": 384,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 556,
+              "start": 8856,
+              "end": 8875,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 18,
+          "x": 512,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 558,
+              "start": 8858,
+              "end": 8879,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 19,
+          "x": 640,
+          "y": 256,
+          "w": 128,
+          "h": 128,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 557,
+              "start": 8863,
+              "end": 8889,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 20,
+          "x": 768,
+          "y": 256,
+          "w": 1,
+          "h": 128,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 555,
+              "start": 8881,
+              "end": 8895,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 21,
+          "x": 0,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 556,
+              "start": 8883,
+              "end": 8899,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 22,
+          "x": 128,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 558,
+              "start": 8885,
+              "end": 8903,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 23,
+          "x": 256,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 557,
+              "start": 8891,
+              "end": 8914,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 24,
+          "x": 384,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 555,
+              "start": 8905,
+              "end": 8919,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 25,
+          "x": 512,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 556,
+              "start": 8907,
+              "end": 8924,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 26,
+          "x": 640,
+          "y": 384,
+          "w": 128,
+          "h": 128,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 558,
+              "start": 8909,
+              "end": 8928,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 27,
+          "x": 768,
+          "y": 384,
+          "w": 1,
+          "h": 128,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 557,
+              "start": 8915,
+              "end": 8937,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 28,
+          "x": 0,
+          "y": 512,
+          "w": 128,
+          "h": 1,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 555,
+              "start": 8930,
+              "end": 8942,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 29,
+          "x": 128,
+          "y": 512,
+          "w": 128,
+          "h": 1,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 556,
+              "start": 8931,
+              "end": 8946,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 30,
+          "x": 256,
+          "y": 512,
+          "w": 128,
+          "h": 1,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 558,
+              "start": 8933,
+              "end": 8949,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 31,
+          "x": 384,
+          "y": 512,
+          "w": 128,
+          "h": 1,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 557,
+              "start": 8938,
+              "end": 8958,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 32,
+          "x": 512,
+          "y": 512,
+          "w": 128,
+          "h": 1,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 555,
+              "start": 8951,
+              "end": 8964,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 33,
+          "x": 640,
+          "y": 512,
+          "w": 128,
+          "h": 1,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 556,
+              "start": 8953,
+              "end": 8967,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 34,
+          "x": 768,
+          "y": 512,
+          "w": 1,
+          "h": 1,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 558,
+              "start": 8954,
+              "end": 8971,
+              "outcome": "COMMITTED"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "owner": "alice",
+      "operation": "gray",
+      "priority": "normal",
+      "width": 257,
+      "height": 259,
+      "submitted": 8684,
+      "completed": 9038,
+      "status": "COMPLETED",
+      "error": "",
+      "done": 9,
+      "total": 9,
+      "tiles": [
+        {
+          "id": 0,
+          "x": 0,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 557,
+              "start": 8960,
+              "end": 8994,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "x": 128,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 555,
+              "start": 8986,
+              "end": 9000,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "x": 256,
+          "y": 0,
+          "w": 1,
+          "h": 128,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 556,
+              "start": 8988,
+              "end": 9004,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "x": 0,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 558,
+              "start": 8990,
+              "end": 9008,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "x": 128,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 557,
+              "start": 8996,
+              "end": 9018,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "x": 256,
+          "y": 128,
+          "w": 1,
+          "h": 128,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 555,
+              "start": 9010,
+              "end": 9023,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "x": 0,
+          "y": 256,
+          "w": 128,
+          "h": 3,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 556,
+              "start": 9012,
+              "end": 9027,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "x": 128,
+          "y": 256,
+          "w": 128,
+          "h": 3,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 558,
+              "start": 9013,
+              "end": 9030,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "x": 256,
+          "y": 256,
+          "w": 1,
+          "h": 3,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 557,
+              "start": 9019,
+              "end": 9034,
+              "outcome": "COMMITTED"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "owner": "bob",
+      "operation": "blur",
+      "priority": "high",
+      "width": 257,
+      "height": 259,
+      "submitted": 8759,
+      "completed": 8843,
+      "status": "COMPLETED",
+      "error": "",
+      "done": 9,
+      "total": 9,
+      "tiles": [
+        {
+          "id": 0,
+          "x": 0,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 555,
+              "start": 8768,
+              "end": 8783,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "x": 128,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 556,
+              "start": 8770,
+              "end": 8787,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "x": 256,
+          "y": 0,
+          "w": 1,
+          "h": 128,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 558,
+              "start": 8772,
+              "end": 8791,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "x": 0,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 557,
+              "start": 8778,
+              "end": 8801,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "x": 128,
+          "y": 128,
+          "w": 128,
+          "h": 128,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 555,
+              "start": 8793,
+              "end": 8807,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "x": 256,
+          "y": 128,
+          "w": 1,
+          "h": 128,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 556,
+              "start": 8795,
+              "end": 8811,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "x": 0,
+          "y": 256,
+          "w": 128,
+          "h": 3,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 558,
+              "start": 8797,
+              "end": 8814,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "x": 128,
+          "y": 256,
+          "w": 128,
+          "h": 3,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 557,
+              "start": 8803,
+              "end": 8832,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "x": 256,
+          "y": 256,
+          "w": 1,
+          "h": 3,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 555,
+              "start": 8825,
+              "end": 8838,
+              "outcome": "COMMITTED"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "owner": "bob",
+      "operation": "invert",
+      "priority": "high",
+      "width": 129,
+      "height": 131,
+      "submitted": 8816,
+      "completed": 8871,
+      "status": "COMPLETED",
+      "error": "",
+      "done": 4,
+      "total": 4,
+      "tiles": [
+        {
+          "id": 0,
+          "x": 0,
+          "y": 0,
+          "w": 128,
+          "h": 128,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 556,
+              "start": 8826,
+              "end": 8847,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "x": 128,
+          "y": 0,
+          "w": 1,
+          "h": 128,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 558,
+              "start": 8829,
+              "end": 8851,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "x": 0,
+          "y": 128,
+          "w": 128,
+          "h": 3,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 557,
+              "start": 8834,
+              "end": 8862,
+              "outcome": "COMMITTED"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "x": 128,
+          "y": 128,
+          "w": 1,
+          "h": 3,
+          "state": "COMPLETED",
+          "retries": 0,
+          "attempts": [
+            {
+              "id": 1,
+              "pid": 555,
+              "start": 8854,
+              "end": 8867,
+              "outcome": "COMMITTED"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "workers": [
+    {
+      "pid": 555,
+      "state": "IDLE",
+      "job": 0,
+      "tile": 0,
+      "attempt": 0
+    },
+    {
+      "pid": 556,
+      "state": "IDLE",
+      "job": 0,
+      "tile": 0,
+      "attempt": 0
+    },
+    {
+      "pid": 557,
+      "state": "IDLE",
+      "job": 0,
+      "tile": 0,
+      "attempt": 0
+    },
+    {
+      "pid": 558,
+      "state": "IDLE",
+      "job": 0,
+      "tile": 0,
+      "attempt": 0
+    }
+  ],
+  "queue": [],
+  "events": [
+    {
+      "sequence": 1,
+      "time": 8485,
+      "job": 0,
+      "tile": 0,
+      "attempt": 0,
+      "pid": 555,
+      "action": "WORKER_STARTED"
+    },
+    {
+      "sequence": 2,
+      "time": 8485,
+      "job": 0,
+      "tile": 0,
+      "attempt": 0,
+      "pid": 556,
+      "action": "WORKER_STARTED"
+    },
+    {
+      "sequence": 3,
+      "time": 8485,
+      "job": 0,
+      "tile": 0,
+      "attempt": 0,
+      "pid": 557,
+      "action": "WORKER_STARTED"
+    },
+    {
+      "sequence": 4,
+      "time": 8486,
+      "job": 0,
+      "tile": 0,
+      "attempt": 0,
+      "pid": 558,
+      "action": "WORKER_STARTED"
+    },
+    {
+      "sequence": 5,
+      "time": 8641,
+      "job": 1,
+      "tile": 0,
+      "attempt": 0,
+      "pid": 0,
+      "action": "JOB_SUBMITTED"
+    },
+    {
+      "sequence": 6,
+      "time": 8643,
+      "job": 1,
+      "tile": 0,
+      "attempt": 1,
+      "pid": 555,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 7,
+      "time": 8645,
+      "job": 1,
+      "tile": 1,
+      "attempt": 1,
+      "pid": 556,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 8,
+      "time": 8648,
+      "job": 1,
+      "tile": 2,
+      "attempt": 1,
+      "pid": 557,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 9,
+      "time": 8650,
+      "job": 1,
+      "tile": 3,
+      "attempt": 1,
+      "pid": 558,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 10,
+      "time": 8654,
+      "job": 1,
+      "tile": 0,
+      "attempt": 1,
+      "pid": 555,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 11,
+      "time": 8659,
+      "job": 1,
+      "tile": 1,
+      "attempt": 1,
+      "pid": 556,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 12,
+      "time": 8665,
+      "job": 1,
+      "tile": 2,
+      "attempt": 1,
+      "pid": 557,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 13,
+      "time": 8669,
+      "job": 1,
+      "tile": 3,
+      "attempt": 1,
+      "pid": 558,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 14,
+      "time": 8673,
+      "job": 1,
+      "tile": 4,
+      "attempt": 1,
+      "pid": 555,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 15,
+      "time": 8675,
+      "job": 1,
+      "tile": 5,
+      "attempt": 1,
+      "pid": 556,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 16,
+      "time": 8677,
+      "job": 1,
+      "tile": 6,
+      "attempt": 1,
+      "pid": 557,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 17,
+      "time": 8679,
+      "job": 1,
+      "tile": 7,
+      "attempt": 1,
+      "pid": 558,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 18,
+      "time": 8682,
+      "job": 1,
+      "tile": 6,
+      "attempt": 1,
+      "pid": 557,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 19,
+      "time": 8693,
+      "job": 2,
+      "tile": 0,
+      "attempt": 0,
+      "pid": 0,
+      "action": "JOB_SUBMITTED"
+    },
+    {
+      "sequence": 20,
+      "time": 8694,
+      "job": 1,
+      "tile": 8,
+      "attempt": 1,
+      "pid": 557,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 21,
+      "time": 8697,
+      "job": 1,
+      "tile": 4,
+      "attempt": 1,
+      "pid": 555,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 22,
+      "time": 8701,
+      "job": 1,
+      "tile": 5,
+      "attempt": 1,
+      "pid": 556,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 23,
+      "time": 8705,
+      "job": 1,
+      "tile": 7,
+      "attempt": 1,
+      "pid": 558,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 24,
+      "time": 8709,
+      "job": 1,
+      "tile": 9,
+      "attempt": 1,
+      "pid": 555,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 25,
+      "time": 8711,
+      "job": 1,
+      "tile": 10,
+      "attempt": 1,
+      "pid": 556,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 26,
+      "time": 8713,
+      "job": 1,
+      "tile": 11,
+      "attempt": 1,
+      "pid": 558,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 27,
+      "time": 8716,
+      "job": 1,
+      "tile": 8,
+      "attempt": 1,
+      "pid": 557,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 28,
+      "time": 8720,
+      "job": 1,
+      "tile": 12,
+      "attempt": 1,
+      "pid": 557,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 29,
+      "time": 8723,
+      "job": 1,
+      "tile": 9,
+      "attempt": 1,
+      "pid": 555,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 30,
+      "time": 8728,
+      "job": 1,
+      "tile": 10,
+      "attempt": 1,
+      "pid": 556,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 31,
+      "time": 8732,
+      "job": 1,
+      "tile": 11,
+      "attempt": 1,
+      "pid": 558,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 32,
+      "time": 8736,
+      "job": 1,
+      "tile": 13,
+      "attempt": 1,
+      "pid": 555,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 33,
+      "time": 8738,
+      "job": 1,
+      "tile": 14,
+      "attempt": 1,
+      "pid": 556,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 34,
+      "time": 8740,
+      "job": 1,
+      "tile": 15,
+      "attempt": 1,
+      "pid": 558,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 35,
+      "time": 8743,
+      "job": 1,
+      "tile": 12,
+      "attempt": 1,
+      "pid": 557,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 36,
+      "time": 8746,
+      "job": 1,
+      "tile": 16,
+      "attempt": 1,
+      "pid": 557,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 37,
+      "time": 8749,
+      "job": 1,
+      "tile": 13,
+      "attempt": 1,
+      "pid": 555,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 38,
+      "time": 8753,
+      "job": 1,
+      "tile": 14,
+      "attempt": 1,
+      "pid": 556,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 39,
+      "time": 8757,
+      "job": 1,
+      "tile": 15,
+      "attempt": 1,
+      "pid": 558,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 40,
+      "time": 8768,
+      "job": 3,
+      "tile": 0,
+      "attempt": 0,
+      "pid": 0,
+      "action": "JOB_SUBMITTED"
+    },
+    {
+      "sequence": 41,
+      "time": 8769,
+      "job": 3,
+      "tile": 0,
+      "attempt": 1,
+      "pid": 555,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 42,
+      "time": 8771,
+      "job": 3,
+      "tile": 1,
+      "attempt": 1,
+      "pid": 556,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 43,
+      "time": 8773,
+      "job": 3,
+      "tile": 2,
+      "attempt": 1,
+      "pid": 558,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 44,
+      "time": 8776,
+      "job": 1,
+      "tile": 16,
+      "attempt": 1,
+      "pid": 557,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 45,
+      "time": 8780,
+      "job": 3,
+      "tile": 3,
+      "attempt": 1,
+      "pid": 557,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 46,
+      "time": 8783,
+      "job": 3,
+      "tile": 0,
+      "attempt": 1,
+      "pid": 555,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 47,
+      "time": 8787,
+      "job": 3,
+      "tile": 1,
+      "attempt": 1,
+      "pid": 556,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 48,
+      "time": 8791,
+      "job": 3,
+      "tile": 2,
+      "attempt": 1,
+      "pid": 558,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 49,
+      "time": 8795,
+      "job": 3,
+      "tile": 4,
+      "attempt": 1,
+      "pid": 555,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 50,
+      "time": 8797,
+      "job": 3,
+      "tile": 5,
+      "attempt": 1,
+      "pid": 556,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 51,
+      "time": 8798,
+      "job": 3,
+      "tile": 6,
+      "attempt": 1,
+      "pid": 558,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 52,
+      "time": 8801,
+      "job": 3,
+      "tile": 3,
+      "attempt": 1,
+      "pid": 557,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 53,
+      "time": 8805,
+      "job": 3,
+      "tile": 7,
+      "attempt": 1,
+      "pid": 557,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 54,
+      "time": 8807,
+      "job": 3,
+      "tile": 4,
+      "attempt": 1,
+      "pid": 555,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 55,
+      "time": 8811,
+      "job": 3,
+      "tile": 5,
+      "attempt": 1,
+      "pid": 556,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 56,
+      "time": 8814,
+      "job": 3,
+      "tile": 6,
+      "attempt": 1,
+      "pid": 558,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 57,
+      "time": 8825,
+      "job": 4,
+      "tile": 0,
+      "attempt": 0,
+      "pid": 0,
+      "action": "JOB_SUBMITTED"
+    },
+    {
+      "sequence": 58,
+      "time": 8826,
+      "job": 3,
+      "tile": 8,
+      "attempt": 1,
+      "pid": 555,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 59,
+      "time": 8828,
+      "job": 4,
+      "tile": 0,
+      "attempt": 1,
+      "pid": 556,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 60,
+      "time": 8830,
+      "job": 4,
+      "tile": 1,
+      "attempt": 1,
+      "pid": 558,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 61,
+      "time": 8832,
+      "job": 3,
+      "tile": 7,
+      "attempt": 1,
+      "pid": 557,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 62,
+      "time": 8836,
+      "job": 4,
+      "tile": 2,
+      "attempt": 1,
+      "pid": 557,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 63,
+      "time": 8838,
+      "job": 3,
+      "tile": 8,
+      "attempt": 1,
+      "pid": 555,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 64,
+      "time": 8845,
+      "job": 3,
+      "tile": 0,
+      "attempt": 0,
+      "pid": 0,
+      "action": "JOB_COMPLETED"
+    },
+    {
+      "sequence": 65,
+      "time": 8847,
+      "job": 4,
+      "tile": 0,
+      "attempt": 1,
+      "pid": 556,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 66,
+      "time": 8851,
+      "job": 4,
+      "tile": 1,
+      "attempt": 1,
+      "pid": 558,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 67,
+      "time": 8856,
+      "job": 4,
+      "tile": 3,
+      "attempt": 1,
+      "pid": 555,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 68,
+      "time": 8858,
+      "job": 1,
+      "tile": 17,
+      "attempt": 1,
+      "pid": 556,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 69,
+      "time": 8860,
+      "job": 1,
+      "tile": 18,
+      "attempt": 1,
+      "pid": 558,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 70,
+      "time": 8862,
+      "job": 4,
+      "tile": 2,
+      "attempt": 1,
+      "pid": 557,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 71,
+      "time": 8865,
+      "job": 1,
+      "tile": 19,
+      "attempt": 1,
+      "pid": 557,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 72,
+      "time": 8867,
+      "job": 4,
+      "tile": 3,
+      "attempt": 1,
+      "pid": 555,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 73,
+      "time": 8873,
+      "job": 4,
+      "tile": 0,
+      "attempt": 0,
+      "pid": 0,
+      "action": "JOB_COMPLETED"
+    },
+    {
+      "sequence": 74,
+      "time": 8875,
+      "job": 1,
+      "tile": 17,
+      "attempt": 1,
+      "pid": 556,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 75,
+      "time": 8879,
+      "job": 1,
+      "tile": 18,
+      "attempt": 1,
+      "pid": 558,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 76,
+      "time": 8882,
+      "job": 1,
+      "tile": 20,
+      "attempt": 1,
+      "pid": 555,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 77,
+      "time": 8884,
+      "job": 1,
+      "tile": 21,
+      "attempt": 1,
+      "pid": 556,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 78,
+      "time": 8886,
+      "job": 1,
+      "tile": 22,
+      "attempt": 1,
+      "pid": 558,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 79,
+      "time": 8889,
+      "job": 1,
+      "tile": 19,
+      "attempt": 1,
+      "pid": 557,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 80,
+      "time": 8893,
+      "job": 1,
+      "tile": 23,
+      "attempt": 1,
+      "pid": 557,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 81,
+      "time": 8895,
+      "job": 1,
+      "tile": 20,
+      "attempt": 1,
+      "pid": 555,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 82,
+      "time": 8899,
+      "job": 1,
+      "tile": 21,
+      "attempt": 1,
+      "pid": 556,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 83,
+      "time": 8903,
+      "job": 1,
+      "tile": 22,
+      "attempt": 1,
+      "pid": 558,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 84,
+      "time": 8907,
+      "job": 1,
+      "tile": 24,
+      "attempt": 1,
+      "pid": 555,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 85,
+      "time": 8909,
+      "job": 1,
+      "tile": 25,
+      "attempt": 1,
+      "pid": 556,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 86,
+      "time": 8911,
+      "job": 1,
+      "tile": 26,
+      "attempt": 1,
+      "pid": 558,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 87,
+      "time": 8914,
+      "job": 1,
+      "tile": 23,
+      "attempt": 1,
+      "pid": 557,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 88,
+      "time": 8917,
+      "job": 1,
+      "tile": 27,
+      "attempt": 1,
+      "pid": 557,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 89,
+      "time": 8919,
+      "job": 1,
+      "tile": 24,
+      "attempt": 1,
+      "pid": 555,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 90,
+      "time": 8924,
+      "job": 1,
+      "tile": 25,
+      "attempt": 1,
+      "pid": 556,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 91,
+      "time": 8928,
+      "job": 1,
+      "tile": 26,
+      "attempt": 1,
+      "pid": 558,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 92,
+      "time": 8931,
+      "job": 1,
+      "tile": 28,
+      "attempt": 1,
+      "pid": 555,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 93,
+      "time": 8933,
+      "job": 1,
+      "tile": 29,
+      "attempt": 1,
+      "pid": 556,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 94,
+      "time": 8935,
+      "job": 1,
+      "tile": 30,
+      "attempt": 1,
+      "pid": 558,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 95,
+      "time": 8937,
+      "job": 1,
+      "tile": 27,
+      "attempt": 1,
+      "pid": 557,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 96,
+      "time": 8940,
+      "job": 1,
+      "tile": 31,
+      "attempt": 1,
+      "pid": 557,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 97,
+      "time": 8942,
+      "job": 1,
+      "tile": 28,
+      "attempt": 1,
+      "pid": 555,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 98,
+      "time": 8946,
+      "job": 1,
+      "tile": 29,
+      "attempt": 1,
+      "pid": 556,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 99,
+      "time": 8949,
+      "job": 1,
+      "tile": 30,
+      "attempt": 1,
+      "pid": 558,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 100,
+      "time": 8953,
+      "job": 1,
+      "tile": 32,
+      "attempt": 1,
+      "pid": 555,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 101,
+      "time": 8954,
+      "job": 1,
+      "tile": 33,
+      "attempt": 1,
+      "pid": 556,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 102,
+      "time": 8956,
+      "job": 1,
+      "tile": 34,
+      "attempt": 1,
+      "pid": 558,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 103,
+      "time": 8958,
+      "job": 1,
+      "tile": 31,
+      "attempt": 1,
+      "pid": 557,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 104,
+      "time": 8962,
+      "job": 2,
+      "tile": 0,
+      "attempt": 1,
+      "pid": 557,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 105,
+      "time": 8964,
+      "job": 1,
+      "tile": 32,
+      "attempt": 1,
+      "pid": 555,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 106,
+      "time": 8967,
+      "job": 1,
+      "tile": 33,
+      "attempt": 1,
+      "pid": 556,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 107,
+      "time": 8971,
+      "job": 1,
+      "tile": 34,
+      "attempt": 1,
+      "pid": 558,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 108,
+      "time": 8986,
+      "job": 1,
+      "tile": 0,
+      "attempt": 0,
+      "pid": 0,
+      "action": "JOB_COMPLETED"
+    },
+    {
+      "sequence": 109,
+      "time": 8988,
+      "job": 2,
+      "tile": 1,
+      "attempt": 1,
+      "pid": 555,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 110,
+      "time": 8990,
+      "job": 2,
+      "tile": 2,
+      "attempt": 1,
+      "pid": 556,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 111,
+      "time": 8991,
+      "job": 2,
+      "tile": 3,
+      "attempt": 1,
+      "pid": 558,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 112,
+      "time": 8994,
+      "job": 2,
+      "tile": 0,
+      "attempt": 1,
+      "pid": 557,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 113,
+      "time": 8998,
+      "job": 2,
+      "tile": 4,
+      "attempt": 1,
+      "pid": 557,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 114,
+      "time": 9000,
+      "job": 2,
+      "tile": 1,
+      "attempt": 1,
+      "pid": 555,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 115,
+      "time": 9004,
+      "job": 2,
+      "tile": 2,
+      "attempt": 1,
+      "pid": 556,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 116,
+      "time": 9008,
+      "job": 2,
+      "tile": 3,
+      "attempt": 1,
+      "pid": 558,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 117,
+      "time": 9012,
+      "job": 2,
+      "tile": 5,
+      "attempt": 1,
+      "pid": 555,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 118,
+      "time": 9013,
+      "job": 2,
+      "tile": 6,
+      "attempt": 1,
+      "pid": 556,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 119,
+      "time": 9015,
+      "job": 2,
+      "tile": 7,
+      "attempt": 1,
+      "pid": 558,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 120,
+      "time": 9018,
+      "job": 2,
+      "tile": 4,
+      "attempt": 1,
+      "pid": 557,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 121,
+      "time": 9021,
+      "job": 2,
+      "tile": 8,
+      "attempt": 1,
+      "pid": 557,
+      "action": "DISPATCH"
+    },
+    {
+      "sequence": 122,
+      "time": 9023,
+      "job": 2,
+      "tile": 5,
+      "attempt": 1,
+      "pid": 555,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 123,
+      "time": 9027,
+      "job": 2,
+      "tile": 6,
+      "attempt": 1,
+      "pid": 556,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 124,
+      "time": 9030,
+      "job": 2,
+      "tile": 7,
+      "attempt": 1,
+      "pid": 558,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 125,
+      "time": 9034,
+      "job": 2,
+      "tile": 8,
+      "attempt": 1,
+      "pid": 557,
+      "action": "COMMITTED"
+    },
+    {
+      "sequence": 126,
+      "time": 9040,
+      "job": 2,
+      "tile": 0,
+      "attempt": 0,
+      "pid": 0,
+      "action": "JOB_COMPLETED"
+    }
+  ],
+  "fs": {
+    "total": 32768,
+    "free": 31258,
+    "inodes": 81,
+    "cache": 16,
+    "hits": 643,
+    "misses": 745
+  }
+}

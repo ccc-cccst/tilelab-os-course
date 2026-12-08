@@ -1,0 +1,12 @@
+{
+  "node": "CCC",
+  "time": "2026-12-08T11:47:06+0800",
+  "path": "/tmp/oslab-stagefs-bbduujvz",
+  "status": "verified absent",
+  "dependencies_remaining": [],
+  "disk_bytes_released": null,
+  "tmpfs_memory_bytes_released": null,
+  "reason": "registered directory was already absent at closure; release quantity was not observed",
+  "previous_record": null,
+  "retained": "original failure and replacement verification evidence"
+}

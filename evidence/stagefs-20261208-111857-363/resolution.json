@@ -1,0 +1,8 @@
+{
+  "verified_by": [
+    "evidence/stagefs-boundaries-20261208-111924-364"
+  ],
+  "recorded_at": "2026-12-08",
+  "reason": "Inline setup raised TypeError before launching a unit process. Replaced with tests/fs_gate.py; no filesystem validation was executed by this abandoned setup.",
+  "preserved_status": true
+}

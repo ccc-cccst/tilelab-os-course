@@ -1,0 +1,2 @@
+PASS real browser fixture completed; see output/playwright for interaction evidence
+CLEANUP /tmp/oslab-stage1-ui-gc1f3s0m: 134217728 logical bytes; 8204288 allocated bytes (tmpfs)

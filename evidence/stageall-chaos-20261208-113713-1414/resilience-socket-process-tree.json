@@ -1,0 +1,36 @@
+[
+  {
+    "server_pid": 1581,
+    "kernel_children": [
+      1582,
+      1583,
+      1584,
+      1585
+    ],
+    "api_workers": [
+      1582,
+      1583,
+      1584,
+      1585
+    ],
+    "kernel_states": {
+      "1584": {
+        "state": "S",
+        "parent": 1581
+      },
+      "1585": {
+        "state": "S",
+        "parent": 1581
+      },
+      "1582": {
+        "state": "S",
+        "parent": 1581
+      },
+      "1583": {
+        "state": "S",
+        "parent": 1581
+      }
+    },
+    "settle_timeout_seconds": 5
+  }
+]

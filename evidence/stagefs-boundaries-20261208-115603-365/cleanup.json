@@ -1,0 +1,17 @@
+{
+  "node": "CCC",
+  "time": "2026-12-08T12:00:42+0800",
+  "path": "/tmp/oslab-stagefs-boundaries-ci4wiaft",
+  "status": "verified absent",
+  "dependencies_remaining": [],
+  "disk_bytes_released": null,
+  "tmpfs_memory_bytes_released": null,
+  "reason": "registered directory was already absent at closure; release quantity was not observed",
+  "previous_record": {
+    "status": "retained for diagnosis",
+    "path": "/tmp/oslab-stagefs-boundaries-ci4wiaft",
+    "reason": "failed validation; no active server remains",
+    "trigger": "clean after fix is verified"
+  },
+  "retained": "original failure and replacement verification evidence"
+}
