@@ -26,9 +26,15 @@ def recover_cases(run):
     for mode in ('same_boot','foreign_boot','legacy'):
         s=Server(run,'timing-'+mode,delay=200).start()
         completed=s.job(127,125);old=s.wait({completed['id']});old_record=old['jobs'][0]
-        active=s.job(385,259,'blur');time.sleep(.24);before=s.state()
+        active=s.job(385,259,'blur');deadline=time.monotonic()+10;before=s.state()
+        while time.monotonic()<deadline:
+            before=s.state()
+            if any(j['id']==active['id'] and j['status']=='RUNNING' and j['done']>0 for j in before['jobs']):break
+            time.sleep(.01)
         check(any(j['id']==active['id'] and j['status']=='RUNNING' and j['done']>0 for j in before['jobs']),'checkpointed running fixture missing')
-        s.stop(crash=True)
+        # Group commit need not checkpoint other in-flight attempts. Persist them
+        # explicitly for the foreign/legacy clock-history fixture; same_boot still SIGKILLs.
+        s.stop(crash=mode=='same_boot')
         if mode!='same_boot':
             image_command(run,mode,s,completed);image_command(run,mode,s,active)
         s.start();after=s.wait({completed['id'],active['id']});stamp_contract(after)

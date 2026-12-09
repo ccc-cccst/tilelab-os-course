@@ -1,0 +1,58 @@
+[
+  {
+    "case": "control-volatile",
+    "pass": true,
+    "details": {
+      "cut": {
+        "policy": "drop",
+        "pending_sectors_before_cut": 8,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 8,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 39,
+          "WRITE": 3,
+          "FLUSH_DURABLE": 2,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": null
+      },
+      "after": {
+        "sha256": "c663cfac30430ae0063ef566967a3309489f9a0b6f74b6feefd93f163a593bc4",
+        "first_byte": 17,
+        "uniform": true
+      }
+    }
+  },
+  {
+    "case": "control-synced",
+    "pass": true,
+    "details": {
+      "cut": {
+        "policy": "drop",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 39,
+          "WRITE": 3,
+          "FLUSH_DURABLE": 3,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": null
+      },
+      "after": {
+        "sha256": "c1f4f9b7b95fd45ff6b7fbc2b094fddd0530f423ee84176527e15ce898aa40f0",
+        "first_byte": 34,
+        "uniform": true
+      }
+    }
+  }
+]

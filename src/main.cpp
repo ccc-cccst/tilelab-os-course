@@ -58,7 +58,8 @@ int main(int argc, char **argv) {
                 std::cout << "oslab [--disk PATH] [--disk-mb 2..128] [--workers 1..16] [--port "
                              "PORT] [--web DIR] [--cache BLOCKS] [--ipc socket|shm] [--policy "
                              "priority|fcfs|aging|fair] [--delay MS] [--timeout MS] "
-                             "[--aging-ms MS] [--speculative]\nCommands: serial, verify, fsck\n";
+                             "[--aging-ms MS] [--group-tiles 1..16] [--commit-wait-ms 0..20] "
+                             "[--speculative]\nCommands: serial, verify, fsck\n";
                 return 0;
             }
             if (key == "--speculative") {
@@ -90,10 +91,14 @@ int main(int argc, char **argv) {
                 c.timeout_ms = number(value, 600000);
             else if (key == "--aging-ms")
                 c.aging_ms = number(value, 600000);
+            else if (key == "--group-tiles")
+                c.group_tiles = number(value, 16);
+            else if (key == "--commit-wait-ms")
+                c.commit_wait_ms = number(value, 20);
             else
                 throw Error(EINVAL, "unknown option: " + key);
         }
-        if (!c.workers || !c.port || !c.aging_ms || c.timeout_ms < 100 ||
+        if (!c.workers || !c.port || !c.aging_ms || !c.group_tiles || c.timeout_ms < 100 ||
             c.timeout_ms <= c.delay_ms + 100 || (c.ipc != "socket" && c.ipc != "shm")) {
             throw Error(EINVAL, "invalid workers/port/timeout/ipc configuration");
         }

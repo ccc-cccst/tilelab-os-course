@@ -42,6 +42,9 @@ struct Backup {
     uint64_t size = 0;
     uint32_t crc = 0, header_crc = 0;
 };
+struct FormatIntent {
+    uint32_t magic = 0x4d4b4653, version = 1, total = 0, crc = 0;
+};
 void io_at(int fd, void *buf, size_t len, uint64_t offset, bool writing) {
     auto *p = static_cast<uint8_t *>(buf);
     while (len) {
@@ -92,7 +95,7 @@ std::string join(const std::vector<std::string> &c, size_t n) {
 }
 void sync_parent(const std::string &path) {
     auto n = path.find_last_of('/');
-    std::string dir = n == std::string::npos ? "." : path.substr(0, n);
+    std::string dir = n == std::string::npos ? "." : n == 0 ? "/" : path.substr(0, n);
     int fd = open(dir.c_str(), O_RDONLY | O_DIRECTORY | O_CLOEXEC);
     if (fd < 0)
         throw Error(errno, "open parent directory failed");
@@ -156,10 +159,32 @@ struct FileSystem::Impl {
             struct stat st{};
             if (fstat(fd, &st) < 0)
                 throw Error(errno, "stat disk failed");
-            if (st.st_size == 0) {
-                sb.total = mb * 256;
+            FormatIntent intent;
+            if (st.st_size >= BLOCK_SIZE) {
+                auto first = raw(0);
+                std::memcpy(&intent, first.data(), sizeof(intent));
+            }
+            bool formatting = intent.magic == 0x4d4b4653 && intent.version == 1 &&
+                              intent.total >= 512 && intent.total <= 32768 &&
+                              intent.crc == crc32(&intent, 12);
+            if (st.st_size == 0 || formatting) {
+                if (!formatting) {
+                    intent = FormatIntent{};
+                    intent.total = mb * 256;
+                    intent.crc = crc32(&intent, 12);
+                    Block marker{};
+                    std::memcpy(marker.data(), &intent, sizeof(intent));
+                    rawput(0, marker);
+                    durable(fd);
+                    sync_parent(path);
+                }
+                crash_at("format_intent");
+                sb.total = intent.total;
                 if (ftruncate(fd, off_t(sb.total) * BLOCK_SIZE) < 0)
                     throw Error(errno, "format disk failed");
+                rawput(JOURNAL_START, Block{});
+                durable(fd);
+                crash_at("format_sized");
                 for (uint32_t i = 0; i < DATA_START; ++i)
                     bitset(blocks, i, true);
                 nodes[0].type = 2;
@@ -888,6 +913,38 @@ void FileSystem::sync() {
     p->require_healthy();
     p->flush();
     durable(p->fd);
+}
+void FileSystem::remove_tree(const std::string &path) {
+    std::lock_guard<std::recursive_mutex> lock(p->mutex);
+    p->require_healthy();
+    auto c = components(path);
+    if (c.empty())
+        throw Error(EINVAL, "cannot remove root");
+    uint32_t parent = p->resolve(c, c.size() - 1);
+    auto entries = p->directory(parent);
+    auto entry = std::find_if(entries.begin(), entries.end(),
+                              [&](const Entry &e) { return c.back() == e.name; });
+    if (entry == entries.end())
+        throw Error(ENOENT, "file not found");
+    std::vector<uint32_t> pending{entry->inode}, ids;
+    while (!pending.empty()) {
+        uint32_t id = pending.back();
+        pending.pop_back();
+        ids.push_back(id);
+        if (p->nodes[id].type == 2)
+            for (const auto &child : p->directory(id))
+                pending.push_back(child.inode);
+    }
+    p->transaction([&] {
+        entries.erase(entry);
+        p->shrink_dir(parent, entries);
+        for (auto id : ids) {
+            p->release(p->nodes[id]);
+            p->write_inode(id, DiskInode{});
+            bitset(p->ibits, id, false);
+        }
+        p->dirty_metadata.insert(2);
+    });
 }
 void FileSystem::cache_capacity(size_t cap) {
     std::lock_guard<std::recursive_mutex> lock(p->mutex);

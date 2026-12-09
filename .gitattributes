@@ -1,0 +1,3 @@
+third_party/stb_image.h -text
+tests/fixtures/*.img -text
+tests/fixtures/*.jpg -text

@@ -65,3 +65,15 @@ benchmarks always set it to zero.
 4. English runbook/report/slides and reproducible evidence matching actual behavior.
    Course report and slides remain deferred at the user's request; this is not a
    completed course-submission gate.
+
+
+## 2026-12-09 additions
+
+Validated results are volatile until per-job group commit returns successfully.
+Workers remain busy while awaiting commit. Group size defaults to four, with a 2 ms
+merge window checked by the event loop; size one is the per-tile control. Terminal
+jobs can be atomically deleted by their owner/admin using `remove_tree`, including
+at zero free blocks. Active jobs and jobs with busy workers cannot be deleted.
+New format intents support restart after interrupted mkfs. Arbitrary corrupt images
+are rejected without automatic reformatting. PNG/JPEG are decoded natively through
+the pinned third-party header; outputs and internal pixel contracts remain RGB8/BMP.

@@ -8,13 +8,20 @@
 #include <unistd.h>
 namespace oslab {
 uint32_t crc32(const void *ptr, size_t n) {
+    static const std::array<uint32_t, 256> table = [] {
+        std::array<uint32_t, 256> values{};
+        for (uint32_t i = 0; i < values.size(); ++i) {
+            uint32_t c = i;
+            for (int k = 0; k < 8; ++k)
+                c = (c >> 1) ^ (0xedb88320u & uint32_t(-int(c & 1)));
+            values[i] = c;
+        }
+        return values;
+    }();
     const auto *p = static_cast<const uint8_t *>(ptr);
     uint32_t c = ~0u;
-    for (size_t i = 0; i < n; ++i) {
-        c ^= p[i];
-        for (int k = 0; k < 8; ++k)
-            c = (c >> 1) ^ (0xedb88320u & uint32_t(-int(c & 1)));
-    }
+    for (size_t i = 0; i < n; ++i)
+        c = table[(c ^ p[i]) & 255] ^ (c >> 8);
     return ~c;
 }
 uint64_t now_ms() {

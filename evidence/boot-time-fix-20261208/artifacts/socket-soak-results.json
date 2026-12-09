@@ -1,0 +1,45 @@
+{
+  "ipc": "socket",
+  "required_seconds": 3600,
+  "started": "2026-12-08T13:31:58.459970+08:00",
+  "pass": true,
+  "evidence": "/mnt/d/大三上/课程/操作系统os/操作系统实训/code/evidence/boot-time-fix-20261208/snapshot/evidence/stagesupplement-soak-socket-20261208-133158-544",
+  "workload": "four concurrent users/jobs, three operators, fixed independently computed fixtures, backup/restore every eight batches, alternating confirmed SIGKILL and watchdog/SIGSTOP about every sixty seconds",
+  "elapsed_seconds": 3600.334385101,
+  "same_server_pid": 572,
+  "server_restarts": 0,
+  "jobs_verified": 12272,
+  "rounds": 3068,
+  "backup_restores": 383,
+  "confirmed_faults": 59,
+  "initial_resources": {
+    "server_pid": 572,
+    "fd_count": 10,
+    "rss_kib": 5376,
+    "kernel_children": [
+      573,
+      574,
+      575,
+      576
+    ]
+  },
+  "final_resources": {
+    "server_pid": 572,
+    "fd_count": 10,
+    "rss_kib": 5288,
+    "kernel_children": [
+      574,
+      575,
+      576,
+      31920
+    ],
+    "elapsed_seconds": 3600.2979797469998,
+    "completed_jobs": 12272,
+    "rounds": 3068,
+    "restores": 383,
+    "faults": 59,
+    "free_blocks": 29932
+  },
+  "rss_peak_kib": 9028,
+  "finished": "2026-12-08T14:47:33.922512+08:00"
+}

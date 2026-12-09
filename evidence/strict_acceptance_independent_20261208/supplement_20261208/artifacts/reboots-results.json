@@ -1,0 +1,384 @@
+[
+  {
+    "case": "reboot-socket-graceful",
+    "pass": true,
+    "details": {
+      "before_boot": {
+        "boot_id": "28270a10-b9d9-4a16-856b-1ead83383d50",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 13.62,
+        "binary_sha256": "e3b22243e55abca599333b7af96bfe789a0fa1331c8d59a47d8cf1f3e787a8cb"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "05083642-c57b-4ad0-b530-a938c061c31b",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 2.36,
+        "binary_sha256": "e3b22243e55abca599333b7af96bfe789a0fa1331c8d59a47d8cf1f3e787a8cb"
+      },
+      "data_recovered": true,
+      "fsck": {
+        "ok": true,
+        "missing": 0,
+        "duplicate": 0,
+        "orphan": 0,
+        "bad_links": 0
+      },
+      "attempt_epoch_not_reused": true,
+      "negative_cross_boot_intervals": [
+        {
+          "job": 2,
+          "submitted": 13524,
+          "completed": 3425,
+          "negative_attempt_intervals": [
+            {
+              "id": 65537,
+              "pid": 466,
+              "start": 13540,
+              "end": 2564,
+              "outcome": "SERVER_RESTART"
+            },
+            {
+              "id": 65537,
+              "pid": 467,
+              "start": 13541,
+              "end": 2565,
+              "outcome": "SERVER_RESTART"
+            },
+            {
+              "id": 65537,
+              "pid": 468,
+              "start": 13541,
+              "end": 2565,
+              "outcome": "SERVER_RESTART"
+            },
+            {
+              "id": 65537,
+              "pid": 469,
+              "start": 13541,
+              "end": 2565,
+              "outcome": "SERVER_RESTART"
+            }
+          ]
+        }
+      ],
+      "cut": {
+        "policy": "drop",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 117,
+          "FLUSH_DURABLE": 93,
+          "DISCONNECT": 1,
+          "POWER_CUT": 1
+        }
+      }
+    }
+  },
+  {
+    "case": "reboot-socket-graceful/timing",
+    "pass": false,
+    "details": {
+      "negative_cross_boot_intervals": [
+        {
+          "job": 2,
+          "submitted": 13524,
+          "completed": 3425,
+          "negative_attempt_intervals": [
+            {
+              "id": 65537,
+              "pid": 466,
+              "start": 13540,
+              "end": 2564,
+              "outcome": "SERVER_RESTART"
+            },
+            {
+              "id": 65537,
+              "pid": 467,
+              "start": 13541,
+              "end": 2565,
+              "outcome": "SERVER_RESTART"
+            },
+            {
+              "id": 65537,
+              "pid": 468,
+              "start": 13541,
+              "end": 2565,
+              "outcome": "SERVER_RESTART"
+            },
+            {
+              "id": 65537,
+              "pid": 469,
+              "start": 13541,
+              "end": 2565,
+              "outcome": "SERVER_RESTART"
+            }
+          ]
+        }
+      ],
+      "contract_note": "persistent CLOCK_MONOTONIC values lack a boot ID and cannot be subtracted across Linux boots"
+    }
+  },
+  {
+    "case": "reboot-socket-powercut",
+    "pass": true,
+    "details": {
+      "before_boot": {
+        "boot_id": "41ff22f2-70c1-4154-a962-a0af243d29a1",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 13.49,
+        "binary_sha256": "e3b22243e55abca599333b7af96bfe789a0fa1331c8d59a47d8cf1f3e787a8cb"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "13de4fd0-c9df-4550-9a19-7779fdead09f",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 4.74,
+        "binary_sha256": "e3b22243e55abca599333b7af96bfe789a0fa1331c8d59a47d8cf1f3e787a8cb"
+      },
+      "data_recovered": true,
+      "fsck": {
+        "ok": true,
+        "missing": 0,
+        "duplicate": 0,
+        "orphan": 0,
+        "bad_links": 0
+      },
+      "attempt_epoch_not_reused": true,
+      "negative_cross_boot_intervals": [
+        {
+          "job": 2,
+          "submitted": 13346,
+          "completed": 5662,
+          "negative_attempt_intervals": []
+        }
+      ],
+      "cut": {
+        "policy": "subset",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 105,
+          "FLUSH_DURABLE": 81,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": null
+      }
+    }
+  },
+  {
+    "case": "reboot-socket-powercut/timing",
+    "pass": false,
+    "details": {
+      "negative_cross_boot_intervals": [
+        {
+          "job": 2,
+          "submitted": 13346,
+          "completed": 5662,
+          "negative_attempt_intervals": []
+        }
+      ],
+      "contract_note": "persistent CLOCK_MONOTONIC values lack a boot ID and cannot be subtracted across Linux boots"
+    }
+  },
+  {
+    "case": "reboot-shm-graceful",
+    "pass": true,
+    "details": {
+      "before_boot": {
+        "boot_id": "2ddd0049-6379-4eac-a7f4-870be53a9bc5",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 13.42,
+        "binary_sha256": "e3b22243e55abca599333b7af96bfe789a0fa1331c8d59a47d8cf1f3e787a8cb"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "4a31de72-8f20-4400-a086-1e1f7ef6d798",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 0.74,
+        "binary_sha256": "e3b22243e55abca599333b7af96bfe789a0fa1331c8d59a47d8cf1f3e787a8cb"
+      },
+      "data_recovered": true,
+      "fsck": {
+        "ok": true,
+        "missing": 0,
+        "duplicate": 0,
+        "orphan": 0,
+        "bad_links": 0
+      },
+      "attempt_epoch_not_reused": true,
+      "negative_cross_boot_intervals": [
+        {
+          "job": 2,
+          "submitted": 13313,
+          "completed": 1191,
+          "negative_attempt_intervals": [
+            {
+              "id": 65537,
+              "pid": 466,
+              "start": 13347,
+              "end": 777,
+              "outcome": "SERVER_RESTART"
+            },
+            {
+              "id": 65537,
+              "pid": 467,
+              "start": 13347,
+              "end": 777,
+              "outcome": "SERVER_RESTART"
+            },
+            {
+              "id": 65537,
+              "pid": 468,
+              "start": 13348,
+              "end": 777,
+              "outcome": "SERVER_RESTART"
+            },
+            {
+              "id": 65537,
+              "pid": 469,
+              "start": 13348,
+              "end": 777,
+              "outcome": "SERVER_RESTART"
+            }
+          ]
+        }
+      ],
+      "cut": {
+        "policy": "drop",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 117,
+          "FLUSH_DURABLE": 93,
+          "DISCONNECT": 1,
+          "POWER_CUT": 1
+        }
+      }
+    }
+  },
+  {
+    "case": "reboot-shm-graceful/timing",
+    "pass": false,
+    "details": {
+      "negative_cross_boot_intervals": [
+        {
+          "job": 2,
+          "submitted": 13313,
+          "completed": 1191,
+          "negative_attempt_intervals": [
+            {
+              "id": 65537,
+              "pid": 466,
+              "start": 13347,
+              "end": 777,
+              "outcome": "SERVER_RESTART"
+            },
+            {
+              "id": 65537,
+              "pid": 467,
+              "start": 13347,
+              "end": 777,
+              "outcome": "SERVER_RESTART"
+            },
+            {
+              "id": 65537,
+              "pid": 468,
+              "start": 13348,
+              "end": 777,
+              "outcome": "SERVER_RESTART"
+            },
+            {
+              "id": 65537,
+              "pid": 469,
+              "start": 13348,
+              "end": 777,
+              "outcome": "SERVER_RESTART"
+            }
+          ]
+        }
+      ],
+      "contract_note": "persistent CLOCK_MONOTONIC values lack a boot ID and cannot be subtracted across Linux boots"
+    }
+  },
+  {
+    "case": "reboot-shm-powercut",
+    "pass": true,
+    "details": {
+      "before_boot": {
+        "boot_id": "2d02a78a-36cd-48a7-8b6e-0102fe83c1d8",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 13.54,
+        "binary_sha256": "e3b22243e55abca599333b7af96bfe789a0fa1331c8d59a47d8cf1f3e787a8cb"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "aabb62f7-7c00-4a10-8f85-9af4ff63944f",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 2.0,
+        "binary_sha256": "e3b22243e55abca599333b7af96bfe789a0fa1331c8d59a47d8cf1f3e787a8cb"
+      },
+      "data_recovered": true,
+      "fsck": {
+        "ok": true,
+        "missing": 0,
+        "duplicate": 0,
+        "orphan": 0,
+        "bad_links": 0
+      },
+      "attempt_epoch_not_reused": true,
+      "negative_cross_boot_intervals": [
+        {
+          "job": 2,
+          "submitted": 13323,
+          "completed": 2500,
+          "negative_attempt_intervals": []
+        }
+      ],
+      "cut": {
+        "policy": "subset",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 105,
+          "FLUSH_DURABLE": 81,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": null
+      }
+    }
+  },
+  {
+    "case": "reboot-shm-powercut/timing",
+    "pass": false,
+    "details": {
+      "negative_cross_boot_intervals": [
+        {
+          "job": 2,
+          "submitted": 13323,
+          "completed": 2500,
+          "negative_attempt_intervals": []
+        }
+      ],
+      "contract_note": "persistent CLOCK_MONOTONIC values lack a boot ID and cannot be subtracted across Linux boots"
+    }
+  }
+]

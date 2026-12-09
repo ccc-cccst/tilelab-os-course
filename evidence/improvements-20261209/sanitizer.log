@@ -1,0 +1,19 @@
+g++ -Iinclude -D_GNU_SOURCE -std=c++17 -O2 -g -Wall -Wextra -Wpedantic -Werror -pthread -O1 -fsanitize=address,undefined -fno-omit-frame-pointer -fno-pie src/common.cpp src/fs/fs.cpp src/image/image.cpp src/image/codecs.cpp src/scheduler.cpp src/worker/worker.cpp src/server/server.cpp src/main.cpp -pthread -fsanitize=address,undefined -no-pie -o build/oslab-asan
+g++ -Iinclude -D_GNU_SOURCE -std=c++17 -O2 -g -Wall -Wextra -Wpedantic -Werror -pthread -O1 -fsanitize=address,undefined -fno-omit-frame-pointer -fno-pie src/common.cpp src/fs/fs.cpp src/image/image.cpp src/image/codecs.cpp src/scheduler.cpp tests/unit.cpp -pthread -fsanitize=address,undefined -no-pie -o build/unit-asan
+g++ -Iinclude -D_GNU_SOURCE -std=c++17 -O2 -g -Wall -Wextra -Wpedantic -Werror -pthread -O1 -fsanitize=address,undefined -fno-omit-frame-pointer -fno-pie src/common.cpp src/fs/fs.cpp tests/fs_audit.cpp -pthread -fsanitize=address,undefined -no-pie -o build/fs_audit-asan
+OSLAB_BIN=/mnt/d/大三上/课程/操作系统os/操作系统实训/code/build/oslab-asan OSLAB_FS_AUDIT=/mnt/d/大三上/课程/操作系统os/操作系统实训/code/build/fs_audit-asan python3 -B tests/strict_storage.py --probe-only
+EVIDENCE /mnt/d/大三上/课程/操作系统os/操作系统实训/code/evidence/stagestrict-storage-20261209-102906-536
+Traceback (most recent call last):
+  File "/mnt/d/大三上/课程/操作系统os/操作系统实训/code/tests/strict_storage.py", line 151, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/mnt/d/大三上/课程/操作系统os/操作系统实训/code/tests/strict_storage.py", line 142, in main
+    if not args.journal_only:probe(run)
+                             ~~~~~^^^^^
+  File "/mnt/d/大三上/课程/操作系统os/操作系统实训/code/tests/strict_storage.py", line 45, in probe
+    check(len(data['guards'])==12 and calls[-1][5]=='eio','public API/destructor continued disk writes after commit error')
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/d/大三上/课程/操作系统os/操作系统实训/code/tests/run.py", line 35, in check
+    raise AssertionError(message)
+AssertionError: public API/destructor continued disk writes after commit error
+make: *** [Makefile:65: sanitizer-test] Error 1

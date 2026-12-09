@@ -1,0 +1,44 @@
+{
+  "captured": "2026-12-08T13:11:51.414010+08:00",
+  "changed_files": [
+    {
+      "file": "include\\fs.h",
+      "frozen_sha256": "5494f9245c0267d3aff342606dacc34b9992b2aae5d7ccc5d4845e5973332ef2",
+      "workspace_sha256": "b802b908219438dfb23f6af61e97aa720b6e830fa9981ad044e94613a13ea3ce",
+      "diff": "artifacts/workspace-at-closeout/include/fs.h.diff"
+    },
+    {
+      "file": "src\\fs\\fs.cpp",
+      "frozen_sha256": "13e9cc837b0e85c95916b3da3efce9521d3802b53f669160bf264ba0416634e0",
+      "workspace_sha256": "766f6cdb2bb1fe5480ff6c8e1ee81b0a4cb4191325d7b8cf9efe9ce161883463",
+      "diff": "artifacts/workspace-at-closeout/src/fs/fs.cpp.diff"
+    },
+    {
+      "file": "src\\server\\server.cpp",
+      "frozen_sha256": "25554b068d67906037777cee6fdd4219fb70a21cd50bf05150bc772a00326fe9",
+      "workspace_sha256": "dd8f8d01683e3e67fc1d0a622ab38effb33ca7e0aa8100ce191900b3e52dd640",
+      "diff": "artifacts/workspace-at-closeout/src/server/server.cpp.diff"
+    }
+  ],
+  "timing_sources": {
+    "recover": {
+      "unchanged": true,
+      "frozen_sha256": "2a132cae4dbfda31e54db5ff8a4435f561061a2523a29d43448f484a63c7ecc9",
+      "workspace_sha256": "2a132cae4dbfda31e54db5ff8a4435f561061a2523a29d43448f484a63c7ecc9"
+    },
+    "finish": {
+      "unchanged": true,
+      "frozen_sha256": "4c678e4184bf623adbe9d219ebb1a168f3b4e4daa1ece345f61875ffabaf4686",
+      "workspace_sha256": "4c678e4184bf623adbe9d219ebb1a168f3b4e4daa1ece345f61875ffabaf4686"
+    },
+    "common_clock": {
+      "unchanged": true,
+      "frozen_sha256": "a20517c9d4667746da5bb6c42b25024b75564f08c42f46be47fd050544b72d90",
+      "workspace_sha256": "a20517c9d4667746da5bb6c42b25024b75564f08c42f46be47fd050544b72d90"
+    }
+  },
+  "timing_logic_unchanged": true,
+  "review": "later changes add poisoned-filesystem API guards, skip destructor flush after I/O failure, and expose needs_remount; cross-boot timestamp code unchanged",
+  "retested_latest_workspace": false,
+  "scope": "All executed tests correspond to the frozen snapshot; captured newer files are review evidence, not an additional hour of validation."
+}

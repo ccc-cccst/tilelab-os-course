@@ -1,0 +1,22 @@
+### Ran Playwright code
+```js
+await (async page=>{
+ const check=(x,m)=>{if(!x)throw new Error(m);};const errors=[];page.on('pageerror',e=>errors.push(String(e)));
+ await page.waitForFunction(()=>currentJob()?.status==='COMPLETED'&&completedImage!==null);
+ page.once('dialog',d=>d.dismiss());await page.locator('#delete-job').click();
+ check(await page.evaluate(()=>snapshot.jobs.length===1),'cancelled deletion changed history');
+ const before=await page.evaluate(()=>snapshot.fs.free);
+ page.once('dialog',d=>d.accept());await page.locator('#delete-job').click();
+ await page.waitForFunction(()=>snapshot.jobs.length===0);
+ const after=await page.evaluate(()=>snapshot.fs.free);check(after>before,'disk space not reclaimed');
+ await page.setViewportSize({width:390,height:844});
+ const mobile=await page.evaluate(()=>({width:document.documentElement.scrollWidth,viewport:innerWidth}));check(mobile.width<=mobile.viewport,'horizontal overflow');
+ await page.screenshot({path:'output/playwright/improvements-20261209/deleted.png',fullPage:true});
+ check(errors.length===0,'browser errors');return {ok:true,before,after,mobile,errors};
+}
+)(page);
+```
+### Page
+- Page URL: http://127.0.0.1:8084/
+### Modal state
+- ["confirm" dialog with message "删除作业 1 的原图、图块、结果和历史？已有备份仍可恢复这些数据。"]: can be handled by dialog-accept or dialog-dismiss

@@ -22,3 +22,27 @@ __pycache__/
 !/evidence/boot-time-fix-20261208/artifacts/final-audit.json
 !/evidence/boot-time-fix-20261208/artifacts/final-audit.log
 !/evidence/boot-time-fix-20261208/artifacts/receipt-verification.json
+/evidence/stage*/
+/evidence/public-checkout-review-*/
+/evidence/ui-improvements-control.json
+# Public linked summaries
+!/evidence/boot-time-fix-20261208/artifacts/campaign-cleanup.json
+!/evidence/boot-time-fix-20261208/artifacts/filesystem-results.json
+!/evidence/boot-time-fix-20261208/artifacts/filesystem_writeback-results.json
+!/evidence/boot-time-fix-20261208/artifacts/final-audit.json
+!/evidence/boot-time-fix-20261208/artifacts/reboots-results.json
+!/evidence/boot-time-fix-20261208/artifacts/same_kernel-results.json
+!/evidence/boot-time-fix-20261208/artifacts/shm-soak-results.json
+!/evidence/boot-time-fix-20261208/artifacts/socket-soak-results.json
+!/evidence/boot-time-fix-20261208/artifacts/worker-resource-summary.json
+!/evidence/strict_acceptance_independent_20261208/artifacts/final-audit.json
+!/evidence/strict_acceptance_independent_20261208/supplement_20261208/artifacts/controls-results.json
+!/evidence/strict_acceptance_independent_20261208/supplement_20261208/artifacts/filesystem-results.json
+!/evidence/strict_acceptance_independent_20261208/supplement_20261208/artifacts/filesystem_writeback-results.json
+!/evidence/strict_acceptance_independent_20261208/supplement_20261208/artifacts/reboots-results.json
+!/evidence/strict_acceptance_independent_20261208/supplement_20261208/artifacts/runtime-restore-results.json
+!/evidence/strict_acceptance_independent_20261208/supplement_20261208/artifacts/shm-soak-results.json
+!/evidence/strict_acceptance_independent_20261208/supplement_20261208/artifacts/socket-soak-results.json
+!/evidence/strict_acceptance_independent_20261208/supplement_20261208/artifacts/supplement-cleanup.json
+!/evidence/strict_acceptance_independent_20261208/supplement_20261208/artifacts/supplement-final-audit.json
+!/evidence/strict_acceptance_independent_20261208/supplement_20261208/artifacts/workspace-drift-review.json

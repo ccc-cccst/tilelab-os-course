@@ -80,8 +80,8 @@ Only diagnostic statistics remain available, with `needs_remount=true`. The serv
 exposes that flag in `/api/state`; a fresh mount resolves the journal before use.
 
 Each successful commit has five persistence barriers: new COW data, journal records,
-commit header, home pages, cleared header. Dispatch changes memory only. A tile file
-and its completion checkpoint commit in one transaction; the final BMP and COMPLETED
+commit header, home pages, cleared header. Dispatch changes memory only. Up to four validated tile results from the same job and one completion checkpoint
+commit in one transaction; the final BMP and COMPLETED
 checkpoint also commit together. A durable startup epoch occupies the high 16 bits of
 attempt IDs, preventing reuse after a crash before the first checkpoint. Graceful
 shutdown checkpoints active jobs once.
@@ -143,3 +143,30 @@ and reap orphaned test workers through a subreaper before cleaning their tempora
 - Lossless BMP output and browser-to-PPM conversion avoid external image codec libraries.
 - Default disk size remains 64 MiB; the launcher and 4K experiments select 128 MiB.
 - Shared memory removes socket pixel payloads. It does not remove all user-space copies.
+
+
+## Bounded group commit and terminal-job deletion
+
+Validated results remain volatile and their workers remain busy until `flush_results`
+persists the batch. The loop checks a 2 ms merge window; it is not a hard real-time
+latency guarantee under other work. Results are grouped per job for failure isolation.
+`--group-tiles 1` commits immediately per result. Failed batches restore job memory;
+restart recomputes uncommitted work. CRC32 uses a table with the unchanged polynomial,
+initial value and final inversion; the disk/protocol checksum format is unchanged.
+
+`remove_tree` journals one parent-directory shrink and the subtree's inode/bitmap
+release in a single transaction, without allocation. The API permits owners/admins to
+delete terminal jobs only after their workers stop. Old backups remain snapshots.
+Readiness returns 503 on a poisoned mount; diagnostic state remains readable and the
+UI disables operations until the server is restarted and the journal is replayed.
+
+New-image formatting persists a CRC-protected intent plus its parent directory entry
+before sizing the file. A recognized incomplete format can be retried; once normal
+superblock installation starts, the existing redo journal completes recovery. This
+does not silently reformat arbitrary damaged images and does not promise recovery
+from arbitrary byte tears or hardware that violates persistence barriers.
+
+PNG/JPEG decoding is isolated in `src/image/codecs.cpp`, using the pinned MIT-licensed
+stb header. Dimensions are checked before pixel allocation and decoded sources count
+toward the memory budget. Output remains lossless BMP; EXIF orientation/color-profile
+processing is outside this implementation.

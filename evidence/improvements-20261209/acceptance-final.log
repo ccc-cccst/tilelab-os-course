@@ -1,0 +1,79 @@
+python3 tests/run.py
+PASS filesystem/image/scheduler unit gates
+PASS real worker framing and malformed-input gates
+VERIFY required/job1: Max Pixel Diff = 0; SHA-256 Match 22b0c5e1b563af17682f480bdd7dbbd9698412465681901c11d261889de10a43
+VERIFY required/job2: Max Pixel Diff = 0; SHA-256 Match 516e7c7d8a3c2ae1275fa551d4d20ea04bb31d8d41be0713360510de4e7d7875
+VERIFY required/job1: Max Pixel Diff = 0; SHA-256 Match 22b0c5e1b563af17682f480bdd7dbbd9698412465681901c11d261889de10a43
+VERIFY required/job2: Max Pixel Diff = 0; SHA-256 Match 516e7c7d8a3c2ae1275fa551d4d20ea04bb31d8d41be0713360510de4e7d7875
+PASS Stage 1: two users, four real processes, priority/FIFO, two external SIGKILL recoveries, exact independent references, authorization, HTTP framing, persistence, fsck, no zombies
+VERIFY extensions/job1: Max Pixel Diff = 0; SHA-256 Match 20a7e99e0bf753b660af5caedfa648fed6abe1f54f591693d3de5d9af642d36d
+VERIFY extensions/job1: Max Pixel Diff = 0; SHA-256 Match 20a7e99e0bf753b660af5caedfa648fed6abe1f54f591693d3de5d9af642d36d
+PASS Stage 2: server crash resumes missing tiles only, consistent backup/restore preserves SHA-256, restored fsck and disk mapping
+VERIFY resilience-socket/job1: Max Pixel Diff = 0; SHA-256 Match fd99c2f65b579f6f862c4b3453b0dbaca04192b0265304021e1bf451c6d5d609
+VERIFY resilience-socket/job3: Max Pixel Diff = 0; SHA-256 Match c0f0319b3c8f0cd3d47d67bfdbc95f5cecbb4339d805f169e6397daad1e639a9
+VERIFY resilience-socket/job2: Max Pixel Diff = 0; SHA-256 Match 531318eed2bd1aaf1b82e3b6ac1660df8485af03de520eeda179fbb656edc88e
+VERIFY resilience-socket/job4: Max Pixel Diff = 0; SHA-256 Match fa29545dfbec7ed05e1c5846c40004870f4abffbdf984bab0c3c9827e2e98424
+PASS Stage 3 socket: SIGSTOP + SIGKILL; independent pixel/SHA-256 verification, exactly-once contribution, fsck
+VERIFY resilience-shm/job1: Max Pixel Diff = 0; SHA-256 Match fd99c2f65b579f6f862c4b3453b0dbaca04192b0265304021e1bf451c6d5d609
+VERIFY resilience-shm/job3: Max Pixel Diff = 0; SHA-256 Match c0f0319b3c8f0cd3d47d67bfdbc95f5cecbb4339d805f169e6397daad1e639a9
+VERIFY resilience-shm/job2: Max Pixel Diff = 0; SHA-256 Match 531318eed2bd1aaf1b82e3b6ac1660df8485af03de520eeda179fbb656edc88e
+VERIFY resilience-shm/job4: Max Pixel Diff = 0; SHA-256 Match fa29545dfbec7ed05e1c5846c40004870f4abffbdf984bab0c3c9827e2e98424
+PASS Stage 3 shm: SIGSTOP + SIGKILL; independent pixel/SHA-256 verification, exactly-once contribution, fsck
+CLEANUP /tmp/oslab-stageall-gzn44zer: 761266248 logical bytes; 347308032 allocated bytes (tmpfs)
+EVIDENCE /mnt/d/大三上/课程/操作系统os/操作系统实训/code/evidence/stageall-20261209-102951-488
+python3 -B tests/timing_regressions.py
+VERIFY timing-same_boot/job1: Max Pixel Diff = 0; SHA-256 Match 402b1c165888504a0f5c830283015a670c99b27fd20a1aa720755c0ab730dd84
+VERIFY timing-same_boot/job2: Max Pixel Diff = 0; SHA-256 Match 21c62a27e72cdd9d05b58e9ea142bd5dca67fb82b804c58f9b780a31b28469f3
+PASS same_boot: resumed data, explicit timing domains, cold reopen and exact references
+VERIFY timing-foreign_boot/job1: Max Pixel Diff = 0; SHA-256 Match 402b1c165888504a0f5c830283015a670c99b27fd20a1aa720755c0ab730dd84
+VERIFY timing-foreign_boot/job2: Max Pixel Diff = 0; SHA-256 Match 21c62a27e72cdd9d05b58e9ea142bd5dca67fb82b804c58f9b780a31b28469f3
+PASS foreign_boot: resumed data, explicit timing domains, cold reopen and exact references
+VERIFY timing-legacy/job1: Max Pixel Diff = 0; SHA-256 Match 402b1c165888504a0f5c830283015a670c99b27fd20a1aa720755c0ab730dd84
+VERIFY timing-legacy/job2: Max Pixel Diff = 0; SHA-256 Match 21c62a27e72cdd9d05b58e9ea142bd5dca67fb82b804c58f9b780a31b28469f3
+PASS legacy: resumed data, explicit timing domains, cold reopen and exact references
+VERIFY wall--1/job1: Max Pixel Diff = 0; SHA-256 Match 402b1c165888504a0f5c830283015a670c99b27fd20a1aa720755c0ab730dd84
+PASS wall clock -1h: watchdog, sessions, result and monotonic duration
+VERIFY wall-1/job1: Max Pixel Diff = 0; SHA-256 Match 402b1c165888504a0f5c830283015a670c99b27fd20a1aa720755c0ab730dd84
+PASS wall clock +1h: watchdog, sessions, result and monotonic duration
+CLEANUP /tmp/oslab-stagetiming-domains-l9_lc3hl: 671088655 logical bytes; 4202496 allocated bytes (tmpfs)
+EVIDENCE /mnt/d/大三上/课程/操作系统os/操作系统实训/code/evidence/stagetiming-domains-20261209-103007-566
+python3 -B tests/fs_gate.py
+PASS timing: boot domains, monotonic durations, reversed wall clock and unknown legacy times
+PASS ENOSPC: 900000 bytes fit total data area, exceed free blocks, reach allocator failure after real COW writes; old file and counts preserved
+PASS log absorption: repeated writes to shared inode/bitmap pages, four distinct journal records, final contents survive remount
+PASS tail unlink: 11-page directory + single index, only 5 changed journal pages
+PASS directory shrink: 651 entries, journaled compaction, single-to-direct transition, remount and complete reclamation
+PASS metadata oracle: all 67 metadata pages, all 2048 inode slots, page-boundary allocation/deletion, inode exhaustion, cold remounts
+PASS boundaries: literal full-disk delete, metadata reserve, cache rollback, atomic batches, 16 crash windows, legacy journal replay
+PASS filesystem: addressing, ENOSPC rollback, persistence, journal replay, backup, locking, reclamation
+CACHE capacity,hits,misses
+CACHE 0,0,96
+CACHE 4,47,49
+CACHE 8,47,49
+CACHE 16,83,13
+CACHE 32,83,13
+CACHE 64,83,13
+CACHE 128,83,13
+PASS scheduler: priority, FIFO, FCFS, aging, weighted fairness
+PASS images: codecs, odd dimensions, halo seams, all operators
+ALL UNIT CHECKS PASSED
+
+PASS full disk, reserve, cache rollback, atomic batches and crash-window matrix
+CLEANUP /tmp/oslab-stagefs-boundaries-e70qjlvu: 90177584 logical bytes; 67186688 allocated bytes (tmpfs)
+EVIDENCE /mnt/d/大三上/课程/操作系统os/操作系统实训/code/evidence/stagefs-boundaries-20261209-103015-615
+python3 -B tests/strict_storage.py
+EVIDENCE /mnt/d/大三上/课程/操作系统os/操作系统实训/code/evidence/stagestrict-storage-20261209-103016-638
+Traceback (most recent call last):
+  File "/mnt/d/大三上/课程/操作系统os/操作系统实训/code/tests/strict_storage.py", line 151, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/mnt/d/大三上/课程/操作系统os/操作系统实训/code/tests/strict_storage.py", line 142, in main
+    if not args.journal_only:probe(run)
+                             ~~~~~^^^^^
+  File "/mnt/d/大三上/课程/操作系统os/操作系统实训/code/tests/strict_storage.py", line 45, in probe
+    check(len(data['guards'])==12 and calls[-1][5]=='eio','public API/destructor continued disk writes after commit error')
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/d/大三上/课程/操作系统os/操作系统实训/code/tests/run.py", line 35, in check
+    raise AssertionError(message)
+AssertionError: public API/destructor continued disk writes after commit error
+make: *** [Makefile:53: strict-storage-test] Error 1

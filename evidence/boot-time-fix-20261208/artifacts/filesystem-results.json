@@ -1,0 +1,3506 @@
+[
+  {
+    "case": "batch-0-drop-before_data_flush",
+    "pass": true,
+    "details": {
+      "point": "before_data_flush",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "drop",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 32,
+          "FLUSH_DURABLE": 26,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 124034
+      },
+      "expected": {
+        "keeper_ok": true,
+        "target": "old",
+        "created": false,
+        "created_ok": true,
+        "newdir": false,
+        "free": 305,
+        "inodes": 3,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "target": "old",
+        "created": false,
+        "created_ok": true,
+        "newdir": false,
+        "free": 305,
+        "inodes": 3,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "f76b7c7f-f065-4abd-8237-5b31dbf83d46",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 0.67,
+        "unix_ms": 1796708570108,
+        "monotonic_ms": 675,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "00a5da20-6843-4ba3-99af-7245bd245e0f",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 0.7,
+        "unix_ms": 1796708571135,
+        "monotonic_ms": 705,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "batch-0-drop-after_data_flush",
+    "pass": true,
+    "details": {
+      "point": "after_data_flush",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "drop",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 36,
+          "FLUSH_DURABLE": 28,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 143575
+      },
+      "expected": {
+        "keeper_ok": true,
+        "target": "old",
+        "created": false,
+        "created_ok": true,
+        "newdir": false,
+        "free": 305,
+        "inodes": 3,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "target": "old",
+        "created": false,
+        "created_ok": true,
+        "newdir": false,
+        "free": 305,
+        "inodes": 3,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "0a0c6354-7e7e-406b-888e-06d08c394f23",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 0.69,
+        "unix_ms": 1796708573124,
+        "monotonic_ms": 695,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "96306b94-6b1c-4b14-bb16-f493e930c4a4",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 0.7,
+        "unix_ms": 1796708574133,
+        "monotonic_ms": 708,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "batch-0-drop-journal_records",
+    "pass": true,
+    "details": {
+      "point": "journal_records",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "drop",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 37,
+          "FLUSH_DURABLE": 29,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 232928
+      },
+      "expected": {
+        "keeper_ok": true,
+        "target": "old",
+        "created": false,
+        "created_ok": true,
+        "newdir": false,
+        "free": 305,
+        "inodes": 3,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "target": "old",
+        "created": false,
+        "created_ok": true,
+        "newdir": false,
+        "free": 305,
+        "inodes": 3,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "f0f20728-7a37-4e86-912d-9139dacded48",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 0.7,
+        "unix_ms": 1796708575137,
+        "monotonic_ms": 706,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "cb8c950c-8388-4f4d-8f94-f8d6c25a0df7",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 0.71,
+        "unix_ms": 1796708576135,
+        "monotonic_ms": 711,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "batch-0-drop-journal_committed",
+    "pass": true,
+    "details": {
+      "point": "journal_committed",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "drop",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 38,
+          "FLUSH_DURABLE": 30,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 1485539
+      },
+      "expected": {
+        "keeper_ok": true,
+        "target": "new",
+        "created": true,
+        "created_ok": true,
+        "newdir": false,
+        "free": 297,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "target": "new",
+        "created": true,
+        "created_ok": true,
+        "newdir": false,
+        "free": 297,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "29b48971-4280-45d8-8175-10d7c261b97f",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 0.74,
+        "unix_ms": 1796708577172,
+        "monotonic_ms": 749,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "db2016ec-76c7-47e2-ae3f-5c7ae3eb660c",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 0.68,
+        "unix_ms": 1796708578117,
+        "monotonic_ms": 685,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "batch-0-drop-home_first",
+    "pass": true,
+    "details": {
+      "point": "home_first",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "drop",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 38,
+          "FLUSH_DURABLE": 30,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 156619
+      },
+      "expected": {
+        "keeper_ok": true,
+        "target": "new",
+        "created": true,
+        "created_ok": true,
+        "newdir": false,
+        "free": 297,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "target": "new",
+        "created": true,
+        "created_ok": true,
+        "newdir": false,
+        "free": 297,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "182c8630-4dcf-4a00-8dda-464a5061c4b2",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 0.69,
+        "unix_ms": 1796708580132,
+        "monotonic_ms": 698,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "3bc5f9df-f055-4bed-b86e-234e04176d6f",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 0.74,
+        "unix_ms": 1796708581173,
+        "monotonic_ms": 748,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "batch-0-drop-home_half",
+    "pass": true,
+    "details": {
+      "point": "home_half",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "drop",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 38,
+          "FLUSH_DURABLE": 30,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 149665
+      },
+      "expected": {
+        "keeper_ok": true,
+        "target": "new",
+        "created": true,
+        "created_ok": true,
+        "newdir": false,
+        "free": 297,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "target": "new",
+        "created": true,
+        "created_ok": true,
+        "newdir": false,
+        "free": 297,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "92d2805b-1964-4530-9a97-f9c38b387d8d",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 0.65,
+        "unix_ms": 1796708582081,
+        "monotonic_ms": 653,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "7351eacd-2f6f-46de-b2c1-12320567f3e4",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 0.76,
+        "unix_ms": 1796708583186,
+        "monotonic_ms": 764,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "batch-0-drop-home_applied",
+    "pass": true,
+    "details": {
+      "point": "home_applied",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "drop",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 39,
+          "FLUSH_DURABLE": 31,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 160683
+      },
+      "expected": {
+        "keeper_ok": true,
+        "target": "new",
+        "created": true,
+        "created_ok": true,
+        "newdir": false,
+        "free": 297,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "target": "new",
+        "created": true,
+        "created_ok": true,
+        "newdir": false,
+        "free": 297,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "fa668906-c351-459f-9e9a-f5fad69ed51e",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 0.64,
+        "unix_ms": 1796708584068,
+        "monotonic_ms": 641,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "a028e18a-747c-4299-9c13-91772ca09968",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 1.14,
+        "unix_ms": 1796708585569,
+        "monotonic_ms": 1148,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "batch-0-drop-journal_cleared",
+    "pass": true,
+    "details": {
+      "point": "journal_cleared",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "drop",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 40,
+          "FLUSH_DURABLE": 32,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 242906
+      },
+      "expected": {
+        "keeper_ok": true,
+        "target": "new",
+        "created": true,
+        "created_ok": true,
+        "newdir": false,
+        "free": 297,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "target": "new",
+        "created": true,
+        "created_ok": true,
+        "newdir": false,
+        "free": 297,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "efd72c3b-4668-449f-8f44-0461e22f5e98",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 0.71,
+        "unix_ms": 1796708587141,
+        "monotonic_ms": 714,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "d3ce29ac-2482-4a9e-97ab-5c9c9c858243",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 0.67,
+        "unix_ms": 1796708588104,
+        "monotonic_ms": 674,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "batch-0-subset-before_data_flush",
+    "pass": true,
+    "details": {
+      "point": "before_data_flush",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "subset",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 32,
+          "FLUSH_DURABLE": 26,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 222140
+      },
+      "expected": {
+        "keeper_ok": true,
+        "target": "old",
+        "created": false,
+        "created_ok": true,
+        "newdir": false,
+        "free": 305,
+        "inodes": 3,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "target": "old",
+        "created": false,
+        "created_ok": true,
+        "newdir": false,
+        "free": 305,
+        "inodes": 3,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "952ff573-f829-477a-bd25-75a9716b3fa0",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 0.74,
+        "unix_ms": 1796708589160,
+        "monotonic_ms": 741,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "40d68552-e879-4b6c-b58f-e93176571d58",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 0.67,
+        "unix_ms": 1796708590104,
+        "monotonic_ms": 674,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "batch-0-subset-after_data_flush",
+    "pass": true,
+    "details": {
+      "point": "after_data_flush",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "subset",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 36,
+          "FLUSH_DURABLE": 28,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 141710
+      },
+      "expected": {
+        "keeper_ok": true,
+        "target": "old",
+        "created": false,
+        "created_ok": true,
+        "newdir": false,
+        "free": 305,
+        "inodes": 3,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "target": "old",
+        "created": false,
+        "created_ok": true,
+        "newdir": false,
+        "free": 305,
+        "inodes": 3,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "add0479d-fce9-4fce-bf5a-d0fd4713d7e5",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 0.7,
+        "unix_ms": 1796708591130,
+        "monotonic_ms": 709,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "48ff3006-a8e2-404f-9718-469467e87149",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 1.27,
+        "unix_ms": 1796708593671,
+        "monotonic_ms": 1277,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "batch-0-subset-journal_records",
+    "pass": true,
+    "details": {
+      "point": "journal_records",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "subset",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 37,
+          "FLUSH_DURABLE": 29,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 169490
+      },
+      "expected": {
+        "keeper_ok": true,
+        "target": "old",
+        "created": false,
+        "created_ok": true,
+        "newdir": false,
+        "free": 305,
+        "inodes": 3,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "target": "old",
+        "created": false,
+        "created_ok": true,
+        "newdir": false,
+        "free": 305,
+        "inodes": 3,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "aac77cf4-4a61-4db5-ba7c-da58f96c296a",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 2.12,
+        "unix_ms": 1796708595510,
+        "monotonic_ms": 2120,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "f7230215-8ed2-4fc1-9cc6-0b9279978164",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 1.24,
+        "unix_ms": 1796708597589,
+        "monotonic_ms": 1246,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "batch-0-subset-journal_committed",
+    "pass": true,
+    "details": {
+      "point": "journal_committed",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "subset",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 38,
+          "FLUSH_DURABLE": 30,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 1333159
+      },
+      "expected": {
+        "keeper_ok": true,
+        "target": "new",
+        "created": true,
+        "created_ok": true,
+        "newdir": false,
+        "free": 297,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "target": "new",
+        "created": true,
+        "created_ok": true,
+        "newdir": false,
+        "free": 297,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "d6ee45ad-e37d-4e2b-947a-480e1bbc7212",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 0.71,
+        "unix_ms": 1796708599139,
+        "monotonic_ms": 715,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "3d046b50-6dfe-464a-829f-cd1d3c532d34",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 0.76,
+        "unix_ms": 1796708600191,
+        "monotonic_ms": 760,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "batch-0-subset-home_first",
+    "pass": true,
+    "details": {
+      "point": "home_first",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "subset",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 38,
+          "FLUSH_DURABLE": 30,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 1321514
+      },
+      "expected": {
+        "keeper_ok": true,
+        "target": "new",
+        "created": true,
+        "created_ok": true,
+        "newdir": false,
+        "free": 297,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "target": "new",
+        "created": true,
+        "created_ok": true,
+        "newdir": false,
+        "free": 297,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "df4d6d31-d5dc-4b75-89eb-8c377cf5cc2f",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 0.68,
+        "unix_ms": 1796708601118,
+        "monotonic_ms": 686,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "2b2ee5e3-d5af-4a50-b977-9eefb7a5ff70",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 0.73,
+        "unix_ms": 1796708602158,
+        "monotonic_ms": 730,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "batch-0-subset-home_half",
+    "pass": true,
+    "details": {
+      "point": "home_half",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "subset",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 38,
+          "FLUSH_DURABLE": 30,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 136435
+      },
+      "expected": {
+        "keeper_ok": true,
+        "target": "new",
+        "created": true,
+        "created_ok": true,
+        "newdir": false,
+        "free": 297,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "target": "new",
+        "created": true,
+        "created_ok": true,
+        "newdir": false,
+        "free": 297,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "0b7677ef-f828-4db0-9f78-f84980486310",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 0.7,
+        "unix_ms": 1796708604131,
+        "monotonic_ms": 707,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "f7e2cb45-def2-4b09-ba60-3f81cd422a8a",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 0.64,
+        "unix_ms": 1796708605079,
+        "monotonic_ms": 649,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "batch-0-subset-home_applied",
+    "pass": true,
+    "details": {
+      "point": "home_applied",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "subset",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 39,
+          "FLUSH_DURABLE": 31,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 143774
+      },
+      "expected": {
+        "keeper_ok": true,
+        "target": "new",
+        "created": true,
+        "created_ok": true,
+        "newdir": false,
+        "free": 297,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "target": "new",
+        "created": true,
+        "created_ok": true,
+        "newdir": false,
+        "free": 297,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "853b1f7d-3f33-4eac-a7af-c0a7b7756c81",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 0.73,
+        "unix_ms": 1796708606153,
+        "monotonic_ms": 732,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "4f2a9f20-d731-40ad-83c6-3dc9d7b29464",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 0.76,
+        "unix_ms": 1796708607186,
+        "monotonic_ms": 760,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "batch-0-subset-journal_cleared",
+    "pass": true,
+    "details": {
+      "point": "journal_cleared",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "subset",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 40,
+          "FLUSH_DURABLE": 32,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 157774
+      },
+      "expected": {
+        "keeper_ok": true,
+        "target": "new",
+        "created": true,
+        "created_ok": true,
+        "newdir": false,
+        "free": 297,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "target": "new",
+        "created": true,
+        "created_ok": true,
+        "newdir": false,
+        "free": 297,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "613c9134-2393-456b-82fa-c57b77d3eab3",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 0.64,
+        "unix_ms": 1796708608070,
+        "monotonic_ms": 640,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "a1dfbad0-0f4f-432e-9307-aae41dca0dbb",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 0.69,
+        "unix_ms": 1796708609120,
+        "monotonic_ms": 693,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "batch-64-drop-before_data_flush",
+    "pass": true,
+    "details": {
+      "point": "before_data_flush",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "drop",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 32,
+          "FLUSH_DURABLE": 26,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 157214
+      },
+      "expected": {
+        "keeper_ok": true,
+        "target": "old",
+        "created": false,
+        "created_ok": true,
+        "newdir": false,
+        "free": 305,
+        "inodes": 3,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "target": "old",
+        "created": false,
+        "created_ok": true,
+        "newdir": false,
+        "free": 305,
+        "inodes": 3,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "41f0ec48-3ea2-4b17-95f5-47fbff9b6e27",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 0.7,
+        "unix_ms": 1796708610134,
+        "monotonic_ms": 706,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "4676c531-9e53-4110-8d0f-25c50f351f21",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 0.7,
+        "unix_ms": 1796708611131,
+        "monotonic_ms": 700,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "batch-64-drop-after_data_flush",
+    "pass": true,
+    "details": {
+      "point": "after_data_flush",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "drop",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 36,
+          "FLUSH_DURABLE": 28,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 163563
+      },
+      "expected": {
+        "keeper_ok": true,
+        "target": "old",
+        "created": false,
+        "created_ok": true,
+        "newdir": false,
+        "free": 305,
+        "inodes": 3,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "target": "old",
+        "created": false,
+        "created_ok": true,
+        "newdir": false,
+        "free": 305,
+        "inodes": 3,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "5bdab75a-5ebe-4e0c-aa64-3a0dee96001a",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 0.66,
+        "unix_ms": 1796708613093,
+        "monotonic_ms": 660,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "30b57316-264b-4fa7-b711-9187130f9e68",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 0.71,
+        "unix_ms": 1796708614125,
+        "monotonic_ms": 710,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "batch-64-drop-journal_records",
+    "pass": true,
+    "details": {
+      "point": "journal_records",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "drop",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 37,
+          "FLUSH_DURABLE": 29,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 168428
+      },
+      "expected": {
+        "keeper_ok": true,
+        "target": "old",
+        "created": false,
+        "created_ok": true,
+        "newdir": false,
+        "free": 305,
+        "inodes": 3,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "target": "old",
+        "created": false,
+        "created_ok": true,
+        "newdir": false,
+        "free": 305,
+        "inodes": 3,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "7bdc7bff-d95b-4e78-8200-192160750c8b",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 0.66,
+        "unix_ms": 1796708615095,
+        "monotonic_ms": 664,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "425dfb10-18f5-4c74-89b7-50df69628a6e",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 0.76,
+        "unix_ms": 1796708616179,
+        "monotonic_ms": 766,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "batch-64-drop-journal_committed",
+    "pass": true,
+    "details": {
+      "point": "journal_committed",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "drop",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 38,
+          "FLUSH_DURABLE": 30,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 135391
+      },
+      "expected": {
+        "keeper_ok": true,
+        "target": "new",
+        "created": true,
+        "created_ok": true,
+        "newdir": false,
+        "free": 297,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "target": "new",
+        "created": true,
+        "created_ok": true,
+        "newdir": false,
+        "free": 297,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "7956b18c-1388-465f-8a78-7fa98f681390",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 0.71,
+        "unix_ms": 1796708617141,
+        "monotonic_ms": 711,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "94900909-c4c8-48b7-a30d-7e790edf0bfb",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 0.75,
+        "unix_ms": 1796708618184,
+        "monotonic_ms": 752,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "batch-64-drop-home_first",
+    "pass": true,
+    "details": {
+      "point": "home_first",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "drop",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 38,
+          "FLUSH_DURABLE": 30,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 135383
+      },
+      "expected": {
+        "keeper_ok": true,
+        "target": "new",
+        "created": true,
+        "created_ok": true,
+        "newdir": false,
+        "free": 297,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "target": "new",
+        "created": true,
+        "created_ok": true,
+        "newdir": false,
+        "free": 297,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "106a69d8-5791-4dcd-bf0f-b999845ebe69",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 0.69,
+        "unix_ms": 1796708619123,
+        "monotonic_ms": 694,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "dc8189c9-04a2-40fb-8357-bb586f99bec5",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 0.73,
+        "unix_ms": 1796708621164,
+        "monotonic_ms": 735,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "batch-64-drop-home_half",
+    "pass": true,
+    "details": {
+      "point": "home_half",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "drop",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 38,
+          "FLUSH_DURABLE": 30,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 1302185
+      },
+      "expected": {
+        "keeper_ok": true,
+        "target": "new",
+        "created": true,
+        "created_ok": true,
+        "newdir": false,
+        "free": 297,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "target": "new",
+        "created": true,
+        "created_ok": true,
+        "newdir": false,
+        "free": 297,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "13d0433d-c891-4deb-a73f-d8430d6aa0b7",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 0.69,
+        "unix_ms": 1796708622105,
+        "monotonic_ms": 698,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "b023c055-96ad-4539-840e-39a1f28abc30",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 0.72,
+        "unix_ms": 1796708623155,
+        "monotonic_ms": 727,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "batch-64-drop-home_applied",
+    "pass": true,
+    "details": {
+      "point": "home_applied",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "drop",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 39,
+          "FLUSH_DURABLE": 31,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 125019
+      },
+      "expected": {
+        "keeper_ok": true,
+        "target": "new",
+        "created": true,
+        "created_ok": true,
+        "newdir": false,
+        "free": 297,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "target": "new",
+        "created": true,
+        "created_ok": true,
+        "newdir": false,
+        "free": 297,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "f9e01ebf-ebe1-4d52-bf2e-2d03dd81d249",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 0.72,
+        "unix_ms": 1796708624149,
+        "monotonic_ms": 729,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "5e23b856-91f0-465b-97d9-45d581bac5aa",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 0.72,
+        "unix_ms": 1796708625151,
+        "monotonic_ms": 724,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "batch-64-drop-journal_cleared",
+    "pass": true,
+    "details": {
+      "point": "journal_cleared",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "drop",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 40,
+          "FLUSH_DURABLE": 32,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 236818
+      },
+      "expected": {
+        "keeper_ok": true,
+        "target": "new",
+        "created": true,
+        "created_ok": true,
+        "newdir": false,
+        "free": 297,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "target": "new",
+        "created": true,
+        "created_ok": true,
+        "newdir": false,
+        "free": 297,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "278c8502-df97-4a63-a4d2-4679ce051b74",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 0.66,
+        "unix_ms": 1796708626096,
+        "monotonic_ms": 663,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "8267dca7-051d-4023-9408-6c46f2f0173b",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 0.7,
+        "unix_ms": 1796708628126,
+        "monotonic_ms": 702,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "batch-64-subset-before_data_flush",
+    "pass": true,
+    "details": {
+      "point": "before_data_flush",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "subset",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 32,
+          "FLUSH_DURABLE": 26,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 144849
+      },
+      "expected": {
+        "keeper_ok": true,
+        "target": "old",
+        "created": false,
+        "created_ok": true,
+        "newdir": false,
+        "free": 305,
+        "inodes": 3,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "target": "old",
+        "created": false,
+        "created_ok": true,
+        "newdir": false,
+        "free": 305,
+        "inodes": 3,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "de77fedd-2b1f-44d4-844e-474161b117cb",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 1.12,
+        "unix_ms": 1796708629550,
+        "monotonic_ms": 1122,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "31bdfef6-3e2d-40bf-9cae-05e931b4dd26",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 1.77,
+        "unix_ms": 1796708631185,
+        "monotonic_ms": 1775,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "batch-64-subset-after_data_flush",
+    "pass": true,
+    "details": {
+      "point": "after_data_flush",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "subset",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 36,
+          "FLUSH_DURABLE": 28,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 217865
+      },
+      "expected": {
+        "keeper_ok": true,
+        "target": "old",
+        "created": false,
+        "created_ok": true,
+        "newdir": false,
+        "free": 305,
+        "inodes": 3,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "target": "old",
+        "created": false,
+        "created_ok": true,
+        "newdir": false,
+        "free": 305,
+        "inodes": 3,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "ab44dbd3-05d5-40c3-ac9d-2b70e301d489",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 1.45,
+        "unix_ms": 1796708632806,
+        "monotonic_ms": 1457,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "79f54b6e-a00a-488c-be8c-73e593992ccf",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 0.67,
+        "unix_ms": 1796708635101,
+        "monotonic_ms": 677,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "batch-64-subset-journal_records",
+    "pass": true,
+    "details": {
+      "point": "journal_records",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "subset",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 37,
+          "FLUSH_DURABLE": 29,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 194715
+      },
+      "expected": {
+        "keeper_ok": true,
+        "target": "old",
+        "created": false,
+        "created_ok": true,
+        "newdir": false,
+        "free": 305,
+        "inodes": 3,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "target": "old",
+        "created": false,
+        "created_ok": true,
+        "newdir": false,
+        "free": 305,
+        "inodes": 3,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "1adbeebf-14cc-44ce-916a-11dbf12d7608",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 0.72,
+        "unix_ms": 1796708636149,
+        "monotonic_ms": 720,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "ff2b42e2-a040-4781-8f94-b44cd81222e6",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 0.75,
+        "unix_ms": 1796708637175,
+        "monotonic_ms": 750,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "batch-64-subset-journal_committed",
+    "pass": true,
+    "details": {
+      "point": "journal_committed",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "subset",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 38,
+          "FLUSH_DURABLE": 30,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 132144
+      },
+      "expected": {
+        "keeper_ok": true,
+        "target": "new",
+        "created": true,
+        "created_ok": true,
+        "newdir": false,
+        "free": 297,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "target": "new",
+        "created": true,
+        "created_ok": true,
+        "newdir": false,
+        "free": 297,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "d4c43d39-1140-4097-95b7-a73045cf4941",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 0.75,
+        "unix_ms": 1796708638173,
+        "monotonic_ms": 753,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "eaaf2459-df8d-4728-a20f-65a8a4f0b92c",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 0.73,
+        "unix_ms": 1796708639166,
+        "monotonic_ms": 738,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "batch-64-subset-home_first",
+    "pass": true,
+    "details": {
+      "point": "home_first",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "subset",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 38,
+          "FLUSH_DURABLE": 30,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 158613
+      },
+      "expected": {
+        "keeper_ok": true,
+        "target": "new",
+        "created": true,
+        "created_ok": true,
+        "newdir": false,
+        "free": 297,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "target": "new",
+        "created": true,
+        "created_ok": true,
+        "newdir": false,
+        "free": 297,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "ddea80de-de04-47d2-836c-0c7b40bbb88c",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 0.68,
+        "unix_ms": 1796708640112,
+        "monotonic_ms": 685,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "649a7a02-a155-435f-a37b-bf1c7b6a005f",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 0.77,
+        "unix_ms": 1796708641199,
+        "monotonic_ms": 773,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "batch-64-subset-home_half",
+    "pass": true,
+    "details": {
+      "point": "home_half",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "subset",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 38,
+          "FLUSH_DURABLE": 30,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 129203
+      },
+      "expected": {
+        "keeper_ok": true,
+        "target": "new",
+        "created": true,
+        "created_ok": true,
+        "newdir": false,
+        "free": 297,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "target": "new",
+        "created": true,
+        "created_ok": true,
+        "newdir": false,
+        "free": 297,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "79855ab9-b5d8-4228-9f96-ee7d92241913",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 0.66,
+        "unix_ms": 1796708643100,
+        "monotonic_ms": 666,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "427ca57c-1786-4278-b611-7f3cfbf312b2",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 0.78,
+        "unix_ms": 1796708644212,
+        "monotonic_ms": 785,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "batch-64-subset-home_applied",
+    "pass": true,
+    "details": {
+      "point": "home_applied",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "subset",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 39,
+          "FLUSH_DURABLE": 31,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 1303482
+      },
+      "expected": {
+        "keeper_ok": true,
+        "target": "new",
+        "created": true,
+        "created_ok": true,
+        "newdir": false,
+        "free": 297,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "target": "new",
+        "created": true,
+        "created_ok": true,
+        "newdir": false,
+        "free": 297,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "19af101e-e961-47fa-a6f9-dd9cdc2e9937",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 0.68,
+        "unix_ms": 1796708645119,
+        "monotonic_ms": 689,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "83bad5dc-a894-4227-9e73-ecf355d0aacb",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 0.76,
+        "unix_ms": 1796708646188,
+        "monotonic_ms": 762,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "batch-64-subset-journal_cleared",
+    "pass": true,
+    "details": {
+      "point": "journal_cleared",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "subset",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 40,
+          "FLUSH_DURABLE": 32,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 155473
+      },
+      "expected": {
+        "keeper_ok": true,
+        "target": "new",
+        "created": true,
+        "created_ok": true,
+        "newdir": false,
+        "free": 297,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "target": "new",
+        "created": true,
+        "created_ok": true,
+        "newdir": false,
+        "free": 297,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "32413a19-2a1c-4ea8-8989-c955c54fd8b5",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 0.73,
+        "unix_ms": 1796708647172,
+        "monotonic_ms": 738,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "a2829598-01a8-4397-afb3-6e0c411cdbda",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 1.07,
+        "unix_ms": 1796708648496,
+        "monotonic_ms": 1077,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "fullremove-64-drop-before_data_flush",
+    "pass": true,
+    "details": {
+      "point": "before_data_flush",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "drop",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 5,
+          "FLUSH_DURABLE": 4,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 239430
+      },
+      "expected": {
+        "keeper_ok": true,
+        "keep_exists": true,
+        "free": 0,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "keep_exists": true,
+        "free": 0,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "117e3d4d-5b28-4eaf-ba56-60becb6ff3d8",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 1.29,
+        "unix_ms": 1796708650690,
+        "monotonic_ms": 1297,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "176b3813-2d12-40d9-a345-0b3395fc7884",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 0.72,
+        "unix_ms": 1796708652150,
+        "monotonic_ms": 726,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "fullremove-64-drop-after_data_flush",
+    "pass": true,
+    "details": {
+      "point": "after_data_flush",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "drop",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 5,
+          "FLUSH_DURABLE": 5,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 1311982
+      },
+      "expected": {
+        "keeper_ok": true,
+        "keep_exists": true,
+        "free": 0,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "keep_exists": true,
+        "free": 0,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "ba276a3c-bb99-45de-ac98-95b382215266",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 0.7,
+        "unix_ms": 1796708653127,
+        "monotonic_ms": 702,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "78c5cddb-02de-44d3-a928-1d84958c78f8",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 0.74,
+        "unix_ms": 1796708654171,
+        "monotonic_ms": 748,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "fullremove-64-drop-journal_records",
+    "pass": true,
+    "details": {
+      "point": "journal_records",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "drop",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 6,
+          "FLUSH_DURABLE": 6,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 128991
+      },
+      "expected": {
+        "keeper_ok": true,
+        "keep_exists": true,
+        "free": 0,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "keep_exists": true,
+        "free": 0,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "1fd4fa29-44ef-4b24-ac41-07a69f9211ad",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 0.7,
+        "unix_ms": 1796708655133,
+        "monotonic_ms": 706,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "e4418078-07cf-4ed0-8c8b-2a138c171df3",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 0.73,
+        "unix_ms": 1796708656154,
+        "monotonic_ms": 730,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "fullremove-64-drop-journal_committed",
+    "pass": true,
+    "details": {
+      "point": "journal_committed",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "drop",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 7,
+          "FLUSH_DURABLE": 7,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 1335371
+      },
+      "expected": {
+        "keeper_ok": true,
+        "keep_exists": false,
+        "free": 1,
+        "inodes": 3,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "keep_exists": false,
+        "free": 1,
+        "inodes": 3,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "7772c9d4-1db1-437c-be9d-f5d32ed6e69b",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 0.67,
+        "unix_ms": 1796708657105,
+        "monotonic_ms": 674,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "31fd35fd-04b2-4572-943f-6aa9ed53a0bc",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 0.71,
+        "unix_ms": 1796708658136,
+        "monotonic_ms": 717,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "fullremove-64-drop-home_first",
+    "pass": true,
+    "details": {
+      "point": "home_first",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "drop",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 7,
+          "FLUSH_DURABLE": 7,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 138106
+      },
+      "expected": {
+        "keeper_ok": true,
+        "keep_exists": false,
+        "free": 1,
+        "inodes": 3,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "keep_exists": false,
+        "free": 1,
+        "inodes": 3,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "ed887b4e-5ba7-4cf1-84ec-5a41a8d65c04",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 0.65,
+        "unix_ms": 1796708660090,
+        "monotonic_ms": 657,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "71da583f-c261-4e00-b7ab-f1bc3c2ff36f",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 0.81,
+        "unix_ms": 1796708661235,
+        "monotonic_ms": 816,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "fullremove-64-drop-home_half",
+    "pass": true,
+    "details": {
+      "point": "home_half",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "drop",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 7,
+          "FLUSH_DURABLE": 7,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 235265
+      },
+      "expected": {
+        "keeper_ok": true,
+        "keep_exists": false,
+        "free": 1,
+        "inodes": 3,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "keep_exists": false,
+        "free": 1,
+        "inodes": 3,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "3692e89d-3f2f-44fb-9c63-84685800f5b9",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 0.7,
+        "unix_ms": 1796708662133,
+        "monotonic_ms": 707,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "e404c788-5c16-47c3-9af0-b14adb77ca9c",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 0.72,
+        "unix_ms": 1796708663147,
+        "monotonic_ms": 725,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "fullremove-64-drop-home_applied",
+    "pass": true,
+    "details": {
+      "point": "home_applied",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "drop",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 9,
+          "FLUSH_DURABLE": 8,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 155744
+      },
+      "expected": {
+        "keeper_ok": true,
+        "keep_exists": false,
+        "free": 1,
+        "inodes": 3,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "keep_exists": false,
+        "free": 1,
+        "inodes": 3,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "8679aa63-cca2-4ad1-aada-617d4f9957ca",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 1.1,
+        "unix_ms": 1796708664519,
+        "monotonic_ms": 1103,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "dec5ec71-5c9e-49bf-9743-5642ec837ba9",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 2.0,
+        "unix_ms": 1796708667382,
+        "monotonic_ms": 2002,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "fullremove-64-drop-journal_cleared",
+    "pass": true,
+    "details": {
+      "point": "journal_cleared",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "drop",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 10,
+          "FLUSH_DURABLE": 9,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 135195
+      },
+      "expected": {
+        "keeper_ok": true,
+        "keep_exists": false,
+        "free": 1,
+        "inodes": 3,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "keep_exists": false,
+        "free": 1,
+        "inodes": 3,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "38fa0f73-4fbb-47d6-90c2-2d3bec0dec00",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 0.68,
+        "unix_ms": 1796708669108,
+        "monotonic_ms": 688,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "3f9f712e-e2bc-4070-9700-a99023bf57a3",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 0.73,
+        "unix_ms": 1796708670157,
+        "monotonic_ms": 732,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "fullremove-64-subset-before_data_flush",
+    "pass": true,
+    "details": {
+      "point": "before_data_flush",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "subset",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 5,
+          "FLUSH_DURABLE": 4,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 144641
+      },
+      "expected": {
+        "keeper_ok": true,
+        "keep_exists": true,
+        "free": 0,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "keep_exists": true,
+        "free": 0,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "beaa0b08-1771-4787-90d1-2c1a08943131",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 0.74,
+        "unix_ms": 1796708671169,
+        "monotonic_ms": 744,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "5a63b386-e64c-40de-8969-efc66307902f",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 0.83,
+        "unix_ms": 1796708672261,
+        "monotonic_ms": 835,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "fullremove-64-subset-after_data_flush",
+    "pass": true,
+    "details": {
+      "point": "after_data_flush",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "subset",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 5,
+          "FLUSH_DURABLE": 5,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 133969
+      },
+      "expected": {
+        "keeper_ok": true,
+        "keep_exists": true,
+        "free": 0,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "keep_exists": true,
+        "free": 0,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "c3f252d4-0696-438f-8751-8c90797ba480",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 0.71,
+        "unix_ms": 1796708673139,
+        "monotonic_ms": 712,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "67c593b4-16f0-4bc7-b9b7-98616dca4b03",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 0.75,
+        "unix_ms": 1796708674172,
+        "monotonic_ms": 751,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "fullremove-64-subset-journal_records",
+    "pass": true,
+    "details": {
+      "point": "journal_records",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "subset",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 6,
+          "FLUSH_DURABLE": 6,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 164146
+      },
+      "expected": {
+        "keeper_ok": true,
+        "keep_exists": true,
+        "free": 0,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "keep_exists": true,
+        "free": 0,
+        "inodes": 4,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "03dd84e0-da4c-441d-9861-d2c3cae4ae87",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 0.7,
+        "unix_ms": 1796708676142,
+        "monotonic_ms": 708,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "5bdb1016-ac64-4141-96f2-11417c920c50",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 0.77,
+        "unix_ms": 1796708677190,
+        "monotonic_ms": 770,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "fullremove-64-subset-journal_committed",
+    "pass": true,
+    "details": {
+      "point": "journal_committed",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "subset",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 7,
+          "FLUSH_DURABLE": 7,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 196081
+      },
+      "expected": {
+        "keeper_ok": true,
+        "keep_exists": false,
+        "free": 1,
+        "inodes": 3,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "keep_exists": false,
+        "free": 1,
+        "inodes": 3,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "3bf9bf17-0661-4201-a33e-588b2f9f3cad",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 0.71,
+        "unix_ms": 1796708678145,
+        "monotonic_ms": 718,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "2653d28c-1cac-427a-911b-e7894b4cba19",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 0.71,
+        "unix_ms": 1796708679146,
+        "monotonic_ms": 716,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "fullremove-64-subset-home_first",
+    "pass": true,
+    "details": {
+      "point": "home_first",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "subset",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 7,
+          "FLUSH_DURABLE": 7,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 131487
+      },
+      "expected": {
+        "keeper_ok": true,
+        "keep_exists": false,
+        "free": 1,
+        "inodes": 3,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "keep_exists": false,
+        "free": 1,
+        "inodes": 3,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "e5574ab4-70db-4f24-86e7-2a60894692e5",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 0.74,
+        "unix_ms": 1796708680173,
+        "monotonic_ms": 744,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "ec35a2f7-81fb-4850-91e1-317be2e1c518",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 0.75,
+        "unix_ms": 1796708682179,
+        "monotonic_ms": 751,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "fullremove-64-subset-home_half",
+    "pass": true,
+    "details": {
+      "point": "home_half",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "subset",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 7,
+          "FLUSH_DURABLE": 7,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 144459
+      },
+      "expected": {
+        "keeper_ok": true,
+        "keep_exists": false,
+        "free": 1,
+        "inodes": 3,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "keep_exists": false,
+        "free": 1,
+        "inodes": 3,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "291d2ec8-6cae-439b-811e-04b681f2f8f0",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 1.1,
+        "unix_ms": 1796708683514,
+        "monotonic_ms": 1103,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "7993d5f1-3425-4f82-8c6c-170339ebcf80",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 1.1,
+        "unix_ms": 1796708684501,
+        "monotonic_ms": 1100,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "fullremove-64-subset-home_applied",
+    "pass": true,
+    "details": {
+      "point": "home_applied",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "subset",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 9,
+          "FLUSH_DURABLE": 8,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 237195
+      },
+      "expected": {
+        "keeper_ok": true,
+        "keep_exists": false,
+        "free": 1,
+        "inodes": 3,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "keep_exists": false,
+        "free": 1,
+        "inodes": 3,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "da35eafc-d76a-45cd-818f-841c520642c9",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 0.68,
+        "unix_ms": 1796708686112,
+        "monotonic_ms": 686,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "d3cc7607-3a5f-4192-ad52-ed02b480e7e6",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 0.72,
+        "unix_ms": 1796708687144,
+        "monotonic_ms": 720,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  },
+  {
+    "case": "fullremove-64-subset-journal_cleared",
+    "pass": true,
+    "details": {
+      "point": "journal_cleared",
+      "force_kernel_writeback_without_flush": false,
+      "cut": {
+        "policy": "subset",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 10,
+          "FLUSH_DURABLE": 9,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": 150140
+      },
+      "expected": {
+        "keeper_ok": true,
+        "keep_exists": false,
+        "free": 1,
+        "inodes": 3,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "actual": {
+        "keeper_ok": true,
+        "keep_exists": false,
+        "free": 1,
+        "inodes": 3,
+        "fsck": {
+          "ok": true,
+          "missing": 0,
+          "duplicate": 0,
+          "orphan": 0,
+          "bad_links": 0
+        }
+      },
+      "before_boot": {
+        "ready": true,
+        "boot_id": "a02becc4-ca47-4c2e-920a-e7387f108415",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 0.69,
+        "unix_ms": 1796708688125,
+        "monotonic_ms": 694,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "47ab6b75-755e-4e32-9865-f152f5d4c853",
+        "kernel": "6.12.121-0-virt",
+        "uptime": 0.7,
+        "unix_ms": 1796708689123,
+        "monotonic_ms": 702,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      }
+    }
+  }
+]

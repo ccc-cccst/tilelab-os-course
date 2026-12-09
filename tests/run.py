@@ -98,7 +98,7 @@ class Run:
         dump(self.evidence / "run.json", self.manifest)
         self.tests = []
         hashes = {}
-        for folder in ("include", "src", "web", "tests"):
+        for folder in ("include", "src", "web", "tests", "third_party"):
             for path in (ROOT / folder).rglob("*"):
                 if path.is_file() and path.suffix in (".c", ".cpp", ".h", ".js", ".html", ".css", ".py"):
                     hashes[str(path.relative_to(ROOT))] = hashlib.sha256(path.read_bytes()).hexdigest()
@@ -158,11 +158,12 @@ class Run:
             raise AssertionError("; ".join(shutdown_errors))
 
 class Server:
-    def __init__(self, run, name="server", ipc="socket", workers=4, delay=0, timeout=5000, speculative=False, policy="priority", disk=None, disk_mb=128, aging_ms=1000, environment=None):
+    def __init__(self, run, name="server", ipc="socket", workers=4, delay=0, timeout=5000, speculative=False, policy="priority", disk=None, disk_mb=128, aging_ms=1000, environment=None, group_tiles=4):
         self.run, self.name, self.proc = run, name, None
         self.disk = disk or run.temp / (name + ".img")
         self.ipc, self.workers, self.delay, self.timeout, self.speculative, self.policy = ipc, workers, delay, timeout, speculative, policy
         self.disk_mb,self.aging_ms,self.environment=disk_mb,aging_ms,environment or {}
+        self.group_tiles=group_tiles
         self.worker_pids, self.tokens, self.log_files = set(), {}, []
         self.pool_checks = []
         with socket.socket() as s:
@@ -174,7 +175,7 @@ class Server:
         self.log_files.append(logfile)
         command = [str(BIN), "--disk", str(self.disk), "--disk-mb", str(self.disk_mb), "--web", str(ROOT / "web"),
                    "--port", str(self.port), "--workers", str(self.workers), "--delay", str(self.delay),
-                   "--timeout", str(self.timeout), "--ipc", self.ipc, "--policy", self.policy, "--cache", "16", "--aging-ms",str(self.aging_ms)]
+                   "--timeout", str(self.timeout), "--ipc", self.ipc, "--policy", self.policy, "--cache", "16", "--aging-ms",str(self.aging_ms),"--group-tiles",str(self.group_tiles)]
         if self.speculative:
             command.append("--speculative")
         self.run.manifest["commands"].append(command)

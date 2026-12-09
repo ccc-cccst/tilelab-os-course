@@ -1,0 +1,138 @@
+[
+  {
+    "case": "same-kernel-reboot-socket-powercut",
+    "pass": true,
+    "details": {
+      "before_boot": {
+        "boot_id": "54753d80-e50f-4f88-bcff-3c04d23dc9e5",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 14.46,
+        "unix_ms": 1796708545824,
+        "monotonic_ms": 14467,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "fea04d8c-a1b5-4006-9218-0f7d02bc577e",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 0.75,
+        "unix_ms": 1796708546179,
+        "monotonic_ms": 754,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "data_recovered": true,
+      "fsck": {
+        "ok": true,
+        "missing": 0,
+        "duplicate": 0,
+        "orphan": 0,
+        "bad_links": 0
+      },
+      "attempt_epoch_not_reused": true,
+      "negative_cross_boot_intervals": [],
+      "cut": {
+        "policy": "subset",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 105,
+          "FLUSH_DURABLE": 81,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": null
+      }
+    }
+  },
+  {
+    "case": "same-kernel-reboot-socket-powercut/timing",
+    "pass": true,
+    "details": {
+      "negative_cross_boot_intervals": [],
+      "clock_domain_problems": [],
+      "completed_history_preserved": true,
+      "recovered_job_timing": {
+        "submitted": 1796708545702,
+        "completed": 1796708546797,
+        "submitted_boot_id": "54753d80-e50f-4f88-bcff-3c04d23dc9e5",
+        "completed_boot_id": "fea04d8c-a1b5-4006-9218-0f7d02bc577e",
+        "duration_ms": null,
+        "timing_status": "cross_boot"
+      },
+      "contract_note": "UTC display stamps, boot-scoped monotonic durations; cross-boot totals and unobserved ends are explicitly unknown"
+    }
+  },
+  {
+    "case": "same-kernel-reboot-shm-powercut",
+    "pass": true,
+    "details": {
+      "before_boot": {
+        "boot_id": "30dae905-727d-4e36-8759-461df365e77d",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 13.63,
+        "unix_ms": 1796708561062,
+        "monotonic_ms": 13632,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "after_boot": {
+        "ready": true,
+        "boot_id": "1c76d298-8532-4941-93ae-c11e43213516",
+        "kernel": "6.18.67-0-virt",
+        "uptime": 0.79,
+        "unix_ms": 1796708562219,
+        "monotonic_ms": 791,
+        "binary_sha256": "af7acb29b3ba1b1a535dfb5ca1b3aad68ef51dc3d865cc10c6d13c0e14a4950a"
+      },
+      "data_recovered": true,
+      "fsck": {
+        "ok": true,
+        "missing": 0,
+        "duplicate": 0,
+        "orphan": 0,
+        "bad_links": 0
+      },
+      "attempt_epoch_not_reused": true,
+      "negative_cross_boot_intervals": [],
+      "cut": {
+        "policy": "subset",
+        "pending_sectors_before_cut": 0,
+        "sectors_persisted_at_cut": 0,
+        "sectors_discarded": 0,
+        "counts": {
+          "CONNECTED": 1,
+          "READ": 42,
+          "WRITE": 105,
+          "FLUSH_DURABLE": 81,
+          "POWER_CUT": 1
+        },
+        "qemu_exit": -9,
+        "guest_RAM_discarded": true,
+        "normal_shutdown": false,
+        "cut_marker_to_guest_freeze_ns": null
+      }
+    }
+  },
+  {
+    "case": "same-kernel-reboot-shm-powercut/timing",
+    "pass": true,
+    "details": {
+      "negative_cross_boot_intervals": [],
+      "clock_domain_problems": [],
+      "completed_history_preserved": true,
+      "recovered_job_timing": {
+        "submitted": 1796708560938,
+        "completed": 1796708562763,
+        "submitted_boot_id": "30dae905-727d-4e36-8759-461df365e77d",
+        "completed_boot_id": "1c76d298-8532-4941-93ae-c11e43213516",
+        "duration_ms": null,
+        "timing_status": "cross_boot"
+      },
+      "contract_note": "UTC display stamps, boot-scoped monotonic durations; cross-boot totals and unobserved ends are explicitly unknown"
+    }
+  }
+]

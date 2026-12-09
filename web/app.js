@@ -3,6 +3,7 @@ const $ = id => document.getElementById(id);
 let token=sessionStorage.getItem('tilelab-token'), snapshot=null, selected=null, tileId=0, uploadBytes=null;
 let sourceImage=null, tileImages=new Map(), pendingTiles=new Map(), selectionEpoch=0, diskState=null, controlsReady=false;
 let completedImage=null, completedRequest=null;
+let submitting=false;
 const names={gray:'灰度化',invert:'反色',blur:'高斯模糊'}, statuses={RUNNING:'处理中',COMPLETED:'已完成',FAILED:'失败'};
 async function api(path,options={}) {
   const headers=new Headers(options.headers||{});if(token)headers.set('Authorization',`Bearer ${token}`);
@@ -36,9 +37,15 @@ function render(){
   }
   if(!snapshot.jobs.length)$('jobs').append(element('p','尚无作业，先上传图片或生成示例图。'));
   const j=currentJob();$('download').disabled=j?.status!=='COMPLETED';$('canvas-empty').hidden=!!j;
+  const unavailable=!!snapshot.fs.needs_remount;
+  $('storage-error').hidden=!unavailable;
+  $('delete-job').disabled=unavailable||!j||j.status==='RUNNING'||snapshot.workers.some(w=>w.job===j?.id);
+  $('submit').disabled=unavailable||submitting;
+  for(const id of ['apply-config','backup','restore','fsck','xray'])$(id).disabled=unavailable;
+  if(unavailable){$('connection').textContent=`${snapshot.user} · 存储故障`;$('connection').className='';$('download').disabled=true;}
   $('image-title').textContent=j?`作业 ${j.id} · ${names[j.operation]}`:'图像处理画布';$('image-detail').textContent=j?`${j.width} × ${j.height} · ${j.done}/${j.total} 图块已提交${j.error?' · '+j.error:''}`:'上传图像后，可观察每个图块的实际处理进度。';
   const choices=$('tile-select');if(j&&(choices.options.length!==j.tiles.length||choices.dataset.job!==String(j.id))){choices.replaceChildren(...j.tiles.map(t=>{const o=element('option',`#${t.id} (${t.x},${t.y})`);o.value=t.id;return o;}));choices.dataset.job=j.id;}else if(!j)choices.replaceChildren();choices.value=tileId;
-  drawImage();renderHistory();renderWorkers();renderQueues();drawTimeline();renderEvents();
+  if(!unavailable)drawImage();renderHistory();renderWorkers();renderQueues();drawTimeline();renderEvents();
 }
 function drawImage(){
   const j=currentJob(),canvas=$('image'),ctx=canvas.getContext('2d');if(!j){ctx.clearRect(0,0,canvas.width,canvas.height);return;}
@@ -72,7 +79,7 @@ function renderHistory(){
   }
   if(!t.attempts.length)root.append(element('p','等待派发。'));
 }
-function renderWorkers(){const root=$('workers');root.replaceChildren();for(const w of snapshot.workers){const box=element('div',undefined,'worker');box.append(element('strong',`PID ${w.pid}`),element('span',`${w.state}${w.job?` · J${w.job}/T${w.tile}`:''}`));if(snapshot.admin){const kill=element('button','终止','danger');kill.disabled=w.state!=='BUSY';kill.onclick=async()=>{try{await api(`/api/kill?pid=${w.pid}`,{method:'POST',body:''});notice(`已向 PID ${w.pid} 发送 SIGKILL，等待服务端回收和重派。`);}catch(e){notice(e.message);}};box.append(kill);}root.append(box);}if(!snapshot.workers.length)root.append(element('p','当前没有处理本人作业的工作进程。'));}
+function renderWorkers(){const root=$('workers');root.replaceChildren();for(const w of snapshot.workers){const box=element('div',undefined,'worker');box.append(element('strong',`PID ${w.pid}`),element('span',`${w.state}${w.job?` · J${w.job}/T${w.tile}`:''}`));if(snapshot.admin){const kill=element('button','终止','danger');kill.disabled=!!snapshot.fs.needs_remount||w.state!=='BUSY';kill.onclick=async()=>{try{await api(`/api/kill?pid=${w.pid}`,{method:'POST',body:''});notice(`已向 PID ${w.pid} 发送 SIGKILL，等待服务端回收和重派。`);}catch(e){notice(e.message);}};box.append(kill);}root.append(box);}if(!snapshot.workers.length)root.append(element('p','当前没有处理本人作业的工作进程。'));}
 function renderQueues(){for(const [priority,id]of[['high','high-queue'],['normal','normal-queue']]){const root=$(id);root.replaceChildren();const queue=snapshot.queue.filter(t=>t.priority===priority);for(const t of queue.slice(0,80))root.append(element('span',`J${t.job}/T${t.tile}`,priority));if(!queue.length)root.append(element('p','队列为空'));if(queue.length>80)root.append(element('span',`还有 ${queue.length-80} 块`));}}
 function drawTimeline(){
   const canvas=$('timeline'),ctx=canvas.getContext('2d');let records=[];
@@ -99,11 +106,15 @@ $('username').onchange=()=>{$('password').value=$('username').value+'123';};
 $('login-form').onsubmit=async event=>{event.preventDefault();try{const response=await api('/api/login',{method:'POST',body:new URLSearchParams({user:$('username').value,password:$('password').value})});const result=await response.json();token=result.token;sessionStorage.setItem('tilelab-token',token);snapshot=null;selected=null;controlsReady=false;clearImages();$('login').close();$('login-error').textContent='';notice('');}catch(e){$('login-error').textContent=e.message;}};
 $('account').onclick=showLogin;
 $('sample').onclick=()=>{const width=769,height=513,pixels=new Uint8Array(width*height*3);for(let y=0;y<height;y++)for(let x=0;x<width;x++){const i=(y*width+x)*3;pixels[i]=Math.floor(x/width*255);pixels[i+1]=Math.floor(y/height*255);pixels[i+2]=(Math.floor(x/32)+Math.floor(y/32))%2?225:35;}uploadBytes=new Blob([`P6\n${width} ${height}\n255\n`,pixels]);$('file-name').textContent=`示例图 ${width} × ${height}，包含跨块边界纹理。`;notice('示例图已准备，可选择算子和优先级后提交。');};
-$('file').onchange=async()=>{const file=$('file').files[0];if(!file)return;uploadBytes=null;try{if(file.name.toLowerCase().endsWith('.ppm'))uploadBytes=file;else{const im=await createImageBitmap(file);if(im.width>8192||im.height>8192||im.width*im.height>24*1024*1024){im.close();throw new Error('图片超出 8192 边长或 24M 像素限制。');}const canvas=document.createElement('canvas');canvas.width=im.width;canvas.height=im.height;const ctx=canvas.getContext('2d');ctx.drawImage(im,0,0);const rgba=ctx.getImageData(0,0,im.width,im.height).data,rgb=new Uint8Array(im.width*im.height*3);for(let i=0,j=0;i<rgba.length;i+=4){rgb[j++]=rgba[i];rgb[j++]=rgba[i+1];rgb[j++]=rgba[i+2];}uploadBytes=new Blob([`P6\n${im.width} ${im.height}\n255\n`,rgb]);im.close();}$('file-name').textContent=file.name;}catch(e){notice(e.message);}};
-$('upload').onsubmit=async event=>{event.preventDefault();if(!uploadBytes){notice('请先选择图片或生成示例图。');return;}$('submit').disabled=true;try{const result=await(await api(`/api/jobs?op=${$('operation').value}&priority=${$('priority').value}`,{method:'POST',body:uploadBytes})).json();selected=result.job;clearImages();notice(`作业 ${result.job} 已提交。`);snapshot=await(await api('/api/state')).json();await selectJob(result.job);}catch(e){notice(e.message);}finally{$('submit').disabled=false;}};
+$('file').onchange=async()=>{const file=$('file').files[0];if(!file)return;uploadBytes=null;try{if(/\.(ppm|bmp|png|jpe?g)$/i.test(file.name))uploadBytes=file;else{const im=await createImageBitmap(file);if(im.width>8192||im.height>8192||im.width*im.height>24*1024*1024){im.close();throw new Error('图片超出 8192 边长或 24M 像素限制。');}const canvas=document.createElement('canvas');canvas.width=im.width;canvas.height=im.height;const ctx=canvas.getContext('2d');ctx.drawImage(im,0,0);const rgba=ctx.getImageData(0,0,im.width,im.height).data,rgb=new Uint8Array(im.width*im.height*3);for(let i=0,j=0;i<rgba.length;i+=4){rgb[j++]=rgba[i];rgb[j++]=rgba[i+1];rgb[j++]=rgba[i+2];}uploadBytes=new Blob([`P6\n${im.width} ${im.height}\n255\n`,rgb]);im.close();}$('file-name').textContent=file.name;}catch(e){notice(e.message);}};
+$('upload').onsubmit=async event=>{event.preventDefault();if(!uploadBytes){notice('请先选择图片或生成示例图。');return;}submitting=true;$('submit').disabled=true;try{const result=await(await api(`/api/jobs?op=${$('operation').value}&priority=${$('priority').value}`,{method:'POST',body:uploadBytes})).json();selected=result.job;clearImages();notice(`作业 ${result.job} 已提交。`);snapshot=await(await api('/api/state')).json();await selectJob(result.job);}catch(e){notice(e.message);}finally{submitting=false;$('submit').disabled=!!snapshot?.fs.needs_remount;}};
 $('tile-select').onchange=()=>{tileId=Number($('tile-select').value);drawImage();renderHistory();};
 $('image').onclick=event=>{const j=currentJob();if(!j)return;const r=$('image').getBoundingClientRect(),x=(event.clientX-r.left)/r.width*j.width,y=(event.clientY-r.top)/r.height*j.height;const t=j.tiles.find(t=>x>=t.x&&x<t.x+t.w&&y>=t.y&&y<t.y+t.h);if(t){tileId=t.id;$('tile-select').value=tileId;drawImage();renderHistory();}};
 $('download').onclick=async()=>{try{const blob=await(await api(`/api/result?job=${selected}`)).blob(),url=URL.createObjectURL(blob),link=element('a');link.href=url;link.download=`job_${selected}.bmp`;link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}catch(e){notice(e.message);}};
+$('delete-job').onclick=async()=>{
+  const j=currentJob();if(!j||!confirm(`删除作业 ${j.id} 的原图、图块、结果和历史？已有备份仍可恢复这些数据。`))return;
+  try{await api(`/api/jobs/delete?job=${j.id}`,{method:'POST',body:''});selected=null;clearImages();diskState=null;$('disk').getContext('2d').clearRect(0,0,$('disk').width,$('disk').height);$('disk-file').replaceChildren();$('inode-detail').textContent='';snapshot=await(await api('/api/state')).json();render();notice(`作业 ${j.id} 已删除并回收空间。`);}catch(e){notice(e.message);}
+};
 $('delay').oninput=()=>{$('delay-value').textContent=$('delay').value+' ms';};
 $('apply-config').onclick=async()=>{try{await api(`/api/config?policy=${$('policy').value}&delay=${$('delay').value}&cache=${$('cache').value}&aging_ms=${$('aging').value}`,{method:'POST',body:''});notice('配置已应用，正在运行的图块继续执行。');}catch(e){notice(e.message);}};
 for(const id of ['backup','restore'])$(id).onclick=async()=>{try{await api(`/api/${id}`,{method:'POST',body:''});if(id==='restore'){selected=null;clearImages();}notice(id==='backup'?'已创建一致性磁盘备份。':'备份已恢复，历史作业已重新读取。');}catch(e){notice(e.message);}};

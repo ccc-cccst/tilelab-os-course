@@ -1,0 +1,10 @@
+{
+  "purpose": "Independent libjpeg grayscale JPEG decode fixture",
+  "size": [
+    33,
+    31
+  ],
+  "decoded_gray": 87,
+  "invert_rgb": 168,
+  "sha256": "33426fa5fe47794767908941a32c3b432af0dc8f0d88492b36991ff666c602f5"
+}

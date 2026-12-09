@@ -5,13 +5,14 @@
 <header><div><strong>TileLab</strong><span>并行图像处理与故障恢复</span></div><div><span id="connection">等待登录</span><button id="account" type="button">切换账号</button></div></header>
 <main>
 <div id="notice" role="status" aria-live="polite"></div>
+<div id="storage-error" role="alert" hidden>存储写入失败，当前服务已停止接收操作。请停止并重新启动服务，由日志恢复磁盘后再继续。</div>
 <section class="workspace">
 <aside>
 <form id="upload"><h1>提交图像作业</h1><label class="file">选择图片<input id="file" type="file" accept="image/*,.ppm"></label><p id="file-name">也可以先生成一张示例图。</p><button type="button" id="sample" class="secondary">生成示例图</button><label>处理操作<select id="operation"><option value="gray">灰度化 Grayscale</option><option value="invert">反色 Invert</option><option value="blur">高斯模糊 Gaussian 5×5</option></select></label><label>作业优先级<select id="priority"><option value="normal">普通 Normal</option><option value="high">高 High</option></select></label><button id="submit">提交作业</button></form>
 <div class="job-list"><h2>作业记录</h2><div id="jobs"><p>登录后查看作业。</p></div></div>
 </aside>
 <div class="image-workspace">
-<section class="surface image-panel"><div class="section-title"><div><h2 id="image-title">图像处理画布</h2><p id="image-detail">上传图像后，可观察每个图块的实际处理进度。</p></div><button id="download" disabled>下载结果</button></div><div class="canvas-wrap"><canvas id="image" width="768" height="480" aria-label="图像图块状态，选择下方图块编号查看执行历史"></canvas><p id="canvas-empty">选择或提交一个作业</p></div><div class="legend"><span class="waiting">等待</span><span class="running">计算中</span><span class="completed">已提交</span><span class="retry">重试</span></div></section>
+<section class="surface image-panel"><div class="section-title"><div><h2 id="image-title">图像处理画布</h2><p id="image-detail">上传图像后，可观察每个图块的实际处理进度。</p></div><div><button id="download" disabled>下载结果</button> <button id="delete-job" class="danger" disabled>删除作业</button></div></div><div class="canvas-wrap"><canvas id="image" width="768" height="480" aria-label="图像图块状态，选择下方图块编号查看执行历史"></canvas><p id="canvas-empty">选择或提交一个作业</p></div><div class="legend"><span class="waiting">等待</span><span class="running">计算中</span><span class="completed">已提交</span><span class="retry">重试</span></div></section>
 <section class="surface inspector"><div class="section-title"><h2>单块执行历史</h2><label class="inline">图块<select id="tile-select" aria-label="选择图块"></select></label></div><div id="history"><p>点击画布中的图块，查看 PID、时间和执行结果。</p></div></section>
 </div>
 </section>

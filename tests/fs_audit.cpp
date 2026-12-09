@@ -138,6 +138,7 @@ int main(int argc, char **argv) {
             check_blocked = blocked([&] { (void)fs.check(); });
             sync_blocked = blocked([&] { fs.sync(); });
             const std::vector<std::pair<std::string, bool>> guards = {
+                {"remove_tree", blocked([&] { fs.remove_tree("/created"); })},
                 {"exists", blocked([&] { (void)fs.exists("/created"); })},
                 {"list", blocked([&] { (void)fs.list("/"); })},
                 {"usage", blocked([&] { (void)fs.usage("/"); })},

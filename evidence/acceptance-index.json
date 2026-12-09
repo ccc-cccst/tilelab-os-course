@@ -4,6 +4,12 @@
   "entrypoint": "docs/ACCEPTANCE.md",
   "records": [
     {
+      "id": "improvements-20261209",
+      "record": "docs/IMPROVEMENTS_ACCEPTANCE_2026-12-09.md",
+      "summary": "evidence/improvements-20261209/receipt.json",
+      "verifier": "tests/acceptance_receipt.py"
+    },
+    {
       "id": "timing-fix",
       "record": "docs/TIMING_FIX_ACCEPTANCE_2026-12-08.md",
       "manifest": "evidence/boot-time-fix-20261208/manifest.json",
@@ -29,9 +35,9 @@
   ],
   "policy": "Each conclusion belongs to its recorded source snapshot. Live reports and raw evidence remain at their original paths.",
   "current": {
-    "id": "timing-fix",
-    "record": "docs/TIMING_FIX_ACCEPTANCE_2026-12-08.md",
-    "summary": "evidence/boot-time-fix-20261208/artifacts/final-audit.json",
+    "id": "improvements-20261209",
+    "record": "docs/IMPROVEMENTS_ACCEPTANCE_2026-12-09.md",
+    "summary": "evidence/improvements-20261209/receipt.json",
     "status": "PASS"
   }
 }

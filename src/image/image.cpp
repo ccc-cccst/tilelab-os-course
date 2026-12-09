@@ -4,6 +4,7 @@
 #include <cstring>
 #include <limits>
 namespace oslab {
+Image decode_compressed(const Bytes &encoded);
 namespace {
 uint16_t get16(const Bytes &b, size_t o) {
     if (o + 2 > b.size())
@@ -81,8 +82,11 @@ Image decode_image(const Bytes &b) {
                 for (uint32_t c = 0; c < 3; ++c)
                     im.pixels[(size_t(y) * w + x) * 3 + c] =
                         b[off + size_t(h < 0 ? y : im.height - 1 - y) * stride + x * 3 + 2 - c];
-    } else
-        throw Error(22, "upload BMP/PPM or use browser conversion");
+    } else if ((b.size() >= 8 && b[0] == 137 && b[1] == 'P' && b[2] == 'N' && b[3] == 'G') ||
+               (b.size() >= 3 && b[0] == 255 && b[1] == 216 && b[2] == 255))
+        return decode_compressed(b);
+    else
+        throw Error(22, "upload PNG, JPEG, BMP or PPM");
     return im;
 }
 Bytes encode_bmp(const Image &im) {

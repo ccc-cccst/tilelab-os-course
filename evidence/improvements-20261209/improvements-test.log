@@ -1,0 +1,25 @@
+g++ -Iinclude -D_GNU_SOURCE -std=c++17 -O2 -g -Wall -Wextra -Wpedantic -Werror -pthread src/common.cpp src/fs/fs.cpp src/image/image.cpp src/image/codecs.cpp src/scheduler.cpp src/worker/worker.cpp src/server/server.cpp src/main.cpp -pthread -o build/oslab
+g++ -Iinclude -D_GNU_SOURCE -std=c++17 -O2 -g -Wall -Wextra -Wpedantic -Werror -pthread src/common.cpp src/fs/fs.cpp tests/fs_lifecycle.cpp -pthread -o build/fs_lifecycle
+cc -shared -fPIC -Wall -Wextra -Werror tests/service_fault.c -o build/service_fault.so
+python3 -B tests/improvements.py
+PASS 78 format/group/delete crash windows; full-disk tree deletion cache=0/1/64; corrupted images preserved
+VERIFY delete-socket/job1: Max Pixel Diff = 0; SHA-256 Match 353cd082ba5cf5529b3fe448e16ace1a6e861f666d01864fd6dd52e6f0901c26
+VERIFY delete-shm/job1: Max Pixel Diff = 0; SHA-256 Match 353cd082ba5cf5529b3fe448e16ace1a6e861f666d01864fd6dd52e6f0901c26
+VERIFY health-failure/job1: Max Pixel Diff = 0; SHA-256 Match 402b1c165888504a0f5c830283015a670c99b27fd20a1aa720755c0ab730dd84
+PASS dual-IPC owner/admin deletion, active-job rejection, free space/ID persistence; real EIO readiness 503 and recovery
+PASS native PNG/JPEG HTTP upload, independent exact pixels, malformed input rejection
+{'ipc': 'socket', 'group': 1, 'repeat': 0, 'elapsed_ms': 1019.5512079999993, 'max_batch': 4, 'transactions': 258, 'journal_records': 1277, 'sync_calls': 1290}
+{'ipc': 'socket', 'group': 1, 'repeat': 1, 'elapsed_ms': 1026.2234550000003, 'max_batch': 2, 'transactions': 259, 'journal_records': 1296, 'sync_calls': 1295}
+{'ipc': 'socket', 'group': 1, 'repeat': 2, 'elapsed_ms': 1051.0556380000012, 'max_batch': 4, 'transactions': 258, 'journal_records': 1277, 'sync_calls': 1290}
+{'ipc': 'socket', 'group': 4, 'repeat': 0, 'elapsed_ms': 1104.1312969999985, 'max_batch': 4, 'transactions': 132, 'journal_records': 667, 'sync_calls': 660}
+{'ipc': 'socket', 'group': 4, 'repeat': 1, 'elapsed_ms': 1106.8173670000015, 'max_batch': 4, 'transactions': 132, 'journal_records': 667, 'sync_calls': 660}
+{'ipc': 'socket', 'group': 4, 'repeat': 2, 'elapsed_ms': 1080.0120320000062, 'max_batch': 4, 'transactions': 132, 'journal_records': 667, 'sync_calls': 660}
+{'ipc': 'shm', 'group': 1, 'repeat': 0, 'elapsed_ms': 1020.1082549999967, 'max_batch': 2, 'transactions': 259, 'journal_records': 1296, 'sync_calls': 1295}
+{'ipc': 'shm', 'group': 1, 'repeat': 1, 'elapsed_ms': 1027.5487760000033, 'max_batch': 2, 'transactions': 259, 'journal_records': 1296, 'sync_calls': 1295}
+{'ipc': 'shm', 'group': 1, 'repeat': 2, 'elapsed_ms': 1029.8119720000045, 'max_batch': 2, 'transactions': 259, 'journal_records': 1296, 'sync_calls': 1295}
+{'ipc': 'shm', 'group': 4, 'repeat': 0, 'elapsed_ms': 1061.5034440000031, 'max_batch': 4, 'transactions': 132, 'journal_records': 667, 'sync_calls': 660}
+{'ipc': 'shm', 'group': 4, 'repeat': 1, 'elapsed_ms': 1052.1208079999979, 'max_batch': 4, 'transactions': 132, 'journal_records': 667, 'sync_calls': 660}
+{'ipc': 'shm', 'group': 4, 'repeat': 2, 'elapsed_ms': 1050.4437469999957, 'max_batch': 4, 'transactions': 132, 'journal_records': 667, 'sync_calls': 660}
+PASS 12 controlled 4K samples: group=1/4, socket/shm, three repeats; exact SHA and reduced barriers
+CLEANUP /tmp/oslab-stageimprovements-0209hgp1: 2157969408 logical bytes; 957657088 allocated bytes (tmpfs)
+EVIDENCE /mnt/d/大三上/课程/操作系统os/操作系统实训/code/evidence/stageimprovements-20261209-102526-531

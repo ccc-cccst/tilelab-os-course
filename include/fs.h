@@ -55,6 +55,7 @@ class FileSystem {
     bool exists(const std::string &path);
     std::vector<std::string> list(const std::string &path);
     void remove(const std::string &path);
+    void remove_tree(const std::string &path);
     void sync();
     void cache_capacity(size_t blocks);
     void cache_reset_stats();

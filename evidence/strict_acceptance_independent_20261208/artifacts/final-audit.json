@@ -1,0 +1,275 @@
+{
+  "time": "2026-12-08T11:55:13.365427+08:00",
+  "verdict": "PASS",
+  "source_capture": "2026-12-08T11:34:13.1324407+08:00",
+  "source_files_verified": 46,
+  "runtime_matches_current_workspace": true,
+  "nonruntime_files_changed_since_capture": [
+    "tests\\cleanup_owned.py",
+    "tests\\final_audit.py",
+    "tests\\fs_gate.py",
+    "tests\\patch_baseline.py",
+    "tests\\patch_regressions.py",
+    "tests\\plot_metrics.py",
+    "tests\\run.py",
+    "tests\\unit.cpp",
+    "docs\\ACCEPTANCE_AUDIT_2026-12-08.md",
+    "docs\\ARCHITECTURE.md",
+    "docs\\CONTRACTS.md",
+    "docs\\PROGRESS.md",
+    "Makefile",
+    "README.md"
+  ],
+  "grouped_cases": 129,
+  "passed": 129,
+  "failed": 0,
+  "phase_summary": [
+    {
+      "phase": "filesystem",
+      "passed": 42,
+      "failed": 0,
+      "grouped_cases": 42
+    },
+    {
+      "phase": "injection",
+      "passed": 20,
+      "failed": 0,
+      "grouped_cases": 20
+    },
+    {
+      "phase": "baseline",
+      "passed": 1,
+      "failed": 0,
+      "grouped_cases": 1
+    },
+    {
+      "phase": "causal",
+      "passed": 10,
+      "failed": 0,
+      "grouped_cases": 10
+    },
+    {
+      "phase": "business",
+      "passed": 18,
+      "failed": 0,
+      "grouped_cases": 18
+    },
+    {
+      "phase": "disk",
+      "passed": 10,
+      "failed": 0,
+      "grouped_cases": 10
+    },
+    {
+      "phase": "submission",
+      "passed": 20,
+      "failed": 0,
+      "grouped_cases": 20
+    },
+    {
+      "phase": "steady",
+      "passed": 2,
+      "failed": 0,
+      "grouped_cases": 2
+    },
+    {
+      "phase": "performance",
+      "passed": 1,
+      "failed": 0,
+      "grouped_cases": 1
+    },
+    {
+      "phase": "browser",
+      "passed": 4,
+      "failed": 0,
+      "grouped_cases": 4
+    },
+    {
+      "phase": "benchmarks",
+      "passed": 1,
+      "failed": 0,
+      "grouped_cases": 1
+    }
+  ],
+  "filesystem_crash_boundary_cases": 424,
+  "representative_eio_cases": 110,
+  "short_write_cases": 12,
+  "independent_image_verifications": 411,
+  "worker_kills_causally_confirmed": 100,
+  "causal_recovery_jobs_verified": 80,
+  "causal_recovery_tiles_verified": 1080,
+  "steady_jobs_verified": 227,
+  "sanitizer_errors": [],
+  "live_owned_binaries": [],
+  "registered_cache_directories_checked": 50,
+  "all_registered_cache_directories_removed": true,
+  "tmpfs_memory_bytes_released": 2162970624,
+  "test_disk_cache_bytes_released": 0,
+  "compressed_evidence_disk_bytes_released": 935387136,
+  "compression_records": [
+    {
+      "original": "/mnt/c/Users/c/.codex/visualizations/2026/12/08/01a253a2-36d9-7d11-9781-d294f336c6ce/strict_acceptance_latest/snapshot/evidence/stagestrict-business-v2-20261208-113744-2399/failures/shm-tile_and_metadata-after-header/disk.img",
+      "retained": "/mnt/c/Users/c/.codex/visualizations/2026/12/08/01a253a2-36d9-7d11-9781-d294f336c6ce/strict_acceptance_latest/snapshot/evidence/stagestrict-business-v2-20261208-113744-2399/failures/shm-tile_and_metadata-after-header/disk.img.gz",
+      "sha256_uncompressed": "48ecf1c72ee532f8862404cacb6afc9ed4582a991c616b6e0f6285114164617b",
+      "logical_bytes": 134217728,
+      "compressed_bytes": 589816,
+      "disk_bytes_released": 133627904,
+      "original_allocated_bytes": 134217728,
+      "compressed_allocated_bytes": 589824,
+      "roundtrip_verified": true
+    },
+    {
+      "original": "/mnt/c/Users/c/.codex/visualizations/2026/12/08/01a253a2-36d9-7d11-9781-d294f336c6ce/strict_acceptance_latest/snapshot/evidence/stagestrict-business-v2-20261208-113744-2399/failures/shm-tile_and_metadata-before-header/disk.img",
+      "retained": "/mnt/c/Users/c/.codex/visualizations/2026/12/08/01a253a2-36d9-7d11-9781-d294f336c6ce/strict_acceptance_latest/snapshot/evidence/stagestrict-business-v2-20261208-113744-2399/failures/shm-tile_and_metadata-before-header/disk.img.gz",
+      "sha256_uncompressed": "95a45453383ca6fb7851d6aba9799bb5203099356c1b97cadd877407252d5259",
+      "logical_bytes": 134217728,
+      "compressed_bytes": 589792,
+      "disk_bytes_released": 133627904,
+      "original_allocated_bytes": 134217728,
+      "compressed_allocated_bytes": 589824,
+      "roundtrip_verified": true
+    },
+    {
+      "original": "/mnt/c/Users/c/.codex/visualizations/2026/12/08/01a253a2-36d9-7d11-9781-d294f336c6ce/strict_acceptance_latest/snapshot/evidence/stagestrict-business-v2-20261208-113744-2399/failures/shm-tile_and_metadata-transaction-complete/disk.img",
+      "retained": "/mnt/c/Users/c/.codex/visualizations/2026/12/08/01a253a2-36d9-7d11-9781-d294f336c6ce/strict_acceptance_latest/snapshot/evidence/stagestrict-business-v2-20261208-113744-2399/failures/shm-tile_and_metadata-transaction-complete/disk.img.gz",
+      "sha256_uncompressed": "d36cec01df8c80f3f55e4b418f421c324c405b3fc64fd520b451baa840583de9",
+      "logical_bytes": 134217728,
+      "compressed_bytes": 589849,
+      "disk_bytes_released": 133623808,
+      "original_allocated_bytes": 134217728,
+      "compressed_allocated_bytes": 593920,
+      "roundtrip_verified": true
+    },
+    {
+      "original": "/mnt/c/Users/c/.codex/visualizations/2026/12/08/01a253a2-36d9-7d11-9781-d294f336c6ce/strict_acceptance_latest/snapshot/evidence/stagestrict-business-v2-20261208-113744-2399/failures/socket-tile_and_metadata-after-header/disk.img",
+      "retained": "/mnt/c/Users/c/.codex/visualizations/2026/12/08/01a253a2-36d9-7d11-9781-d294f336c6ce/strict_acceptance_latest/snapshot/evidence/stagestrict-business-v2-20261208-113744-2399/failures/socket-tile_and_metadata-after-header/disk.img.gz",
+      "sha256_uncompressed": "d90144aebf99673ed039a57a0160600428e35f5c69f6b2bd584a63cc0af3154b",
+      "logical_bytes": 134217728,
+      "compressed_bytes": 589812,
+      "disk_bytes_released": 133627904,
+      "original_allocated_bytes": 134217728,
+      "compressed_allocated_bytes": 589824,
+      "roundtrip_verified": true
+    },
+    {
+      "original": "/mnt/c/Users/c/.codex/visualizations/2026/12/08/01a253a2-36d9-7d11-9781-d294f336c6ce/strict_acceptance_latest/snapshot/evidence/stagestrict-business-v2-20261208-113744-2399/failures/socket-tile_and_metadata-before-header/disk.img",
+      "retained": "/mnt/c/Users/c/.codex/visualizations/2026/12/08/01a253a2-36d9-7d11-9781-d294f336c6ce/strict_acceptance_latest/snapshot/evidence/stagestrict-business-v2-20261208-113744-2399/failures/socket-tile_and_metadata-before-header/disk.img.gz",
+      "sha256_uncompressed": "e770af009a8ce49a171311efd5d401c0e7c251f0d53b37ef0e82a583f6939f0a",
+      "logical_bytes": 134217728,
+      "compressed_bytes": 589794,
+      "disk_bytes_released": 133627904,
+      "original_allocated_bytes": 134217728,
+      "compressed_allocated_bytes": 589824,
+      "roundtrip_verified": true
+    },
+    {
+      "original": "/mnt/c/Users/c/.codex/visualizations/2026/12/08/01a253a2-36d9-7d11-9781-d294f336c6ce/strict_acceptance_latest/snapshot/evidence/stagestrict-business-v2-20261208-113744-2399/failures/socket-tile_and_metadata-transaction-complete/disk.img",
+      "retained": "/mnt/c/Users/c/.codex/visualizations/2026/12/08/01a253a2-36d9-7d11-9781-d294f336c6ce/strict_acceptance_latest/snapshot/evidence/stagestrict-business-v2-20261208-113744-2399/failures/socket-tile_and_metadata-transaction-complete/disk.img.gz",
+      "sha256_uncompressed": "766a76e4c862bca567e8c57dd333bd0ab04f8c02b85936c98d9dce547d9c5ad9",
+      "logical_bytes": 134217728,
+      "compressed_bytes": 589853,
+      "disk_bytes_released": 133623808,
+      "original_allocated_bytes": 134217728,
+      "compressed_allocated_bytes": 593920,
+      "roundtrip_verified": true
+    },
+    {
+      "original": "/mnt/c/Users/c/.codex/visualizations/2026/12/08/01a253a2-36d9-7d11-9781-d294f336c6ce/strict_acceptance_latest/snapshot/evidence/stagestrict-business-v2-20261208-113855-4009/failures/socket-tile_and_metadata-before-header/disk.img",
+      "retained": "/mnt/c/Users/c/.codex/visualizations/2026/12/08/01a253a2-36d9-7d11-9781-d294f336c6ce/strict_acceptance_latest/snapshot/evidence/stagestrict-business-v2-20261208-113855-4009/failures/socket-tile_and_metadata-before-header/disk.img.gz",
+      "sha256_uncompressed": "8d0363eba689c83e49a844cd571c98159b5337ba1c8d392a3a4f76384ad6c80b",
+      "logical_bytes": 134217728,
+      "compressed_bytes": 589419,
+      "disk_bytes_released": 133627904,
+      "original_allocated_bytes": 134217728,
+      "compressed_allocated_bytes": 589824,
+      "roundtrip_verified": true
+    },
+    {
+      "original": "/mnt/c/Users/c/.codex/visualizations/2026/12/08/01a253a2-36d9-7d11-9781-d294f336c6ce/strict_acceptance/snapshot/evidence/stagestrict-business-crash-20261208-112433-494/failures/shm-tile_saved/disk.img",
+      "retained": "/mnt/c/Users/c/.codex/visualizations/2026/12/08/01a253a2-36d9-7d11-9781-d294f336c6ce/strict_acceptance/snapshot/evidence/stagestrict-business-crash-20261208-112433-494/failures/shm-tile_saved/disk.img.gz",
+      "sha256_uncompressed": "cc3a846935b37cd1fe8652bcca5a4f92d2bb44f78a083e01fcb9a95d9da8925f",
+      "logical_bytes": 134217728,
+      "compressed_bytes": 598463,
+      "disk_bytes_released": 0,
+      "roundtrip_verified": true,
+      "release_measurement": "not recorded before first audit interruption; excluded from released-byte totals"
+    },
+    {
+      "original": "/mnt/c/Users/c/.codex/visualizations/2026/12/08/01a253a2-36d9-7d11-9781-d294f336c6ce/strict_acceptance/snapshot/evidence/stagestrict-business-crash-20261208-112433-494/failures/socket-tile_saved/disk.img",
+      "retained": "/mnt/c/Users/c/.codex/visualizations/2026/12/08/01a253a2-36d9-7d11-9781-d294f336c6ce/strict_acceptance/snapshot/evidence/stagestrict-business-crash-20261208-112433-494/failures/socket-tile_saved/disk.img.gz",
+      "sha256_uncompressed": "79f479f461dea5046e7205a0b8e9426c3c96836622d706c6ea2905650b885334",
+      "logical_bytes": 134217728,
+      "compressed_bytes": 598451,
+      "disk_bytes_released": 0,
+      "roundtrip_verified": true,
+      "release_measurement": "not recorded before first audit interruption; excluded from released-byte totals"
+    },
+    {
+      "original": "/mnt/c/Users/c/.codex/visualizations/2026/12/08/01a253a2-36d9-7d11-9781-d294f336c6ce/strict_acceptance/snapshot/evidence/stagestrict-chaos-7-20261208-112146-3865/failures/resilience-socket/disk.img",
+      "retained": "/mnt/c/Users/c/.codex/visualizations/2026/12/08/01a253a2-36d9-7d11-9781-d294f336c6ce/strict_acceptance/snapshot/evidence/stagestrict-chaos-7-20261208-112146-3865/failures/resilience-socket/disk.img.gz",
+      "sha256_uncompressed": "10c2d4dc7e1d82cb88b15f5f9001f66a2fb4076155e3f03158bd5d05e1171953",
+      "logical_bytes": 134217728,
+      "compressed_bytes": 1268586,
+      "disk_bytes_released": 0,
+      "roundtrip_verified": true,
+      "release_measurement": "not recorded before first audit interruption; excluded from released-byte totals"
+    },
+    {
+      "original": "/mnt/c/Users/c/.codex/visualizations/2026/12/08/01a253a2-36d9-7d11-9781-d294f336c6ce/strict_acceptance/snapshot/evidence/stagestrict-filesystem-20261208-112020-492/failures/full-disk-delete-0/disk.img",
+      "retained": "/mnt/c/Users/c/.codex/visualizations/2026/12/08/01a253a2-36d9-7d11-9781-d294f336c6ce/strict_acceptance/snapshot/evidence/stagestrict-filesystem-20261208-112020-492/failures/full-disk-delete-0/disk.img.gz",
+      "sha256_uncompressed": "5f7b293a06337276850821fb7c5c8dd9f47947df350ac50825807e38d85cc5b8",
+      "logical_bytes": 2097152,
+      "compressed_bytes": 10282,
+      "disk_bytes_released": 0,
+      "roundtrip_verified": true,
+      "release_measurement": "not recorded before first audit interruption; excluded from released-byte totals"
+    },
+    {
+      "original": "/mnt/c/Users/c/.codex/visualizations/2026/12/08/01a253a2-36d9-7d11-9781-d294f336c6ce/strict_acceptance/snapshot/evidence/stagestrict-filesystem-20261208-112020-492/failures/full-disk-delete-64/disk.img",
+      "retained": "/mnt/c/Users/c/.codex/visualizations/2026/12/08/01a253a2-36d9-7d11-9781-d294f336c6ce/strict_acceptance/snapshot/evidence/stagestrict-filesystem-20261208-112020-492/failures/full-disk-delete-64/disk.img.gz",
+      "sha256_uncompressed": "25692407610a2253d0b9617c71d96aebe28d1e9feaf96552d4799192c0febc8a",
+      "logical_bytes": 2097152,
+      "compressed_bytes": 10299,
+      "disk_bytes_released": 0,
+      "roundtrip_verified": true,
+      "release_measurement": "not recorded before first audit interruption; excluded from released-byte totals"
+    },
+    {
+      "original": "/mnt/c/Users/c/.codex/visualizations/2026/12/08/01a253a2-36d9-7d11-9781-d294f336c6ce/strict_acceptance/snapshot/evidence/stagestrict-filesystem-20261208-112020-492/failures/rollback-cache-64/disk.img",
+      "retained": "/mnt/c/Users/c/.codex/visualizations/2026/12/08/01a253a2-36d9-7d11-9781-d294f336c6ce/strict_acceptance/snapshot/evidence/stagestrict-filesystem-20261208-112020-492/failures/rollback-cache-64/disk.img.gz",
+      "sha256_uncompressed": "10cc2f6f7bb107593fda9490edce0f761d22f1234104c1154e78bb61eccf6885",
+      "logical_bytes": 2097152,
+      "compressed_bytes": 21387,
+      "disk_bytes_released": 0,
+      "roundtrip_verified": true,
+      "release_measurement": "not recorded before first audit interruption; excluded from released-byte totals"
+    },
+    {
+      "original": "/mnt/c/Users/c/.codex/visualizations/2026/12/08/01a253a2-36d9-7d11-9781-d294f336c6ce/strict_acceptance/snapshot/evidence/stagestrict-filesystem-20261208-112020-492/failures/rollback-cache-8/disk.img",
+      "retained": "/mnt/c/Users/c/.codex/visualizations/2026/12/08/01a253a2-36d9-7d11-9781-d294f336c6ce/strict_acceptance/snapshot/evidence/stagestrict-filesystem-20261208-112020-492/failures/rollback-cache-8/disk.img.gz",
+      "sha256_uncompressed": "23d3e24a7a6aa90139b39a4e68d2a2b6e0ae15b11ae19a75ba769995ce8cf663",
+      "logical_bytes": 2097152,
+      "compressed_bytes": 21393,
+      "disk_bytes_released": 0,
+      "roundtrip_verified": true,
+      "release_measurement": "not recorded before first audit interruption; excluded from released-byte totals"
+    },
+    {
+      "original": "/mnt/c/Users/c/.codex/visualizations/2026/12/08/01a253a2-36d9-7d11-9781-d294f336c6ce/strict_acceptance/snapshot/evidence/stagestrict-http-enospc-20261208-112529-609/failures/active-job-exhaustion/disk.img",
+      "retained": "/mnt/c/Users/c/.codex/visualizations/2026/12/08/01a253a2-36d9-7d11-9781-d294f336c6ce/strict_acceptance/snapshot/evidence/stagestrict-http-enospc-20261208-112529-609/failures/active-job-exhaustion/disk.img.gz",
+      "sha256_uncompressed": "3ea0b52b3cf7fbd138afb488f6deed1cb81c49b178e249361e2ca8bd7d49a9f7",
+      "logical_bytes": 2097152,
+      "compressed_bytes": 66167,
+      "disk_bytes_released": 0,
+      "roundtrip_verified": true,
+      "release_measurement": "not recorded before first audit interruption; excluded from released-byte totals"
+    }
+  ],
+  "excluded_control_runs": [
+    {
+      "run": "/mnt/c/Users/c/.codex/visualizations/2026/12/08/01a253a2-36d9-7d11-9781-d294f336c6ce/strict_acceptance_latest/snapshot/evidence/stagestrict-business-v2-20261208-113855-4009/run.json",
+      "reason": "test harness used obsolete transaction labels; interrupted and superseded by complete 18-case matrix"
+    }
+  ],
+  "scope": "single-node WSL2 Linux process crashes at pwrite/fdatasync boundaries, normal optimized and ASan/UBSan builds, Edge headless; no physical power-loss or torn-sector claim"
+}

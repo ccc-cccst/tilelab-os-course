@@ -1,0 +1,203 @@
+{
+  "duration_seconds": 3046.361877685,
+  "samples": 305,
+  "rss_peak_kib": {
+    "socket-server": 267756,
+    "socket-worker": 4096,
+    "shm-server": 269096,
+    "shm-worker": 4096
+  },
+  "first": {
+    "socket": [
+      {
+        "pid": 572,
+        "state": "S (sleeping)",
+        "parent": 544,
+        "rss_kib": 7584,
+        "fd_count": 10,
+        "memfd_count": 0,
+        "maps": 39
+      },
+      {
+        "pid": 574,
+        "state": "S (sleeping)",
+        "parent": 572,
+        "rss_kib": 3840,
+        "fd_count": 4,
+        "memfd_count": 0,
+        "maps": 39
+      },
+      {
+        "pid": 575,
+        "state": "S (sleeping)",
+        "parent": 572,
+        "rss_kib": 3840,
+        "fd_count": 4,
+        "memfd_count": 0,
+        "maps": 40
+      },
+      {
+        "pid": 576,
+        "state": "S (sleeping)",
+        "parent": 572,
+        "rss_kib": 3840,
+        "fd_count": 4,
+        "memfd_count": 0,
+        "maps": 39
+      },
+      {
+        "pid": 5129,
+        "state": "S (sleeping)",
+        "parent": 572,
+        "rss_kib": 4096,
+        "fd_count": 4,
+        "memfd_count": 0,
+        "maps": 39
+      }
+    ],
+    "shm": [
+      {
+        "pid": 581,
+        "state": "S (sleeping)",
+        "parent": 571,
+        "rss_kib": 8072,
+        "fd_count": 14,
+        "memfd_count": 4,
+        "maps": 43
+      },
+      {
+        "pid": 583,
+        "state": "S (sleeping)",
+        "parent": 581,
+        "rss_kib": 3840,
+        "fd_count": 5,
+        "memfd_count": 1,
+        "maps": 40
+      },
+      {
+        "pid": 584,
+        "state": "S (sleeping)",
+        "parent": 581,
+        "rss_kib": 3840,
+        "fd_count": 5,
+        "memfd_count": 1,
+        "maps": 40
+      },
+      {
+        "pid": 585,
+        "state": "S (sleeping)",
+        "parent": 581,
+        "rss_kib": 3840,
+        "fd_count": 5,
+        "memfd_count": 1,
+        "maps": 40
+      },
+      {
+        "pid": 5134,
+        "state": "S (sleeping)",
+        "parent": 581,
+        "rss_kib": 4096,
+        "fd_count": 5,
+        "memfd_count": 1,
+        "maps": 40
+      }
+    ]
+  },
+  "last": {
+    "socket": [
+      {
+        "pid": 572,
+        "state": "S (sleeping)",
+        "parent": 544,
+        "rss_kib": 5268,
+        "fd_count": 10,
+        "memfd_count": 0,
+        "maps": 39
+      },
+      {
+        "pid": 574,
+        "state": "S (sleeping)",
+        "parent": 572,
+        "rss_kib": 3840,
+        "fd_count": 4,
+        "memfd_count": 0,
+        "maps": 39
+      },
+      {
+        "pid": 575,
+        "state": "S (sleeping)",
+        "parent": 572,
+        "rss_kib": 3840,
+        "fd_count": 4,
+        "memfd_count": 0,
+        "maps": 40
+      },
+      {
+        "pid": 576,
+        "state": "S (sleeping)",
+        "parent": 572,
+        "rss_kib": 3840,
+        "fd_count": 4,
+        "memfd_count": 0,
+        "maps": 39
+      },
+      {
+        "pid": 31920,
+        "state": "S (sleeping)",
+        "parent": 572,
+        "rss_kib": 3840,
+        "fd_count": 4,
+        "memfd_count": 0,
+        "maps": 39
+      }
+    ],
+    "shm": [
+      {
+        "pid": 581,
+        "state": "S (sleeping)",
+        "parent": 571,
+        "rss_kib": 7188,
+        "fd_count": 14,
+        "memfd_count": 4,
+        "maps": 43
+      },
+      {
+        "pid": 583,
+        "state": "S (sleeping)",
+        "parent": 581,
+        "rss_kib": 3840,
+        "fd_count": 5,
+        "memfd_count": 1,
+        "maps": 40
+      },
+      {
+        "pid": 584,
+        "state": "S (sleeping)",
+        "parent": 581,
+        "rss_kib": 3840,
+        "fd_count": 5,
+        "memfd_count": 1,
+        "maps": 40
+      },
+      {
+        "pid": 585,
+        "state": "S (sleeping)",
+        "parent": 581,
+        "rss_kib": 3840,
+        "fd_count": 5,
+        "memfd_count": 1,
+        "maps": 40
+      },
+      {
+        "pid": 31937,
+        "state": "S (sleeping)",
+        "parent": 581,
+        "rss_kib": 4096,
+        "fd_count": 5,
+        "memfd_count": 1,
+        "maps": 40
+      }
+    ]
+  },
+  "purpose": "worker/server resource sampling; observer begins after the main soak started, while soak itself samples Server RSS/FD for the full hour"
+}

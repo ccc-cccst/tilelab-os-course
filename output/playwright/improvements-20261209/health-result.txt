@@ -1,0 +1,20 @@
+### Result
+{"ok":true,"health":503,"banner":true,"disabled":true,"text":"存储写入失败，当前服务已停止接收操作。请停止并重新启动服务，由日志恢复磁盘后再继续。"}
+### Ran Playwright code
+```js
+await (async page=>{
+ const check=(x,m)=>{if(!x)throw new Error(m);};
+ await page.locator('#sample').click();await page.locator('#submit').click();
+ await page.waitForFunction(()=>snapshot?.fs.needs_remount===true);
+ const state=await page.evaluate(async()=>({health:(await fetch('/api/health')).status,banner:!document.querySelector('#storage-error').hidden,disabled:['submit','delete-job','apply-config','backup','restore','fsck','xray','download'].every(id=>document.getElementById(id).disabled),text:document.querySelector('#storage-error').textContent}));
+ check(state.health===503&&state.banner&&state.disabled,'health state or disabled controls incorrect');
+ await page.screenshot({path:'output/playwright/improvements-20261209/storage-failure.png',fullPage:true});return {ok:true,...state};
+}
+)(page);
+```
+### Page
+- Page URL: http://127.0.0.1:8084/
+- Page Title: TileLab · 并行图像处理
+- Console: 2 errors, 0 warnings
+### Events
+- New console entries: .playwright-cli\console-2026-12-09T02-52-09-789Z.log#L2-L3

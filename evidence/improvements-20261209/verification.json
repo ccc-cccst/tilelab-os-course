@@ -1,0 +1,8 @@
+{
+  "ok": true,
+  "entrypoint": "docs/ACCEPTANCE.md",
+  "receipt": "/mnt/d/大三上/课程/操作系统os/操作系统实训/code/evidence/improvements-20261209/receipt.json",
+  "production_files": 19,
+  "evidence_hashes": 456,
+  "scope": "saved repair-version evidence; does not rerun experiments"
+}

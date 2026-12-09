@@ -1,0 +1,6 @@
+g++ -Iinclude -D_GNU_SOURCE -std=c++17 -O2 -g -Wall -Wextra -Wpedantic -Werror -pthread src/common.cpp src/fs/fs.cpp src/image/image.cpp src/image/codecs.cpp src/scheduler.cpp src/worker/worker.cpp src/server/server.cpp src/main.cpp -pthread -o build/oslab
+g++ -Iinclude -D_GNU_SOURCE -std=c++17 -O2 -g -Wall -Wextra -Wpedantic -Werror -pthread src/common.cpp src/fs/fs.cpp src/image/image.cpp src/image/codecs.cpp src/scheduler.cpp tests/unit.cpp -pthread -o build/unit
+g++ -Iinclude -D_GNU_SOURCE -std=c++17 -O2 -g -Wall -Wextra -Wpedantic -Werror -pthread src/common.cpp src/fs/fs.cpp tests/timing_image.cpp -pthread -o build/timing_image
+make: 'build/time_clock.so' is up to date.
+g++ -Iinclude -D_GNU_SOURCE -std=c++17 -O2 -g -Wall -Wextra -Wpedantic -Werror -pthread src/common.cpp src/fs/fs.cpp tests/fs_audit.cpp -pthread -o build/fs_audit
+make: 'build/fs_faults.so' is up to date.

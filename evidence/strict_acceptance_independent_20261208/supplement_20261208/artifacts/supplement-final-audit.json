@@ -1,0 +1,348 @@
+{
+  "time": "2026-12-08T13:12:05.011123+08:00",
+  "coverage_status": "COMPLETE_WITH_RECORDED_FAILURES",
+  "verdict": "FAIL",
+  "scope": "user confirmed VM power-loss semantics; no physical host power interruption",
+  "physical_powercut": "not performed by agreed scope",
+  "frozen_source_capture": "2026-12-08T12:05:42.8657576+08:00",
+  "snapshot_files_verified": 41,
+  "runtime_matches_current_workspace": false,
+  "runtime_changed_files": [
+    "include\\fs.h",
+    "src\\fs\\fs.cpp",
+    "src\\server\\server.cpp"
+  ],
+  "phases": [
+    {
+      "phase": "controls",
+      "passed": 2,
+      "failed": 0
+    },
+    {
+      "phase": "filesystem",
+      "passed": 48,
+      "failed": 0
+    },
+    {
+      "phase": "filesystem_writeback",
+      "passed": 48,
+      "failed": 0
+    },
+    {
+      "phase": "reboots",
+      "passed": 4,
+      "failed": 4
+    },
+    {
+      "phase": "soak-socket",
+      "passed": 1,
+      "failed": 0
+    },
+    {
+      "phase": "soak-shm",
+      "passed": 1,
+      "failed": 0
+    },
+    {
+      "phase": "current-unit",
+      "passed": 1,
+      "failed": 0
+    }
+  ],
+  "grouped_checks": 109,
+  "passed": 105,
+  "failed": 4,
+  "failed_cases": [
+    "reboot-socket-graceful/timing",
+    "reboot-socket-powercut/timing",
+    "reboot-shm-graceful/timing",
+    "reboot-shm-powercut/timing"
+  ],
+  "power_window_cases": 96,
+  "device_controls": 2,
+  "cross_kernel_data_recovery_cases": 4,
+  "cross_kernel_timing_failures": 4,
+  "device_pending_sectors_exercised": 368,
+  "device_discarded_sectors": 287,
+  "device_partially_persisted_sectors": 81,
+  "soak_duration_seconds": {
+    "socket": 3600.20158848,
+    "shm": 3600.4985740909997
+  },
+  "soak_jobs_verified": {
+    "socket": 12312,
+    "shm": 12316
+  },
+  "soak_rounds": {
+    "socket": 3078,
+    "shm": 3079
+  },
+  "soak_confirmed_faults": {
+    "socket": 59,
+    "shm": 59
+  },
+  "soak_memory": {
+    "socket": {
+      "server_rss_min_kib": 4692,
+      "server_rss_max_kib": 8284,
+      "fd_min": 10,
+      "fd_max": 10,
+      "samples": 3078
+    },
+    "shm": {
+      "server_rss_min_kib": 5656,
+      "server_rss_max_kib": 8680,
+      "fd_min": 14,
+      "fd_max": 14,
+      "samples": 3079
+    }
+  },
+  "worker_observer": {
+    "duration_seconds": 2094.9365120169996,
+    "samples": 210,
+    "rss_peak_kib": {
+      "socket-server": 267288,
+      "socket-worker": 4096,
+      "shm-server": 209332,
+      "shm-worker": 4096
+    },
+    "first": {
+      "socket": [
+        {
+          "pid": 727,
+          "state": "S (sleeping)",
+          "parent": 705,
+          "rss_kib": 6900,
+          "fd_count": 10,
+          "memfd_count": 0,
+          "maps": 39
+        },
+        {
+          "pid": 729,
+          "state": "S (sleeping)",
+          "parent": 727,
+          "rss_kib": 3840,
+          "fd_count": 4,
+          "memfd_count": 0,
+          "maps": 39
+        },
+        {
+          "pid": 730,
+          "state": "S (sleeping)",
+          "parent": 727,
+          "rss_kib": 3840,
+          "fd_count": 4,
+          "memfd_count": 0,
+          "maps": 39
+        },
+        {
+          "pid": 731,
+          "state": "S (sleeping)",
+          "parent": 727,
+          "rss_kib": 3840,
+          "fd_count": 4,
+          "memfd_count": 0,
+          "maps": 39
+        },
+        {
+          "pid": 22309,
+          "state": "S (sleeping)",
+          "parent": 727,
+          "rss_kib": 4096,
+          "fd_count": 4,
+          "memfd_count": 0,
+          "maps": 39
+        }
+      ],
+      "shm": [
+        {
+          "pid": 732,
+          "state": "R (running)",
+          "parent": 726,
+          "rss_kib": 7824,
+          "fd_count": 15,
+          "memfd_count": 4,
+          "maps": 44
+        },
+        {
+          "pid": 734,
+          "state": "S (sleeping)",
+          "parent": 732,
+          "rss_kib": 3840,
+          "fd_count": 5,
+          "memfd_count": 1,
+          "maps": 40
+        },
+        {
+          "pid": 735,
+          "state": "S (sleeping)",
+          "parent": 732,
+          "rss_kib": 3840,
+          "fd_count": 5,
+          "memfd_count": 1,
+          "maps": 40
+        },
+        {
+          "pid": 736,
+          "state": "S (sleeping)",
+          "parent": 732,
+          "rss_kib": 3840,
+          "fd_count": 5,
+          "memfd_count": 1,
+          "maps": 40
+        },
+        {
+          "pid": 22322,
+          "state": "S (sleeping)",
+          "parent": 732,
+          "rss_kib": 4096,
+          "fd_count": 5,
+          "memfd_count": 1,
+          "maps": 40
+        }
+      ]
+    },
+    "last": {
+      "socket": [
+        {
+          "pid": 727,
+          "state": "S (sleeping)",
+          "parent": 705,
+          "rss_kib": 5120,
+          "fd_count": 10,
+          "memfd_count": 0,
+          "maps": 39
+        },
+        {
+          "pid": 729,
+          "state": "S (sleeping)",
+          "parent": 727,
+          "rss_kib": 3840,
+          "fd_count": 4,
+          "memfd_count": 0,
+          "maps": 39
+        },
+        {
+          "pid": 730,
+          "state": "S (sleeping)",
+          "parent": 727,
+          "rss_kib": 3840,
+          "fd_count": 4,
+          "memfd_count": 0,
+          "maps": 39
+        },
+        {
+          "pid": 731,
+          "state": "S (sleeping)",
+          "parent": 727,
+          "rss_kib": 3840,
+          "fd_count": 4,
+          "memfd_count": 0,
+          "maps": 39
+        },
+        {
+          "pid": 36557,
+          "state": "S (sleeping)",
+          "parent": 727,
+          "rss_kib": 3840,
+          "fd_count": 4,
+          "memfd_count": 0,
+          "maps": 39
+        }
+      ],
+      "shm": [
+        {
+          "pid": 732,
+          "state": "S (sleeping)",
+          "parent": 726,
+          "rss_kib": 6152,
+          "fd_count": 14,
+          "memfd_count": 4,
+          "maps": 44
+        },
+        {
+          "pid": 734,
+          "state": "S (sleeping)",
+          "parent": 732,
+          "rss_kib": 3840,
+          "fd_count": 5,
+          "memfd_count": 1,
+          "maps": 40
+        },
+        {
+          "pid": 735,
+          "state": "S (sleeping)",
+          "parent": 732,
+          "rss_kib": 3840,
+          "fd_count": 5,
+          "memfd_count": 1,
+          "maps": 40
+        },
+        {
+          "pid": 736,
+          "state": "S (sleeping)",
+          "parent": 732,
+          "rss_kib": 3840,
+          "fd_count": 5,
+          "memfd_count": 1,
+          "maps": 40
+        },
+        {
+          "pid": 36562,
+          "state": "S (sleeping)",
+          "parent": 732,
+          "rss_kib": 4096,
+          "fd_count": 5,
+          "memfd_count": 1,
+          "maps": 40
+        }
+      ]
+    },
+    "purpose": "worker/server resource sampling; observer begins after the main soak started, while soak itself samples Server RSS/FD for the full hour"
+  },
+  "runtime_archive_restore_check": {
+    "pass": true,
+    "purpose": "verify archived tested runtime boots and reproduces a correct image after original cache deletion",
+    "owned_temp": "/tmp/oslab-supplement-vm-9lcz8jtk",
+    "boot": {
+      "ready": true,
+      "boot_id": "82062cbb-6d62-4449-a280-08624a87eadd",
+      "kernel": "6.12.121-0-virt",
+      "uptime": 0.72,
+      "binary_sha256": "e3b22243e55abca599333b7af96bfe789a0fa1331c8d59a47d8cf1f3e787a8cb"
+    },
+    "fsck": {
+      "ok": true,
+      "missing": 0,
+      "duplicate": 0,
+      "orphan": 0,
+      "bad_links": 0
+    },
+    "sha256": "b17fea5f81ad608c62c4651a2f1a37c9be951e17cff61694835eb7814ce88cdc"
+  },
+  "cache_cleanup": {
+    "time": "2026-12-08T13:12:05.004095+08:00",
+    "node": "CCC",
+    "registered_owned_directories": 5,
+    "all_registered_owned_directories_absent": true,
+    "tmpfs_memory_bytes_released": 1840029696,
+    "disk_bytes_released": 0,
+    "active_dependencies": [],
+    "vm_cache_records": [
+      "artifacts/vm-cache-cleanup.json",
+      "artifacts/vm-restore-cache-cleanup.json"
+    ],
+    "run_cache_records": [
+      "snapshot/evidence/stagesupplement-current-unit-20261208-123309-22377/cleanup.json",
+      "snapshot/evidence/stagesupplement-soak-shm-20261208-120800-726/cleanup.json",
+      "snapshot/evidence/stagesupplement-soak-socket-20261208-120759-705/cleanup.json"
+    ],
+    "anonymous_shm": "Server and all worker processes reaped by each run; memfd references and mappings released; no named /dev/shm resources were created",
+    "retained": "source snapshots, fixture oracles, all per-job records, states, logs, boot proofs, device traces, failed timing examples, controlled VM runtime archive"
+  },
+  "environment_controls_excluded": [
+    "artifacts/smoke-control-lo-down-results.json",
+    "artifacts/controls-control-module-setup-results.json"
+  ],
+  "uncovered": "physical media/controller behavior, torn bytes inside atomic-sector model, host Windows/NTFS power loss, initial-format interruption, continuous retention without periodic restore, longer than the measured hour"
+}

@@ -1,0 +1,20 @@
+{
+  "time": "2026-12-08T13:12:05.004095+08:00",
+  "node": "CCC",
+  "registered_owned_directories": 5,
+  "all_registered_owned_directories_absent": true,
+  "tmpfs_memory_bytes_released": 1840029696,
+  "disk_bytes_released": 0,
+  "active_dependencies": [],
+  "vm_cache_records": [
+    "artifacts/vm-cache-cleanup.json",
+    "artifacts/vm-restore-cache-cleanup.json"
+  ],
+  "run_cache_records": [
+    "snapshot/evidence/stagesupplement-current-unit-20261208-123309-22377/cleanup.json",
+    "snapshot/evidence/stagesupplement-soak-shm-20261208-120800-726/cleanup.json",
+    "snapshot/evidence/stagesupplement-soak-socket-20261208-120759-705/cleanup.json"
+  ],
+  "anonymous_shm": "Server and all worker processes reaped by each run; memfd references and mappings released; no named /dev/shm resources were created",
+  "retained": "source snapshots, fixture oracles, all per-job records, states, logs, boot proofs, device traces, failed timing examples, controlled VM runtime archive"
+}

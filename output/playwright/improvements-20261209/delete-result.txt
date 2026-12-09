@@ -1,0 +1,10 @@
+### Result
+{"ok":true,"before":31590,"after":32522,"mobile":{"width":390,"viewport":390},"errors":[],"pending_submission_stayed_disabled":true}
+### Ran Playwright code
+```js
+await (async page=>{await page.waitForFunction(()=>window.__deleteGate?.ok);return page.evaluate(()=>window.__deleteGate);}
+)(page);
+```
+### Page
+- Page URL: http://127.0.0.1:8084/
+- Page Title: TileLab · 并行图像处理

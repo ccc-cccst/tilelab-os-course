@@ -42,9 +42,9 @@ def probe(run):
             rows.append(row);dump(run.evidence/'poison.json',rows)
             check(code==0 and data.get('injected_error_seen')==1,'I/O injection did not execute')
             check(all(data.get(k)==1 for k in ('read_blocked','write_blocked','check_blocked','sync_blocked','needs_remount')) and all(data.get('guards',{}).values()),'poisoned mount exposed uncommitted state or continued I/O')
-            check(len(data['guards'])==12 and calls[-1][5]=='eio','public API/destructor continued disk writes after commit error')
+            check(len(data['guards'])==13 and data['guards'].get('remove_tree')==1 and calls[-1][5]=='eio','public API/destructor continued disk writes after commit error')
             check(after in (old,new),'remount after commit error did not resolve to complete old/new state')
-    run.passed(f'{len(rows)} commit EIO cuts: all 16 operational APIs blocked, no later write/sync, remount recovers old/new')
+    run.passed(f'{len(rows)} commit EIO cuts: all 17 operational APIs blocked, no later write/sync, remount recovers old/new')
 
 def matrix(run):
     rows=[];recoveries=[];summary=[]

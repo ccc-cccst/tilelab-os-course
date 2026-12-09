@@ -1,0 +1,40 @@
+g++ -Iinclude -D_GNU_SOURCE -std=c++17 -O2 -g -Wall -Wextra -Wpedantic -Werror -pthread src/common.cpp src/fs/fs.cpp src/image/image.cpp src/image/codecs.cpp src/scheduler.cpp src/worker/worker.cpp src/server/server.cpp src/main.cpp -pthread -o build/oslab
+python3 tests/run.py
+python3 -B tests/timing_regressions.py
+VERIFY timing-same_boot/job1: Max Pixel Diff = 0; SHA-256 Match 402b1c165888504a0f5c830283015a670c99b27fd20a1aa720755c0ab730dd84
+VERIFY timing-same_boot/job2: Max Pixel Diff = 0; SHA-256 Match 21c62a27e72cdd9d05b58e9ea142bd5dca67fb82b804c58f9b780a31b28469f3
+PASS same_boot: resumed data, explicit timing domains, cold reopen and exact references
+PASS filesystem/image/scheduler unit gates
+PASS real worker framing and malformed-input gates
+VERIFY timing-foreign_boot/job1: Max Pixel Diff = 0; SHA-256 Match 402b1c165888504a0f5c830283015a670c99b27fd20a1aa720755c0ab730dd84
+VERIFY timing-foreign_boot/job2: Max Pixel Diff = 0; SHA-256 Match 21c62a27e72cdd9d05b58e9ea142bd5dca67fb82b804c58f9b780a31b28469f3
+PASS foreign_boot: resumed data, explicit timing domains, cold reopen and exact references
+VERIFY timing-legacy/job1: Max Pixel Diff = 0; SHA-256 Match 402b1c165888504a0f5c830283015a670c99b27fd20a1aa720755c0ab730dd84
+VERIFY required/job1: Max Pixel Diff = 0; SHA-256 Match 22b0c5e1b563af17682f480bdd7dbbd9698412465681901c11d261889de10a43
+VERIFY timing-legacy/job2: Max Pixel Diff = 0; SHA-256 Match 21c62a27e72cdd9d05b58e9ea142bd5dca67fb82b804c58f9b780a31b28469f3
+PASS legacy: resumed data, explicit timing domains, cold reopen and exact references
+VERIFY required/job2: Max Pixel Diff = 0; SHA-256 Match 516e7c7d8a3c2ae1275fa551d4d20ea04bb31d8d41be0713360510de4e7d7875
+VERIFY required/job1: Max Pixel Diff = 0; SHA-256 Match 22b0c5e1b563af17682f480bdd7dbbd9698412465681901c11d261889de10a43
+VERIFY required/job2: Max Pixel Diff = 0; SHA-256 Match 516e7c7d8a3c2ae1275fa551d4d20ea04bb31d8d41be0713360510de4e7d7875
+PASS Stage 1: two users, four real processes, priority/FIFO, two external SIGKILL recoveries, exact independent references, authorization, HTTP framing, persistence, fsck, no zombies
+VERIFY wall--1/job1: Max Pixel Diff = 0; SHA-256 Match 402b1c165888504a0f5c830283015a670c99b27fd20a1aa720755c0ab730dd84
+PASS wall clock -1h: watchdog, sessions, result and monotonic duration
+VERIFY extensions/job1: Max Pixel Diff = 0; SHA-256 Match 20a7e99e0bf753b660af5caedfa648fed6abe1f54f591693d3de5d9af642d36d
+VERIFY wall-1/job1: Max Pixel Diff = 0; SHA-256 Match 402b1c165888504a0f5c830283015a670c99b27fd20a1aa720755c0ab730dd84
+PASS wall clock +1h: watchdog, sessions, result and monotonic duration
+CLEANUP /tmp/oslab-stagetiming-domains-1v0lycl1: 671088655 logical bytes; 4202496 allocated bytes (tmpfs)
+EVIDENCE /mnt/d/大三上/课程/操作系统os/操作系统实训/code/evidence/stagetiming-domains-20261209-102201-514
+VERIFY extensions/job1: Max Pixel Diff = 0; SHA-256 Match 20a7e99e0bf753b660af5caedfa648fed6abe1f54f591693d3de5d9af642d36d
+PASS Stage 2: server crash resumes missing tiles only, consistent backup/restore preserves SHA-256, restored fsck and disk mapping
+VERIFY resilience-socket/job1: Max Pixel Diff = 0; SHA-256 Match fd99c2f65b579f6f862c4b3453b0dbaca04192b0265304021e1bf451c6d5d609
+VERIFY resilience-socket/job3: Max Pixel Diff = 0; SHA-256 Match c0f0319b3c8f0cd3d47d67bfdbc95f5cecbb4339d805f169e6397daad1e639a9
+VERIFY resilience-socket/job2: Max Pixel Diff = 0; SHA-256 Match 531318eed2bd1aaf1b82e3b6ac1660df8485af03de520eeda179fbb656edc88e
+VERIFY resilience-socket/job4: Max Pixel Diff = 0; SHA-256 Match fa29545dfbec7ed05e1c5846c40004870f4abffbdf984bab0c3c9827e2e98424
+PASS Stage 3 socket: SIGSTOP + SIGKILL; independent pixel/SHA-256 verification, exactly-once contribution, fsck
+VERIFY resilience-shm/job3: Max Pixel Diff = 0; SHA-256 Match fd99c2f65b579f6f862c4b3453b0dbaca04192b0265304021e1bf451c6d5d609
+VERIFY resilience-shm/job2: Max Pixel Diff = 0; SHA-256 Match c0f0319b3c8f0cd3d47d67bfdbc95f5cecbb4339d805f169e6397daad1e639a9
+VERIFY resilience-shm/job1: Max Pixel Diff = 0; SHA-256 Match 531318eed2bd1aaf1b82e3b6ac1660df8485af03de520eeda179fbb656edc88e
+VERIFY resilience-shm/job4: Max Pixel Diff = 0; SHA-256 Match fa29545dfbec7ed05e1c5846c40004870f4abffbdf984bab0c3c9827e2e98424
+PASS Stage 3 shm: SIGSTOP + SIGKILL; independent pixel/SHA-256 verification, exactly-once contribution, fsck
+CLEANUP /tmp/oslab-stageall-n00d48tm: 761266248 logical bytes; 347308032 allocated bytes (tmpfs)
+EVIDENCE /mnt/d/大三上/课程/操作系统os/操作系统实训/code/evidence/stageall-20261209-102201-513

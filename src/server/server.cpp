@@ -225,7 +225,7 @@ struct Slot {
     pid_t pid = 0;
     int fd = -1, shared_fd = -1;
     uint8_t *shared = nullptr;
-    bool busy = false, dying = false;
+    bool busy = false, dying = false, ready = false;
     Ready task;
     uint32_t attempt = 0;
     uint64_t started = 0;
@@ -238,6 +238,12 @@ struct Event {
     uint32_t tile = 0, attempt = 0;
     int pid = 0;
     std::string action;
+};
+struct TileResult {
+    uint64_t job;
+    uint32_t tile, attempt;
+    pid_t pid;
+    Bytes pixels;
 };
 class Server {
     Config cfg;
@@ -254,6 +260,9 @@ class Server {
     std::map<uint64_t, Image> sources;
     std::map<std::string, Session> sessions;
     std::vector<Event> events;
+    std::vector<TileResult> pending_results;
+    uint64_t commit_deadline = 0, result_batches = 0;
+    size_t max_result_batch = 0;
 
   public:
     Server(const Config &c, const std::string &exe)
@@ -304,6 +313,7 @@ class Server {
     void tick();
     void worker_io(Slot &slot, short revents);
     void result(Slot &slot, const Frame &frame, const Bytes &payload);
+    void flush_results(bool force = false);
     void terminate(Slot &slot, const std::string &reason) {
         if (!slot.dying && slot.pid > 0) {
             slot.failure = reason;
@@ -664,14 +674,14 @@ void Server::dispatch() {
 void Server::tick() {
     uint64_t now = now_ms();
     for (auto &w : workers)
-        if (w.busy && !w.dying && now - w.started >= cfg.timeout_ms)
+        if (w.busy && !w.dying && !w.ready && now - w.started >= cfg.timeout_ms)
             terminate(w, "TIMEOUT");
     if (cfg.speculative && scheduler.entries().empty())
         for (auto &idle : workers)
             if (!idle.busy && !idle.dying) {
                 bool assigned = false;
                 for (auto &candidate : workers) {
-                    if (!candidate.busy || candidate.dying ||
+                    if (!candidate.busy || candidate.dying || candidate.ready ||
                         now - candidate.started < cfg.timeout_ms / 2)
                         continue;
                     auto &j = jobs.at(candidate.task.job);
@@ -707,43 +717,94 @@ void Server::result(Slot &w, const Frame &f, const Bytes &bytes) {
         w.tx.clear();
         return;
     }
-    Tile previous = t;
-    uint32_t previous_done = j.done;
-    bool durable_commit = false;
-    try {
-        t.state = TileState::COMPLETED;
-        ++j.done;
-        t.active.erase(f.attempt);
-        for (auto &a : t.attempts)
-            if (a.id == f.attempt) {
-                a.end = record_time();
-                a.outcome = "COMMITTED";
+    if (w.ready)
+        return;
+    w.ready = true;
+    if (pending_results.empty())
+        commit_deadline = now_ms() + cfg.commit_wait_ms;
+    pending_results.push_back({j.id, t.id, f.attempt, w.pid, bytes});
+}
+void Server::flush_results(bool force) {
+    if (pending_results.empty())
+        return;
+    const size_t limit = std::min(cfg.group_tiles, cfg.workers);
+    if (!force && pending_results.size() < limit && now_ms() < commit_deadline)
+        return;
+    std::map<uint64_t, std::vector<TileResult>> groups;
+    for (auto &r : pending_results)
+        groups[r.job].push_back(std::move(r));
+    pending_results.clear();
+    for (auto &group : groups) {
+        auto &j = jobs.at(group.first);
+        Job previous = j;
+        std::vector<std::pair<std::string, Bytes>> files;
+        std::vector<Slot *> winners;
+        try {
+            for (auto &r : group.second) {
+                auto w = std::find_if(workers.begin(), workers.end(),
+                                      [&](const Slot &slot) { return slot.pid == r.pid; });
+                if (w == workers.end() || w->dying || !w->busy || !w->ready ||
+                    w->attempt != r.attempt)
+                    continue;
+                auto &t = j.tiles.at(r.tile);
+                if (j.status != "RUNNING" || t.state == TileState::COMPLETED ||
+                    !t.active.count(r.attempt)) {
+                    terminate(*w, "SUPERSEDED");
+                    continue;
+                }
+                t.state = TileState::COMPLETED;
+                ++j.done;
+                t.active.erase(r.attempt);
+                for (auto &a : t.attempts)
+                    if (a.id == r.attempt) {
+                        a.end = record_time();
+                        a.outcome = "COMMITTED";
+                    }
+                files.push_back(
+                    {tilepath(j.id, t.id), pack_tile({t.rect.w, t.rect.h, std::move(r.pixels)})});
+                winners.push_back(&*w);
             }
-        auto checkpoint = metadata(j);
-        fs.put_many({{tilepath(j.id, t.id), pack_tile({f.width, f.height, bytes})},
-                     {base(j.id) + "/job.meta", Bytes(checkpoint.begin(), checkpoint.end())}});
-        durable_commit = true;
-        event("COMMITTED", j.id, t.id, f.attempt, w.pid);
-        w.busy = false;
-        w.rx.clear();
-        w.tx.clear();
-        w.sent = 0;
-        for (auto &other : workers)
-            if (other.busy && other.task.job == j.id && other.task.tile == t.id)
-                terminate(other, "SUPERSEDED");
-        if (j.done == j.tiles.size())
-            finish(j);
-    } catch (const Error &e) {
-        if (!durable_commit) {
-            t = std::move(previous);
-            j.done = previous_done;
+            if (winners.empty())
+                continue;
+            auto checkpoint = metadata(j);
+            files.push_back(
+                {base(j.id) + "/job.meta", Bytes(checkpoint.begin(), checkpoint.end())});
+            fs.put_many(files);
+        } catch (const Error &e) {
+            j = std::move(previous);
+            fail(j, e.what());
+            continue;
         }
-        fail(j, e.what());
+        ++result_batches;
+        max_result_batch = std::max(max_result_batch, winners.size());
+        for (auto *w : winners) {
+            event("COMMITTED", j.id, w->task.tile, w->attempt, w->pid);
+            w->busy = false;
+            w->ready = false;
+            w->rx.clear();
+            w->tx.clear();
+            w->sent = 0;
+            for (auto &other : workers)
+                if (other.busy && other.task.job == j.id && other.task.tile == w->task.tile)
+                    terminate(other, "SUPERSEDED");
+        }
+        if (j.done == j.tiles.size())
+            try {
+                finish(j);
+            } catch (const Error &e) {
+                fail(j, e.what());
+            }
     }
 }
+
 void Server::worker_io(Slot &w, short flags) {
     if (w.dying)
         return;
+    if (w.ready) {
+        if (flags & (POLLIN | POLLHUP | POLLERR | POLLNVAL))
+            terminate(w, "EXCESS_RESULT_BYTES");
+        return;
+    }
     if ((flags & POLLOUT) && w.sent < w.tx.size()) {
         ssize_t n = send(w.fd, w.tx.data() + w.sent, w.tx.size() - w.sent, MSG_NOSIGNAL);
         if (n > 0)
@@ -894,7 +955,9 @@ std::string Server::state(const std::string &u) {
         << ",\"timestamp_clock\":\"unix_ms\",\"policy\":"
         << json_quote(policy_name(scheduler.policy)) << ",\"delay\":" << cfg.delay_ms
         << ",\"ipc\":" << json_quote(cfg.ipc) << ",\"timeout\":" << cfg.timeout_ms
-        << ",\"aging_ms\":" << scheduler.aging_ms
+        << ",\"aging_ms\":" << scheduler.aging_ms << ",\"group_tiles\":" << cfg.group_tiles
+        << ",\"commit_wait_ms\":" << cfg.commit_wait_ms << ",\"result_batches\":" << result_batches
+        << ",\"max_result_batch\":" << max_result_batch
         << ",\"aging_dispatches\":" << scheduler.aging_dispatches << ",\"jobs\":[";
     bool first = true;
     for (const auto &kv : jobs) {
@@ -1011,6 +1074,8 @@ void Server::submit(Connection &c, const Request &r, const std::string &u) {
         throw Error(EINVAL, "priority must be normal or high");
     auto op = parse_operation(opname);
     Image im = decode_image(r.body);
+    if (memory + im.pixels.size() > 192 * 1024 * 1024)
+        throw Error(409, "decoded image exceeds active-source memory budget");
     Job j;
     j.id = next_job;
     j.owner = u;
@@ -1058,9 +1123,15 @@ void Server::submit(Connection &c, const Request &r, const std::string &u) {
 }
 void Server::route(Connection &c, const Request &r) {
     if (r.path == "/api/health" && r.method == "GET") {
-        json(c, 200, "{\"ready\":true,\"workers\":" + std::to_string(workers.size()) + "}");
+        bool healthy = !fs.stats().needs_remount;
+        json(c, healthy ? 200 : 503,
+             "{\"ready\":" + std::string(healthy ? "true" : "false") +
+                 ",\"workers\":" + std::to_string(workers.size()) +
+                 ",\"needs_remount\":" + (healthy ? "false" : "true") + "}");
         return;
     }
+    if (fs.stats().needs_remount && r.path.rfind("/api/", 0) == 0 && r.path != "/api/state")
+        throw Error(503, "storage unavailable; stop and restart the server to recover the journal");
     if (r.path == "/api/login" && r.method == "POST") {
         auto form = parameters(std::string(r.body.begin(), r.body.end()));
         std::string u = form["user"], pw = form["password"];
@@ -1126,6 +1197,24 @@ void Server::route(Connection &c, const Request &r) {
     }
     if (r.path == "/api/jobs" && r.method == "POST") {
         submit(c, r, u);
+        return;
+    }
+    if (r.path == "/api/jobs/delete" && r.method == "POST") {
+        if (!r.query.count("job"))
+            throw Error(EINVAL, "job ID required");
+        uint64_t id = integer(r.query.at("job"));
+        if (!allowed(u, id))
+            throw Error(403, "job access denied");
+        if (jobs.at(id).status == "RUNNING" ||
+            std::any_of(workers.begin(), workers.end(),
+                        [&](const Slot &w) { return w.busy && w.task.job == id; }))
+            throw Error(409, "wait for this job and its workers to stop before deleting");
+        fs.remove_tree(base(id));
+        scheduler.erase(id);
+        sources.erase(id);
+        jobs.erase(id);
+        event("JOB_DELETED", id);
+        json(c, 200, "{\"ok\":true}");
         return;
     }
     if ((r.path == "/api/result" || r.path == "/api/source" || r.path == "/api/tile") &&
@@ -1380,8 +1469,10 @@ int Server::run() {
               << " ipc=" << cfg.ipc << std::endl;
     while (!stopping) {
         reap();
-        dispatch();
-        tick();
+        if (!fs.stats().needs_remount) {
+            dispatch();
+            tick();
+        }
         std::vector<pollfd> fds{{signals, POLLIN, 0}, {listener, POLLIN, 0}};
         std::vector<pid_t> poll_pids;
         for (const auto &w : workers) {
@@ -1391,7 +1482,11 @@ int Server::run() {
         size_t clients = connections.size();
         for (const auto &c : connections)
             fds.push_back({c.fd, short(c.output.empty() ? POLLIN : POLLOUT), 0});
-        int n = poll(fds.data(), fds.size(), 100);
+        uint64_t poll_now = now_ms();
+        int wait_ms = pending_results.empty()
+                          ? 100
+                          : int(commit_deadline > poll_now ? commit_deadline - poll_now : 0);
+        int n = poll(fds.data(), fds.size(), wait_ms);
         if (n < 0) {
             if (errno == EINTR)
                 continue;
@@ -1425,19 +1520,27 @@ int Server::run() {
                 connections.push_back(std::move(c));
             }
         }
-        for (size_t i = 0; i < workers.size(); ++i)
+        for (size_t i = 0; i < workers.size(); ++i) {
             if (workers[i].fd == fds[2 + i].fd && workers[i].pid == poll_pids[i])
                 worker_io(workers[i], fds[2 + i].revents);
+            flush_results();
+        }
+        flush_results();
         for (size_t i = 0; i < clients; ++i)
             client_io(connections[i], fds[2 + workers.size() + i].revents);
         connections.erase(std::remove_if(connections.begin(), connections.end(),
                                          [](const Connection &c) { return c.fd < 0; }),
                           connections.end());
     }
-    for (const auto &entry : jobs)
-        if (entry.second.status == "RUNNING")
-            save(entry.second);
-    fs.sync();
+    if (!fs.stats().needs_remount) {
+        flush_results(true);
+        if (!fs.stats().needs_remount) {
+            for (const auto &entry : jobs)
+                if (entry.second.status == "RUNNING")
+                    save(entry.second);
+            fs.sync();
+        }
+    }
     return 0;
 }
 } // namespace

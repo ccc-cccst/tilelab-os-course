@@ -1,0 +1,15 @@
+{'ipc': 'socket', 'group': 1, 'repeat': 0, 'elapsed_ms': 617.0029559999932, 'max_batch': 1, 'transactions': 514, 'journal_records': 2544, 'sync_calls': 2570}
+{'ipc': 'socket', 'group': 1, 'repeat': 1, 'elapsed_ms': 636.1372609999876, 'max_batch': 1, 'transactions': 514, 'journal_records': 2544, 'sync_calls': 2570}
+{'ipc': 'socket', 'group': 1, 'repeat': 2, 'elapsed_ms': 685.7676330000118, 'max_batch': 1, 'transactions': 514, 'journal_records': 2544, 'sync_calls': 2570}
+{'ipc': 'socket', 'group': 4, 'repeat': 0, 'elapsed_ms': 489.5447339999919, 'max_batch': 4, 'transactions': 132, 'journal_records': 667, 'sync_calls': 660}
+{'ipc': 'socket', 'group': 4, 'repeat': 1, 'elapsed_ms': 484.2444869999838, 'max_batch': 4, 'transactions': 132, 'journal_records': 667, 'sync_calls': 660}
+{'ipc': 'socket', 'group': 4, 'repeat': 2, 'elapsed_ms': 487.80359199997747, 'max_batch': 4, 'transactions': 132, 'journal_records': 667, 'sync_calls': 660}
+{'ipc': 'shm', 'group': 1, 'repeat': 0, 'elapsed_ms': 592.6317910000023, 'max_batch': 1, 'transactions': 514, 'journal_records': 2544, 'sync_calls': 2570}
+{'ipc': 'shm', 'group': 1, 'repeat': 1, 'elapsed_ms': 590.1153700000066, 'max_batch': 1, 'transactions': 514, 'journal_records': 2544, 'sync_calls': 2570}
+{'ipc': 'shm', 'group': 1, 'repeat': 2, 'elapsed_ms': 609.7884689999944, 'max_batch': 1, 'transactions': 514, 'journal_records': 2544, 'sync_calls': 2570}
+{'ipc': 'shm', 'group': 4, 'repeat': 0, 'elapsed_ms': 498.6318679999897, 'max_batch': 4, 'transactions': 132, 'journal_records': 667, 'sync_calls': 660}
+{'ipc': 'shm', 'group': 4, 'repeat': 1, 'elapsed_ms': 488.4746290000237, 'max_batch': 4, 'transactions': 132, 'journal_records': 667, 'sync_calls': 660}
+{'ipc': 'shm', 'group': 4, 'repeat': 2, 'elapsed_ms': 499.2396959999894, 'max_batch': 4, 'transactions': 132, 'journal_records': 667, 'sync_calls': 660}
+PASS 12 controlled 4K samples: group=1/4, socket/shm, three repeats; exact SHA and reduced barriers
+CLEANUP /tmp/oslab-stageimprovements-xcyqkt17: 1610612736 logical bytes; 950132736 allocated bytes (tmpfs)
+EVIDENCE /mnt/d/大三上/课程/操作系统os/操作系统实训/code/evidence/stageimprovements-20261209-105420-5371
