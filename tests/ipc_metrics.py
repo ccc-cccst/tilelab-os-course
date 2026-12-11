@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-from run import Run, Server, ROOT, BIN, SEED, check, dump
+from run import Run, Server, ROOT, BIN, SEED, check, dump, pixels, ppm
 import csv
 import hashlib
 import subprocess
@@ -29,10 +29,14 @@ def main():
               "shared_memory":"eliminates socket transfer of pixel payload; user-space memcpy operations remain",
               "strace_limit":"system-call counts/time do not measure kernel copy time directly"})
         # Separately measure the actual complete HTTP/storage path on 4K images.
+        body=ppm(3840,2160,pixels(3840,2160,SEED))
+        dump(run.evidence/'end-to-end-workload.json',{'input_generated_before_timer':True,'timer':'before POST through observed completion; excludes reference calculation','width':3840,'height':2160,'operation':'gray'})
         end_to_end=[]
         for mode in ("socket","shm"):
             server=Server(run,"e2e-"+mode,ipc=mode,delay=0).start()
-            start=time.monotonic();job=server.job(3840,2160,"gray",seed=SEED)
+            start=time.monotonic()
+            code,response=server.request('POST','/api/jobs?op=gray&priority=normal','alice',body);check(code==201,str(response))
+            job={'id':response['job'],'width':3840,'height':2160,'operation':'gray','seed':SEED,'user':'alice'}
             server.wait({job["id"]},timeout=120);elapsed=(time.monotonic()-start)*1000
             actual=server.verify(job)
             end_to_end.append({"ipc":mode,"workers":4,"width":3840,"height":2160,"operation":"gray","submit_to_completion_ms":elapsed,"sha256":hashlib.sha256(actual).hexdigest()})

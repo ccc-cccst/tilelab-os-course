@@ -955,6 +955,11 @@ std::string Server::state(const std::string &u) {
         << ",\"timestamp_clock\":\"unix_ms\",\"policy\":"
         << json_quote(policy_name(scheduler.policy)) << ",\"delay\":" << cfg.delay_ms
         << ",\"ipc\":" << json_quote(cfg.ipc) << ",\"timeout\":" << cfg.timeout_ms
+        << ",\"worker_count\":" << cfg.workers << ",\"port\":" << cfg.port
+        << ",\"speculative\":" << (cfg.speculative ? "true" : "false")
+        << (u == "admin" ? ",\"disk_path\":" + json_quote(cfg.image) +
+                               ",\"web_root\":" + json_quote(cfg.web)
+                         : "")
         << ",\"aging_ms\":" << scheduler.aging_ms << ",\"group_tiles\":" << cfg.group_tiles
         << ",\"commit_wait_ms\":" << cfg.commit_wait_ms << ",\"result_batches\":" << result_batches
         << ",\"max_result_batch\":" << max_result_batch
@@ -1181,12 +1186,14 @@ void Server::route(Connection &c, const Request &r) {
         std::string name = r.path == "/"            ? "index.html"
                            : r.path == "/app.js"    ? "app.js"
                            : r.path == "/style.css" ? "style.css"
+                           : r.path == "/runtime.js" ? "runtime.js"
+                           : r.path == "/runtime.css" ? "runtime.css"
                                                     : "";
         if (name.empty())
             throw Error(404, "page not found");
         reply(c, 200, host_read(cfg.web + "/" + name),
               name == "index.html" ? "text/html; charset=utf-8"
-              : name == "app.js"   ? "text/javascript; charset=utf-8"
+              : name == "app.js" || name == "runtime.js" ? "text/javascript; charset=utf-8"
                                    : "text/css; charset=utf-8");
         return;
     }

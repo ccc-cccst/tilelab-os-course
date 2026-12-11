@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-11",
+  "scope": "Current published source; historical experiment summaries retain their original source scope",
+  "hash_convention": "SHA-256 of file bytes with CRLF normalized to LF",
+  "production_sha256": {
+    "Makefile": "6ce0f8a29ab960ce928ea5fb3a32f31bbf3e669ddde0ac6181483a97d67c9938",
+    "include/common.h": "8b5ab043c730663069deba1af76783bf01bbebc944402427f92614f953c042a5",
+    "include/fs.h": "ffaa426898b887246ace478fa861f2d4fa3234a8c8e3a204b9d5b6815f4404c4",
+    "include/image.h": "3ad24ae2caedece8d85ad2ee7cf8e4bbb7ddcd928248cfefb85bfef4e6d0902f",
+    "include/protocol.h": "8ff33bc70cf3d456b943f4c49f0787eb669ff8ed7c1573f898609ddb5dae025c",
+    "include/scheduler.h": "78c833456ec83ed8fed8b56af3b08655ddeaa8747e0de8a72e9908e9429e4130",
+    "include/server.h": "f399b6126e1e67956ba9535ef2ab2306b395714d3b4178738e32db429529e180",
+    "src/common.cpp": "ae0e102692e2a9b9ace5d462a63c3cf9ca505b9825f0b3695c4ba86d5b9a7686",
+    "src/fs/fs.cpp": "695a87eeb3fb6aa6eb4a9b4ec9d108d681244d9609380984ae5604902caa897c",
+    "src/image/codecs.cpp": "1fde533856f17b7e83ac1d5c8902fc8f445c607e14bcf3c843b3b99723755dc7",
+    "src/image/image.cpp": "b7bfb28fb9672a793f46c92ccbd1828f48bcb30c20448c9a5db02e7b81abf5ca",
+    "src/main.cpp": "b2ed15fb15053cf0061c8e5b68caf8e6d8c680e6e46f6e604d58b763b914da94",
+    "src/scheduler.cpp": "5feb33a52cf1666b73dd4308dee5c4038d98578de8c9356755f738722db2f98c",
+    "src/server/server.cpp": "45ab4f819694c91272d4fe6c645309a23ddceae0b502fc0ed8d7e7e5b4c60d5c",
+    "src/worker/worker.cpp": "53bd206bbdcab162d925a5150180424a95a574bde297752d50ba4d145f313bdd",
+    "start.ps1": "78f1252dc16ed49314cae2572805160a76a3a61b3a8ef5e47f1e55f8abbc14f8",
+    "web/app.js": "d4bf08360ec199cf017448c296c12e944b8b936e2000d9edb018ffd71205c2f3",
+    "web/index.html": "cb2e92602d15b5cce3096943f0a29aa393091ce8c53558f83a3a341ecbb1ed0d",
+    "web/runtime.css": "5f5e394a23ca5fd8bf2eb69c8ff5431bdcbd11191138148c4abdaaf8e6eb1862",
+    "web/runtime.js": "e44453dda35c192469be95c496e639e6e4fd968a68f97577e1e001f41ee776a3",
+    "web/style.css": "c098bef7b0ea2997f22af8406f1fab90c6e6a8e85ced76680821a7f6ec9ce921"
+  },
+  "local_only": [
+    "Demo videos and audio",
+    "Editing assets",
+    "New complete acceptance attachments and machine environment metadata"
+  ]
+}

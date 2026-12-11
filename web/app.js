@@ -1,14 +1,17 @@
 'use strict';
 const $ = id => document.getElementById(id);
-let token=sessionStorage.getItem('tilelab-token'), snapshot=null, selected=null, tileId=0, uploadBytes=null;
+const localPreview=location.protocol==='file:';
+let token=localPreview?null:sessionStorage.getItem('tilelab-token'), snapshot=null, selected=null, tileId=0, uploadBytes=null;
+let authEpoch=0;
 let sourceImage=null, tileImages=new Map(), pendingTiles=new Map(), selectionEpoch=0, diskState=null, controlsReady=false;
 let completedImage=null, completedRequest=null;
 let submitting=false;
 const names={gray:'灰度化',invert:'反色',blur:'高斯模糊'}, statuses={RUNNING:'处理中',COMPLETED:'已完成',FAILED:'失败'};
 async function api(path,options={}) {
+  const epoch=authEpoch;
   const headers=new Headers(options.headers||{});if(token)headers.set('Authorization',`Bearer ${token}`);
   const response=await fetch(path,{...options,headers});
-  if(!response.ok){let body;try{body=await response.json();}catch{body={error:`HTTP ${response.status}`};}if(response.status===401){token=null;sessionStorage.removeItem('tilelab-token');showLogin();}throw new Error(body.error);}
+  if(!response.ok){let body;try{body=await response.json();}catch{body={error:`HTTP ${response.status}`};}if(response.status===401&&epoch===authEpoch){authEpoch++;token=null;sessionStorage.removeItem('tilelab-token');showLogin();}throw new Error(body.error);}
   return response;
 }
 function notice(message){$('notice').textContent=message;}
@@ -46,6 +49,7 @@ function render(){
   $('image-title').textContent=j?`作业 ${j.id} · ${names[j.operation]}`:'图像处理画布';$('image-detail').textContent=j?`${j.width} × ${j.height} · ${j.done}/${j.total} 图块已提交${j.error?' · '+j.error:''}`:'上传图像后，可观察每个图块的实际处理进度。';
   const choices=$('tile-select');if(j&&(choices.options.length!==j.tiles.length||choices.dataset.job!==String(j.id))){choices.replaceChildren(...j.tiles.map(t=>{const o=element('option',`#${t.id} (${t.x},${t.y})`);o.value=t.id;return o;}));choices.dataset.job=j.id;}else if(!j)choices.replaceChildren();choices.value=tileId;
   if(!unavailable)drawImage();renderHistory();renderWorkers();renderQueues();drawTimeline();renderEvents();
+  window.dispatchEvent(new CustomEvent('tilelab-state',{detail:snapshot}));
 }
 function drawImage(){
   const j=currentJob(),canvas=$('image'),ctx=canvas.getContext('2d');if(!j){ctx.clearRect(0,0,canvas.width,canvas.height);return;}
@@ -62,8 +66,18 @@ function drawImage(){
   for(const t of j.tiles){const im=tileImages.get(t.id);if(im&&!completedImage)ctx.drawImage(im,t.x,t.y,t.w,t.h);else if(j.status!=='COMPLETED'&&t.state==='COMPLETED'&&!pendingTiles.has(t.id)&&pendingTiles.size<6){
     const controller=new AbortController();pendingTiles.set(t.id,controller);api(`/api/tile?job=${j.id}&tile=${t.id}`,{signal:controller.signal}).then(r=>r.blob()).then(blob=>createImageBitmap(blob)).then(bitmap=>{if(epoch===selectionEpoch&&currentJob()?.status!=='COMPLETED'){tileImages.set(t.id,bitmap);drawImage();}else bitmap.close();}).catch(e=>{if(e.name!=='AbortError'&&epoch===selectionEpoch)notice(e.message);}).finally(()=>{if(epoch===selectionEpoch)pendingTiles.delete(t.id);});
   }
-    if(t.state!=='COMPLETED'){ctx.fillStyle=t.state==='RUNNING'?'#245bcc55':'#eef3fa99';ctx.fillRect(t.x,t.y,t.w,t.h);}ctx.strokeStyle=t.id===tileId?'#172d4c':t.state==='RUNNING'?'#245bcc':t.state==='COMPLETED'?'#137d67':'#b5c5da';ctx.lineWidth=t.id===tileId?3:1;ctx.strokeRect(t.x+1,t.y+1,t.w-2,t.h-2);
-    const active=t.attempts.filter(a=>a.outcome==='RUNNING');ctx.font=`${Math.max(10,Math.min(14,t.w/8))}px sans-serif`;ctx.fillStyle='#172d4c';ctx.fillText(`#${t.id}${active.length?' PID '+active.map(a=>a.pid).join(','):''}`,t.x+7,t.y+18,Math.max(0,t.w-12));if(t.retries){ctx.fillStyle='#b85c17';ctx.fillRect(t.x+t.w-24,t.y+3,21,18);ctx.fillStyle='white';ctx.fillText(`R${t.retries}`,t.x+t.w-22,t.y+16,19);}
+    const dense=j.tiles.length>100, selectedTile=t.id===tileId;
+    if(t.state!=='COMPLETED'){ctx.fillStyle=t.state==='RUNNING'?'#245bcc55':'#eef3fa99';ctx.fillRect(t.x,t.y,t.w,t.h);}
+    ctx.strokeStyle=selectedTile?'#172d4c':t.state==='RUNNING'?'#245bcc':t.state==='COMPLETED'?(dense?'rgba(19,125,103,0.28)':'#137d67'):'#b5c5da';
+    ctx.lineWidth=selectedTile?3:1;ctx.strokeRect(t.x+1,t.y+1,t.w-2,t.h-2);
+    const active=t.attempts.filter(a=>a.outcome==='RUNNING');
+    if(!dense||selectedTile||active.length||t.retries){
+      ctx.font=`${Math.max(10,Math.min(14,t.w/8))}px sans-serif`;
+      const label=`#${t.id}${active.length?' PID '+active.map(a=>a.pid).join(','):''}`;
+      const maxLabelW=Math.max(0,t.w-(t.retries?30:12)), textW=Math.min(maxLabelW,ctx.measureText(label).width);
+      if(textW>4){ctx.fillStyle='rgba(255,255,255,0.86)';ctx.fillRect(t.x+4,t.y+4,textW+6,17);ctx.fillStyle='#172d4c';ctx.fillText(label,t.x+7,t.y+17,maxLabelW);}
+    }
+    if(t.retries){ctx.font=`${Math.max(10,Math.min(14,t.w/8))}px sans-serif`;ctx.fillStyle='#b85c17';ctx.fillRect(t.x+t.w-24,t.y+3,21,18);ctx.fillStyle='white';ctx.fillText(`R${t.retries}`,t.x+t.w-22,t.y+16,19);}
   }
 }
 function renderHistory(){
@@ -89,25 +103,38 @@ function drawTimeline(){
     const plotEnd=a.end>=a.start?a.end:running?snapshot.now:a.start;
     records.push({...a,plotEnd,job:j.id,tile:t.id,high:j.priority==='high'});
   }
-  const active=snapshot.jobs.some(j=>j.status==='RUNNING'),end=active||!records.length?snapshot.now:records.reduce((m,a)=>Math.max(m,a.plotEnd),0)+250,start=Math.max(0,end-20000);
-  records=records.filter(a=>a.plotEnd>=start&&a.start<=end);
+  const active=snapshot.jobs.some(j=>j.status==='RUNNING'),end=active||!records.length?snapshot.now:records.reduce((m,a)=>Math.max(m,a.plotEnd),0)+250;
+  const recent=records.filter(a=>a.plotEnd>=Math.max(0,end-20000)&&a.start<=end);
+  const minStart=recent.length?recent.reduce((m,a)=>Math.min(m,a.start),end):end-20000;
+  const span=recent.length?Math.min(20000,Math.max(3000,end-minStart+300)):20000, start=Math.max(0,end-span);
+  records=recent;
   const pids=[...new Set([...snapshot.workers.map(w=>w.pid),...records.map(a=>a.pid)])].slice(-16);
   canvas.height=Math.max(180,45+pids.length*32);ctx.clearRect(0,0,canvas.width,canvas.height);ctx.font='12px sans-serif';
-  for(let i=0;i<=4;i++){const x=90+i*220;ctx.strokeStyle='#e1e8f2';ctx.beginPath();ctx.moveTo(x,25);ctx.lineTo(x,canvas.height);ctx.stroke();ctx.fillStyle='#677e9d';ctx.fillText(`${-20+i*5}s`,x,17);}
+  for(let i=0;i<=4;i++){const x=90+i*220,sec=-(span/1000)*(4-i)/4;ctx.strokeStyle='#e1e8f2';ctx.beginPath();ctx.moveTo(x,25);ctx.lineTo(x,canvas.height);ctx.stroke();ctx.fillStyle='#677e9d';ctx.fillText(i===4?'0s':`${sec.toFixed(1)}s`,x,17);}
   pids.forEach((pid,i)=>{const y=40+i*32;ctx.fillStyle='#566c88';ctx.fillText(`PID ${pid}`,0,y+12);for(const a of records.filter(r=>r.pid===pid)){
-    const x=90+Math.max(0,a.start-start)/20000*880,w=Math.max(3,(Math.min(end,a.plotEnd)-Math.max(a.start,start))/20000*880);
+    const x=90+Math.max(0,a.start-start)/span*880,w=Math.max(3,(Math.min(end,a.plotEnd)-Math.max(a.start,start))/span*880);
     ctx.fillStyle=a.outcome!=='COMMITTED'&&a.outcome!=='RUNNING'?'#b85c17':a.high?'#c58b25':'#245bcc';ctx.fillRect(x,y,w,20);
     if(w>48){ctx.fillStyle='white';ctx.fillText(`J${a.job}/T${a.tile}`,x+4,y+14,w-6);}
   }});
 }
 function renderEvents(){const root=$('events');root.replaceChildren();for(const e of snapshot.events.slice(-50).reverse()){const row=element('div',undefined,`event ${/EXIT|REQUEUED|FAILED/.test(e.action)?'failure':''}`);row.append(element('time',recordTime(e.time)),element('span',`${e.action}${e.job?` · J${e.job}/T${e.tile} · A${e.attempt} · PID ${e.pid}`:''}`));root.append(row);}}
-async function refresh(){try{if(token){snapshot=await(await api('/api/state')).json();if(selected&&!currentJob()){selected=null;clearImages();}if(!selected&&snapshot.jobs.length)await selectJob(snapshot.jobs.at(-1).id);render();}}catch(e){$('connection').textContent='连接中断';$('connection').className='';notice(e.message);}finally{setTimeout(refresh,450);}}
+async function refresh(){const epoch=authEpoch;try{if(token){const state=await(await api('/api/state')).json();if(epoch!==authEpoch)return;snapshot=state;if(selected&&!currentJob()){selected=null;clearImages();}if(!selected&&snapshot.jobs.length)await selectJob(snapshot.jobs.at(-1).id);render();}}catch(e){if(epoch!==authEpoch)return;$('connection').textContent='连接中断';$('connection').className='';notice(e.message);}finally{setTimeout(refresh,450);}}
 $('username').onchange=()=>{$('password').value=$('username').value+'123';};
-$('login-form').onsubmit=async event=>{event.preventDefault();try{const response=await api('/api/login',{method:'POST',body:new URLSearchParams({user:$('username').value,password:$('password').value})});const result=await response.json();token=result.token;sessionStorage.setItem('tilelab-token',token);snapshot=null;selected=null;controlsReady=false;clearImages();$('login').close();$('login-error').textContent='';notice('');}catch(e){$('login-error').textContent=e.message;}};
+$('login-form').onsubmit=async event=>{event.preventDefault();try{
+  const response=await api('/api/login',{method:'POST',body:new URLSearchParams({user:$('username').value,password:$('password').value})});const result=await response.json();
+  const epoch=++authEpoch;token=result.token;sessionStorage.setItem('tilelab-token',token);snapshot=null;selected=null;controlsReady=false;clearImages();
+  const state=await(await api('/api/state')).json();if(epoch!==authEpoch)return;snapshot=state;
+  if(snapshot.jobs.length)await selectJob(snapshot.jobs.at(-1).id);if(epoch!==authEpoch)return;
+  render();$('login').close();$('login-error').textContent='';notice('');
+}catch(e){$('login-error').textContent=e.message;}};
 $('account').onclick=showLogin;
 $('sample').onclick=()=>{const width=769,height=513,pixels=new Uint8Array(width*height*3);for(let y=0;y<height;y++)for(let x=0;x<width;x++){const i=(y*width+x)*3;pixels[i]=Math.floor(x/width*255);pixels[i+1]=Math.floor(y/height*255);pixels[i+2]=(Math.floor(x/32)+Math.floor(y/32))%2?225:35;}uploadBytes=new Blob([`P6\n${width} ${height}\n255\n`,pixels]);$('file-name').textContent=`示例图 ${width} × ${height}，包含跨块边界纹理。`;notice('示例图已准备，可选择算子和优先级后提交。');};
 $('file').onchange=async()=>{const file=$('file').files[0];if(!file)return;uploadBytes=null;try{if(/\.(ppm|bmp|png|jpe?g)$/i.test(file.name))uploadBytes=file;else{const im=await createImageBitmap(file);if(im.width>8192||im.height>8192||im.width*im.height>24*1024*1024){im.close();throw new Error('图片超出 8192 边长或 24M 像素限制。');}const canvas=document.createElement('canvas');canvas.width=im.width;canvas.height=im.height;const ctx=canvas.getContext('2d');ctx.drawImage(im,0,0);const rgba=ctx.getImageData(0,0,im.width,im.height).data,rgb=new Uint8Array(im.width*im.height*3);for(let i=0,j=0;i<rgba.length;i+=4){rgb[j++]=rgba[i];rgb[j++]=rgba[i+1];rgb[j++]=rgba[i+2];}uploadBytes=new Blob([`P6\n${im.width} ${im.height}\n255\n`,rgb]);im.close();}$('file-name').textContent=file.name;}catch(e){notice(e.message);}};
-$('upload').onsubmit=async event=>{event.preventDefault();if(!uploadBytes){notice('请先选择图片或生成示例图。');return;}submitting=true;$('submit').disabled=true;try{const result=await(await api(`/api/jobs?op=${$('operation').value}&priority=${$('priority').value}`,{method:'POST',body:uploadBytes})).json();selected=result.job;clearImages();notice(`作业 ${result.job} 已提交。`);snapshot=await(await api('/api/state')).json();await selectJob(result.job);}catch(e){notice(e.message);}finally{submitting=false;$('submit').disabled=!!snapshot?.fs.needs_remount;}};
+$('upload').onsubmit=async event=>{event.preventDefault();if(!uploadBytes){notice('请先选择图片或生成示例图。');return;}const epoch=authEpoch;submitting=true;$('submit').disabled=true;try{
+  const result=await(await api(`/api/jobs?op=${$('operation').value}&priority=${$('priority').value}`,{method:'POST',body:uploadBytes})).json();if(epoch!==authEpoch)return;
+  const state=await(await api('/api/state')).json();if(epoch!==authEpoch)return;
+  snapshot=state;selected=result.job;clearImages();notice(`作业 ${result.job} 已提交。`);await selectJob(result.job);
+}catch(e){if(epoch===authEpoch)notice(e.message);}finally{submitting=false;$('submit').disabled=!!snapshot?.fs.needs_remount;}};
 $('tile-select').onchange=()=>{tileId=Number($('tile-select').value);drawImage();renderHistory();};
 $('image').onclick=event=>{const j=currentJob();if(!j)return;const r=$('image').getBoundingClientRect(),x=(event.clientX-r.left)/r.width*j.width,y=(event.clientY-r.top)/r.height*j.height;const t=j.tiles.find(t=>x>=t.x&&x<t.x+t.w&&y>=t.y&&y<t.y+t.h);if(t){tileId=t.id;$('tile-select').value=tileId;drawImage();renderHistory();}};
 $('download').onclick=async()=>{try{const blob=await(await api(`/api/result?job=${selected}`)).blob(),url=URL.createObjectURL(blob),link=element('a');link.href=url;link.download=`job_${selected}.bmp`;link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}catch(e){notice(e.message);}};
@@ -135,4 +162,7 @@ function drawDisk(){
 }
 $('xray').onclick=async()=>{try{diskState=await(await api('/api/fs/xray')).json();const overview=element('option','全部文件');overview.value=-1;$('disk-file').replaceChildren(overview,...diskState.files.map((f,i)=>{const o=element('option',f.path);o.value=i;return o;}));drawDisk();}catch(e){notice(e.message);}};
 $('disk-file').onchange=drawDisk;
-if(!token)showLogin();refresh();
+if(localPreview){
+  $('connection').textContent='本地页面预览';$('account').disabled=true;
+  $('local-preview').oncancel=e=>e.preventDefault();$('local-preview').showModal();
+}else{if(!token)showLogin();refresh();}

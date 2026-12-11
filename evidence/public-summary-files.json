@@ -1,7 +1,7 @@
 {
   "scope": "linked small JSON records; normalized LF UTF-8 text digests",
   "files": {
-    "evidence/acceptance-index.json": "907376136a6e86e491b72665124cc6267a129b4a250c32c9cff50c4a82d1a005",
+    "evidence/acceptance-index.json": "ad89a13d81104f219a020c460c00e1ac9a5ded054e08ae6a854bd50bb499316b",
     "evidence/boot-time-fix-20261208/artifacts/campaign-cleanup.json": "541926910ba895b36f6afe8601cf05f785ec4b6844a0ee30a15376b3008258e2",
     "evidence/boot-time-fix-20261208/artifacts/filesystem-results.json": "3b35b6f077f1b2df71ab1770d68b879086d0136f29013d148246e281b87faa25",
     "evidence/boot-time-fix-20261208/artifacts/filesystem_writeback-results.json": "3b9736df17759a2e24a23254964d786be73b5541b8c99fc71219bf40defeb495",
@@ -31,6 +31,7 @@
     "evidence/strict_acceptance_independent_20261208/supplement_20261208/artifacts/workspace-drift-review.json": "a655ea5d319092a3b2f18fe36faaf591aaeb219c3f3c4ead2015bc7e322297de",
     "evidence/strict_acceptance_independent_20261208/supplement_20261208/manifest.json": "4a8d5f0d531199d5c302159039304f0c8f1b866c31ef9d98aa1d7fa776bddac9",
     "output/playwright/boot-time-fix-20261208/patch-gate.json": "2115fe27e81a3c4d6ea3757097ac4704ae5b55ca3b0979d8ace6a5b8e3ae214a",
-    "output/playwright/boot-time-fix-20261208/timing-gate.json": "0e3f16a7d274271f794d7b502fad1668ba0a2f1ae0332663f52ee3979189ed8f"
+    "output/playwright/boot-time-fix-20261208/timing-gate.json": "0e3f16a7d274271f794d7b502fad1668ba0a2f1ae0332663f52ee3979189ed8f",
+    "evidence/public-source-20261211.json": "171745c914f70f6360595d406cec3c2abb9f6e2b6b5e108cd0debb36ff194ad7"
   }
 }

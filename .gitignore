@@ -46,3 +46,14 @@ __pycache__/
 !/evidence/strict_acceptance_independent_20261208/supplement_20261208/artifacts/supplement-cleanup.json
 !/evidence/strict_acceptance_independent_20261208/supplement_20261208/artifacts/supplement-final-audit.json
 !/evidence/strict_acceptance_independent_20261208/supplement_20261208/artifacts/workspace-drift-review.json
+
+# Local-only video productions and machine-specific acceptance attachments
+/output/playwright/*demo*/
+/output/playwright/ui-*/
+/evidence/*demo*/
+/evidence/ui-options-*/
+/evidence/ui-polish-*/
+/evidence/full-feature-delivery-*.json
+/docs/DEMO2_STYLE_ANALYSIS_*.md
+/docs/NEW_UI_FULL_DEMO_*.md
+/docs/SHORT_DEMO_*.md

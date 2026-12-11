@@ -39,5 +39,7 @@
     "record": "docs/IMPROVEMENTS_ACCEPTANCE_2026-12-09.md",
     "summary": "evidence/improvements-20261209/receipt.json",
     "status": "PASS"
-  }
+  },
+  "published_source": "evidence/public-source-20261211.json",
+  "publication_note": "Current source is published separately; new full UI/video evidence stays local. Existing current/records refer to their frozen experimental snapshots."
 }

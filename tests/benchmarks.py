@@ -9,10 +9,15 @@ import subprocess
 import time
 
 def scheduling(run,repetitions,policies):
-    definitions=[(1921,1081,"blur","alice","normal"),(129,129,"gray","alice","normal")]
-    definitions += [(385,385,"blur","bob","high") for _ in range(12)]
+    # Group commit shortened the former workload below the aging threshold.
+    # Keep a real normal backlog while a longer high-priority arrival train runs.
+    definitions=[(3840,2160,"blur","alice","normal"),(129,129,"gray","alice","normal")]
+    high_jobs=8  # Leave room for worst-case attempt-history reservations on 128 MiB.
+    definitions += [(769,513,"blur","bob","high") for _ in range(high_jobs)]
     bodies=[ppm(w,h,pixels(w,h,SEED+i)) for i,(w,h,_,_,_) in enumerate(definitions)]
-    arrivals=[0,.005]+[.010+i*.005 for i in range(12)]
+    arrivals=[0,.010]+[.025+i*.025 for i in range(high_jobs)]
+    dump(run.evidence/'scheduling-workload.json',{'image_generation':'before timers','definitions':definitions,'arrivals_seconds':arrivals,'workers':4,'demo_delay_ms':0,'aging_ms':120,
+        'interpretation':'finite high-priority arrival train sized for group commit; actual aging bypasses required in every aging run; no infinite-stream starvation claim'})
     rows=[]
     for policy in policies:
         for repeat in range(repetitions):
@@ -26,12 +31,12 @@ def scheduling(run,repetitions,policies):
                 code,result=server.request("POST",f"/api/jobs?op={op}&priority={priority}",user,bodies[i])
                 check(code==201,str(result))
                 return {"id":result['job'],"width":w,"height":h,"operation":op,"user":user,"priority":priority,"seed":SEED+i,"scheduled_s":arrivals[i],"sent_s":actual}
-            with concurrent.futures.ThreadPoolExecutor(max_workers=14) as pool:
+            with concurrent.futures.ThreadPoolExecutor(max_workers=len(definitions)) as pool:
                 jobs=list(pool.map(send,range(len(definitions))))
             state=server.wait({j['id'] for j in jobs},timeout=120)
-            if policy=='aging':check(state['aging_dispatches']>0,"aging did not bypass a queued high-priority tile")
             dump(run.evidence/f"policy-{policy}-{repeat}-state.json",state)
             dump(run.evidence/f"policy-{policy}-{repeat}-arrivals.json",jobs)
+            if policy=='aging':check(state['aging_dispatches']>0,"aging did not bypass a queued high-priority tile")
             for job in state['jobs']:
                 starts=[a['start_monotonic'] for t in job['tiles'] for a in t['attempts']]
                 rows.append({"policy":policy,"repetition":repeat,"job":job['id'],"priority":job['priority'],"workers":4,"demo_delay_ms":0,"aging_ms":120,
@@ -49,8 +54,6 @@ def scheduling(run,repetitions,policies):
             'normal_turnaround_mean_ms':statistics.mean(normal),'normal_turnaround_sd_ms':statistics.stdev(normal),
             'normal_turnaround_max_ms':max(normal),'aging_dispatches':sum(max(r['aging_dispatches'] for r in rows if r['policy']==policy and r['repetition']==rep) for rep in range(repetitions))})
     dump(run.evidence/'scheduling-summary.json',summary)
-    dump(run.evidence/'scheduling-workload.json',{'image_generation':'before timers','definitions':definitions,'arrivals_seconds':arrivals,'workers':4,'demo_delay_ms':0,'aging_ms':120,
-        'interpretation':'finite high-priority arrival train; demonstrates bounded-load delay, not a proof of starvation under an infinite stream'})
     run.passed(f"scheduling: {len(policies)} policies x {repetitions} repeats; real aging bypasses asserted")
 
 def cache(run):
